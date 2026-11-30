@@ -772,7 +772,41 @@ function KetOldal() {
   );
 }
 
+// Tesztsor: webshop a böngészőablakban, alatta a tesztfutás lépései (kipipálva), az utolsó
+// narancs: ott bukik el a teszt, vagyis ott a hiba.
+function Tesztsor() {
+  return (
+    <>
+      <rect x="60" y="34" width="280" height="152" rx="12" fill={BG} strokeWidth="1.5" />
+      <line x1="60" y1="60" x2="340" y2="60" strokeWidth="1.5" />
+      {[78, 92, 106].map((x) => <circle key={x} cx={x} cy="47" r="3.5" strokeWidth="1.2" />)}
+      <rect x="126" y="41" width="130" height="12" rx="6" strokeWidth="1.2" opacity="0.5" />
+      {[78, 162, 246].map((x, i) => (
+        <g key={x}>
+          <rect x={x} y="76" width="76" height="94" rx="8" fill="currentColor" fillOpacity="0.03" strokeWidth="1.5" />
+          <rect x={x + 10} y="86" width="56" height="34" rx="5" fill="currentColor" fillOpacity="0.08" strokeWidth="1.2" opacity="0.7" />
+          <line x1={x + 10} y1="132" x2={x + 52} y2="132" strokeWidth="1.5" opacity="0.6" />
+          <rect x={x + 10} y="144" width="56" height="14" rx="7" strokeWidth="1.5"
+            stroke={i === 2 ? A : "currentColor"} fill={i === 2 ? A : "none"} fillOpacity="0.14" />
+        </g>
+      ))}
+      <line x1="66" y1="238" x2="284" y2="238" strokeWidth="1.5" strokeDasharray="3 6" opacity="0.6" />
+      <path d="M284 162 V214" stroke={A} strokeWidth="1.5" strokeDasharray="3 5" />
+      {[66, 141, 212].map((x) => (
+        <g key={x}>
+          <circle cx={x} cy="238" r="16" fill={BG} strokeWidth="1.5" />
+          <path d={`M${x - 6} 238 l4 5 l8 -10`} strokeWidth="2" strokeLinejoin="round" />
+        </g>
+      ))}
+      <circle cx="284" cy="238" r="21" fill={BG} stroke="none" />
+      <circle cx="284" cy="238" r="21" fill={A} fillOpacity="0.14" stroke={A} strokeWidth="2.5" />
+      <path d="M277 231 l14 14 M291 231 l-14 14" stroke={A} strokeWidth="3" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  tesztsor: Tesztsor,
   ketoldal: KetOldal,
   merleg: Merleg,
   lakat: Lakat,

@@ -66,6 +66,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/akademia/a-masik-oldal-fejlesztes</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/akademia/agenstervezes-claude-code</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -152,6 +158,12 @@
   <url>
     <loc>https://vakzona.com/akademia/nis2-zero-to-hero</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vakzona.com/akademia/tesztautomatizalas-mi-vel</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
