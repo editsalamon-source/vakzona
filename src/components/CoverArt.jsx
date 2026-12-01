@@ -856,7 +856,69 @@ function Rugok() {
   );
 }
 
+// Router (CRA zero to hero): hálózati eszköz antennákkal, felette pajzs, körülötte a frissítés narancs körforgása.
+function Router() {
+  return (
+    <>
+      <line x1="112" y1="206" x2="92" y2="96" strokeWidth="1.5" />
+      <line x1="288" y1="206" x2="308" y2="96" strokeWidth="1.5" />
+      <circle cx="92" cy="92" r="5" fill={BG} strokeWidth="1.5" />
+      <circle cx="308" cy="92" r="5" fill={BG} strokeWidth="1.5" />
+      <path d="M70 76 q-12 16 0 32 M54 66 q-20 26 0 52 M330 76 q12 16 0 32 M346 66 q20 26 0 52" strokeWidth="1.2" opacity="0.5" />
+      <rect x="76" y="206" width="248" height="56" rx="12" fill={BG} strokeWidth="1.5" />
+      <rect x="76" y="206" width="248" height="56" rx="12" fill="currentColor" fillOpacity="0.04" stroke="none" />
+      {[100, 118, 136].map((x) => <circle key={x} cx={x} cy="234" r="4" strokeWidth="1.2" />)}
+      {[196, 224, 252, 280].map((x) => <rect key={x} x={x} y="225" width="20" height="18" rx="3" strokeWidth="1.2" opacity="0.6" />)}
+      <line x1="60" y1="270" x2="340" y2="270" strokeWidth="1.5" />
+      <path d="M200 66 l34 12 v28 c0 24 -15 38 -34 46 c-19 -8 -34 -22 -34 -46 V78 Z" fill="currentColor" fillOpacity="0.05" strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M186 108 l10 11 l19 -22" strokeWidth="2.2" strokeLinejoin="round" />
+      <g stroke={A} strokeWidth="2.5" strokeLinejoin="round">
+        <path d="M140 124 a64 64 0 0 1 92 -70 M220 44 l14 10 l-11 13" />
+        <path d="M260 94 a64 64 0 0 1 -92 70 M180 174 l-14 -10 l11 -13" />
+      </g>
+    </>
+  );
+}
+
+// Radar (SAMM zero to hero): öttengelyű érettségi ábra három szinttel, a kitöltött mai állapot és a narancs cél.
+function Radar() {
+  const pt = (i, r) => {
+    const a = ((-90 + i * 72) * Math.PI) / 180;
+    return `${(200 + r * Math.cos(a)).toFixed(1)},${(158 + r * Math.sin(a)).toFixed(1)}`;
+  };
+  const poly = (rs) => rs.map((r, i) => pt(i, r)).join(" ");
+  const now = [66, 44, 52, 38, 58];
+  const goal = [100, 84, 78, 86, 92];
+  return (
+    <>
+      {[38, 76, 114].map((r) => (
+        <polygon key={r} points={poly([r, r, r, r, r])} strokeWidth={r === 114 ? 1.5 : 1} opacity={r === 114 ? 1 : 0.45} strokeLinejoin="round" />
+      ))}
+      {[0, 1, 2, 3, 4].map((i) => {
+        const [x, y] = pt(i, 114).split(",");
+        return <line key={i} x1="200" y1="158" x2={x} y2={y} strokeWidth="1" opacity="0.45" />;
+      })}
+      <polygon points={poly(goal)} fill={A} fillOpacity="0.08" stroke={A} strokeWidth="2" strokeDasharray="5 5" strokeLinejoin="round" />
+      <polygon points={poly(now)} fill="currentColor" fillOpacity="0.12" strokeWidth="1.8" strokeLinejoin="round" />
+      {now.map((r, i) => {
+        const [x, y] = pt(i, r).split(",");
+        return <circle key={i} cx={x} cy={y} r="4" fill={BG} strokeWidth="1.5" />;
+      })}
+      {goal.map((r, i) => {
+        const [x, y] = pt(i, r).split(",");
+        return <circle key={i} cx={x} cy={y} r="4.5" fill={A} stroke="none" />;
+      })}
+      {[0, 1, 2, 3, 4].map((i) => {
+        const [x, y] = pt(i, 130).split(",");
+        return <circle key={i} cx={x} cy={y} r="7" fill={BG} strokeWidth="1.5" />;
+      })}
+    </>
+  );
+}
+
 const MOTIFS = {
+  radar: Radar,
+  router: Router,
   bogar: Bogar,
   rugok: Rugok,
   tesztsor: Tesztsor,

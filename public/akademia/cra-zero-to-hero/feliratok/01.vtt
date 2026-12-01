@@ -1,0 +1,322 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:06.502
+Ebben a videóban nulláról végigvesszük a kiberrezilienciáról szóló uniós
+
+00:00:06.502 --> 00:00:11.240
+rendeletet, angolul Cyber Resilience Act, vagyis a CRA.
+
+00:00:12.144 --> 00:00:18.237
+Ma szoftver fut a kamerában, a routerben, még a játékban is.
+
+00:00:18.237 --> 00:00:21.284
+És ami szoftver, az támadható.
+
+00:00:21.684 --> 00:00:28.094
+Sok termék gyári jelszóval érkezik, és azt sem tudjuk, meddig kap javítást.
+
+00:00:28.494 --> 00:00:34.664
+A termékek kiberbiztonságára pedig eddig nem volt általános uniós minimum.
+
+00:00:35.564 --> 00:00:42.234
+A CRA uniós rendelet, tehát minden tagállamban közvetlenül alkalmazandó.
+
+00:00:42.634 --> 00:00:49.784
+Termékszabály: ami nem felel meg, az nem kaphat CE-jelölést, és nem forgalmazható.
+
+00:00:50.184 --> 00:00:58.104
+A NIS2 párja: a NIS2 a szervezetek, a CRA a termékek kiberbiztonságáról szól.
+
+00:00:59.008 --> 00:01:00.151
+Mikortól?
+
+00:01:00.151 --> 00:01:08.658
+Három lépcsőben. 2026 júniusától az értékelő szervezetek szabályai.
+
+00:01:09.058 --> 00:01:15.198
+2026. szeptember tizenegyedikétől a jelentéstétel: ez már él.
+
+00:01:15.598 --> 00:01:20.978
+És 2027. december tizenegyedikétől minden követelmény.
+
+00:01:21.378 --> 00:01:26.513
+A jelentéstétel a korábban forgalomba hozott termékekre is vonatkozik,
+
+00:01:26.513 --> 00:01:30.548
+a többi követelmény rájuk csak jelentős módosítás után.
+
+00:01:31.444 --> 00:01:32.776
+Mire vonatkozik?
+
+00:01:32.776 --> 00:01:39.438
+A digitális elemeket tartalmazó termékre, angolul product with digital elements.
+
+00:01:39.438 --> 00:01:45.934
+Ez lehet hardver vagy szoftver, ha más eszközhöz vagy hálózathoz kapcsolódhat.
+
+00:01:45.934 --> 00:01:52.346
+Ide tartozik a gyártó távoli adatkezelése is, angolul remote data processing,
+
+00:01:52.346 --> 00:01:54.844
+például az okoskamera felhője.
+
+00:01:55.244 --> 00:01:59.323
+Nem tartozik ide többek között az orvostechnikai eszköz,
+
+00:01:59.323 --> 00:02:03.984
+a gépjármű és a nem kereskedelmi célú nyílt forráskódú szoftver.
+
+00:02:04.384 --> 00:02:09.254
+Méretküszöb nincs: a legkisebb gyártóra is vonatkozik.
+
+00:02:10.152 --> 00:02:11.786
+Kikre vonatkozik?
+
+00:02:11.786 --> 00:02:16.015
+Elsősorban a gyártóra, angolul manufacturer.
+
+00:02:16.015 --> 00:02:22.839
+Az importőr, importer, csak megfelelő terméket hozhat be, a forgalmazó,
+
+00:02:22.839 --> 00:02:26.972
+distributor, pedig ellenőrzi a CE-jelölést.
+
+00:02:27.372 --> 00:02:32.494
+Lehet meghatalmazott képviselő is, authorised representative.
+
+00:02:32.494 --> 00:02:37.363
+A nyílt forrás támogatójára, open-source software steward,
+
+00:02:37.363 --> 00:02:39.882
+enyhébb szabályok vonatkoznak.
+
+00:02:40.282 --> 00:02:46.871
+Vigyázat: aki saját márkanéven árul, vagy jelentősen módosítja a terméket,
+
+00:02:46.871 --> 00:02:48.652
+az gyártónak számít.
+
+00:02:49.556 --> 00:02:52.097
+Nem minden termék egyforma.
+
+00:02:52.097 --> 00:02:59.156
+Az alapkategóriában, angolul default, a gyártó maga értékelheti a terméket.
+
+00:02:59.556 --> 00:03:04.296
+A fontos termékeknek, angolul important, két osztálya van.
+
+00:03:04.296 --> 00:03:08.464
+Az elsőben, például jelszókezelőnél vagy routernél,
+
+00:03:08.464 --> 00:03:14.185
+önértékelés csak harmonizált szabvánnyal, angolul harmonised standard,
+
+00:03:14.185 --> 00:03:17.536
+vagy azzal egyenértékű megoldással lehet.
+
+00:03:17.936 --> 00:03:23.356
+A másodikban, például tűzfalnál, már külső fél kell.
+
+00:03:23.756 --> 00:03:30.210
+A kritikus termékeknél, angolul critical, például az intelligens kártyánál,
+
+00:03:30.210 --> 00:03:32.706
+uniós tanúsítás is előírható.
+
+00:03:33.608 --> 00:03:34.901
+Mit követel?
+
+00:03:34.901 --> 00:03:36.302
+Öt feladatot.
+
+00:03:36.302 --> 00:03:42.014
+Az első a kockázatértékelés, angolul risk assessment.
+
+00:03:42.014 --> 00:03:48.588
+A második a biztonságos tervezés, angolul security by design.
+
+00:03:48.988 --> 00:03:55.040
+A harmadik a sérülékenységkezelés, angolul vulnerability handling.
+
+00:03:55.040 --> 00:03:59.258
+A negyedik a jelentéstétel, angolul reporting.
+
+00:03:59.658 --> 00:04:05.588
+Az ötödik a megfelelőség igazolása, angolul conformity assessment.
+
+00:04:06.484 --> 00:04:09.412
+A biztonság a kockázathoz igazodik.
+
+00:04:09.412 --> 00:04:14.265
+Ne legyen a termékben ismert, kihasználható sérülékenység,
+
+00:04:14.265 --> 00:04:19.034
+és legyen alapból biztonságos, angolul secure by default.
+
+00:04:19.434 --> 00:04:25.761
+Védje a hozzáférést, angolul access control, és titkosítsa az adatokat,
+
+00:04:25.761 --> 00:04:27.454
+angolul encryption.
+
+00:04:27.854 --> 00:04:32.348
+Csak a szükséges adatot kezelje, ez a data minimisation,
+
+00:04:32.348 --> 00:04:37.164
+és legyen kicsi a támadási felülete, angolul attack surface.
+
+00:04:38.064 --> 00:04:42.175
+A sérülékenységkezelés alapja a szoftveranyagjegyzék,
+
+00:04:42.175 --> 00:04:45.975
+angolul software bill of materials, röviden SBOM,
+
+00:04:45.975 --> 00:04:49.543
+vagyis az összetevők géppel olvasható listája.
+
+00:04:49.543 --> 00:04:53.964
+Kell hozzá tesztelés és a hibák összehangolt közzététele,
+
+00:04:53.964 --> 00:04:57.454
+angolul coordinated vulnerability disclosure.
+
+00:04:57.854 --> 00:05:02.701
+A támogatási időszak, angolul support period, legalább öt év,
+
+00:05:02.701 --> 00:05:05.801
+vagy a rövidebb várható használati idő.
+
+00:05:05.801 --> 00:05:10.489
+Ez alatt a biztonsági frissítés főszabály szerint ingyenes,
+
+00:05:10.489 --> 00:05:14.224
+és a záró dátumot már vásárláskor közölni kell.
+
+00:05:15.124 --> 00:05:17.965
+A negyedik feladat már most kötelező.
+
+00:05:17.965 --> 00:05:22.957
+Két dolgot kell jelenteni: az aktívan kihasznált sérülékenységet,
+
+00:05:22.957 --> 00:05:26.105
+angolul actively exploited vulnerability,
+
+00:05:26.105 --> 00:05:31.634
+és a termék biztonságát érintő súlyos eseményt, angolul severe incident.
+
+00:05:32.034 --> 00:05:37.724
+Huszonnégy órán belül korai figyelmeztetés, angolul early warning.
+
+00:05:38.124 --> 00:05:43.523
+Hetvenkét órán belül részletes értesítés, angolul notification,
+
+00:05:43.523 --> 00:05:46.094
+ugyancsak a tudomásszerzéstől.
+
+00:05:46.494 --> 00:05:49.841
+Végül zárójelentés, angolul final report:
+
+00:05:49.841 --> 00:05:54.656
+sérülékenységnél legkésőbb a javítás után tizennégy nappal,
+
+00:05:54.656 --> 00:05:59.064
+eseménynél a második értesítés után egy hónapon belül.
+
+00:05:59.464 --> 00:06:04.784
+Mindez egyetlen uniós platformon megy, ez a Single Reporting Platform,
+
+00:06:04.784 --> 00:06:09.116
+és egyszerre jut el a kijelölt CSIRT-hez és az ENISA-hoz.
+
+00:06:09.116 --> 00:06:12.764
+Az érintett felhasználókat is tájékoztatni kell.
+
+00:06:13.664 --> 00:06:16.401
+Az ötödik feladat az igazolás.
+
+00:06:16.401 --> 00:06:22.058
+Először műszaki dokumentáció, angolul technical documentation,
+
+00:06:22.058 --> 00:06:24.704
+benne a kockázatértékeléssel.
+
+00:06:25.104 --> 00:06:30.871
+Aztán az értékelés: saját magunk, vagy bejelentett szervezettel,
+
+00:06:30.871 --> 00:06:32.854
+angolul notified body.
+
+00:06:33.254 --> 00:06:40.696
+Utána jön az EU-megfelelőségi nyilatkozat, angolul EU declaration of conformity,
+
+00:06:40.696 --> 00:06:42.184
+és a CE-jelölés.
+
+00:06:42.584 --> 00:06:46.594
+Az iratokat legalább tíz évig meg kell őrizni.
+
+00:06:47.492 --> 00:06:52.385
+Magyarországon a piacfelügyeleti hatóság az SZTFH.
+
+00:06:52.385 --> 00:06:56.202
+A termék visszahívását is elrendelheti.
+
+00:06:56.602 --> 00:06:59.773
+A bírság legfeljebb tizenöt millió euró,
+
+00:06:59.773 --> 00:07:05.482
+vagy az éves világpiaci forgalom két és fél százaléka, amelyik magasabb.
+
+00:07:05.882 --> 00:07:12.265
+A mikro- és kisvállalkozás gyártó a huszonnégy órás határidő elmulasztásáért nem
+
+00:07:12.265 --> 00:07:13.302
+bírságolható.
+
+00:07:14.200 --> 00:07:17.088
+Hogyan feleljünk meg?
+
+00:07:17.088 --> 00:07:19.151
+Nyolc lépésben.
+
+00:07:19.151 --> 00:07:21.627
+Egy: termékleltár.
+
+00:07:21.627 --> 00:07:25.340
+Kettő: szerep és kategória.
+
+00:07:25.740 --> 00:07:30.596
+Három: a jelentéstétel megszervezése, azonnal.
+
+00:07:30.596 --> 00:07:37.140
+Négy: kockázatértékelés és hiányelemzés, angolul gap analysis.
+
+00:07:37.540 --> 00:07:40.542
+Öt: biztonságos fejlesztés.
+
+00:07:40.542 --> 00:07:46.100
+Hat: szoftveranyagjegyzék és sérülékenységkezelés.
+
+00:07:46.500 --> 00:07:50.427
+Hét: beszállítók és szerződések.
+
+00:07:50.427 --> 00:07:57.300
+Nyolc: dokumentáció és CE-jelölés, 2027 decembere előtt.
+
+00:07:58.204 --> 00:08:03.614
+Összefoglalva: kiberbiztonsági minimum a digitális termékeknek,
+
+00:08:03.614 --> 00:08:06.104
+és a fő felelősség a gyártóé.
+
+00:08:06.504 --> 00:08:12.127
+Biztonságos tervezés, főszabály szerint legalább öt év támogatás,
+
+00:08:12.127 --> 00:08:13.944
+és jelentés már most.
+
+00:08:14.344 --> 00:08:19.466
+A végső határidő 2027. december tizenegyedike.
+
+00:08:19.466 --> 00:08:21.804
+Köszönöm a figyelmet!

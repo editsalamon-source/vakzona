@@ -132,6 +132,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/akademia/cra-zero-to-hero</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/akademia/data-act-zero-to-hero</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>

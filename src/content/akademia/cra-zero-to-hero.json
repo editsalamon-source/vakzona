@@ -1,0 +1,31 @@
+{
+  "leckek": {
+    "01": {
+      "video": "https://vimeo.com/1251796989",
+      "felirat": "01.vtt",
+      "fejezetek": [
+        {
+          "ido": "0:00",
+          "cim": "Miért kell, és mi a CRA?"
+        },
+        {
+          "ido": "1:31",
+          "cim": "Mire és kikre vonatkozik?"
+        },
+        {
+          "ido": "3:33",
+          "cim": "Mit követel?"
+        },
+        {
+          "ido": "6:47",
+          "cim": "Ki ellenőrzi, és mi történhet?"
+        },
+        {
+          "ido": "7:14",
+          "cim": "Útiterv és összefoglalás"
+        }
+      ],
+      "leiras": "Nyolc percben a CRA-ról (Cyber Resilience Act), a kiberrezilienciáról szóló uniós rendeletről (2026. december 1-jei jogállapot): mi ez, mire vonatkozik, mit követel, és hogyan lehet megfelelni neki.\n\n**Fejezetek:**\n- **0:00** Miért kell, és mi a CRA? A sérülékeny okoseszközök, a CE-jelöléshez kötött termékszabály, a viszony a NIS2-höz és a bevezetés lépcsői.\n- **1:31** Mire és kikre vonatkozik? A digitális elemeket tartalmazó termékek, a kivételek, a szereplők és a termékkategóriák.\n- **3:33** Mit követel? Az öt feladat: kockázatértékelés, biztonságos tervezés, sérülékenységkezelés, jelentéstétel és a megfelelőség igazolása.\n- **6:47** Ki ellenőrzi, és mi történhet? A magyar piacfelügyeleti hatóság, a termék visszahívása és a bírságok felső határa.\n- **7:14** Útiterv és összefoglalás: nyolc lépés a termékleltártól a dokumentációig és a CE-jelölésig."
+    }
+  }
+}
