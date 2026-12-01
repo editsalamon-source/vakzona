@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:07.547
+Nulláról végigvesszük a SAMM-et: mi ez, kinek szól, mit mér, hogyan pontozunk vele,
+
+00:00:07.547 --> 00:00:09.730
+és hogyan kezdjünk hozzá.
+
+00:00:10.632 --> 00:00:15.427
+A SAMM angol rövidítés: Software Assurance Maturity Model,
+
+00:00:15.427 --> 00:00:18.982
+vagyis szoftverbiztonsági érettségi modell.
+
+00:00:19.382 --> 00:00:25.239
+Azt vizsgálja, hogyan készíti a szervezet a szoftvert: hol tart most,
+
+00:00:25.239 --> 00:00:26.852
+és merre fejlődjön.
+
+00:00:27.252 --> 00:00:30.375
+Nyílt és ingyenes OWASP-modell.
+
+00:00:30.375 --> 00:00:35.312
+Legfrissebb változata 2026 júliusában jelent meg.
+
+00:00:35.712 --> 00:00:40.272
+Bármilyen szervezethez és fejlesztési módszerhez illik.
+
+00:00:41.172 --> 00:00:43.600
+Mérce és iránytű egyben.
+
+00:00:43.600 --> 00:00:50.582
+Kockázatalapú, angolul risk-driven: mindenki a saját céljait tűzi ki.
+
+00:00:50.982 --> 00:00:54.899
+Nem jogszabály, nem tanúsítvány, és nem verseny:
+
+00:00:54.899 --> 00:00:58.082
+nem kell mindenhol a legmagasabb szint.
+
+00:00:58.482 --> 00:01:05.168
+A Top 10 azt mondja meg, mitől védjünk; az ASVS azt, mit tudjon az alkalmazás;
+
+00:01:05.168 --> 00:01:08.682
+a SAMM pedig azt, mit tudjon a szervezet.
+
+00:01:09.584 --> 00:01:10.841
+Kinek szól?
+
+00:01:10.841 --> 00:01:16.784
+A vezetőnek, aki tudni akarja, mire költsön először.
+
+00:01:17.184 --> 00:01:23.614
+A fejlesztési csapatnak: mit csinál már jól, és mi legyen a következő lépése.
+
+00:01:24.014 --> 00:01:27.851
+És a biztonsági felelősnek: mérhető képet ad,
+
+00:01:27.851 --> 00:01:34.844
+és segíti a kiberreziliencia-rendelet, angolul Cyber Resilience Act, teljesítését.
+
+00:01:35.740 --> 00:01:40.237
+Öt területet mér, angolul business function.
+
+00:01:40.237 --> 00:01:45.960
+Irányítás, angolul Governance; tervezés, angolul Design;
+
+00:01:46.360 --> 00:01:53.639
+megvalósítás, angolul Implementation; ellenőrzés, angolul Verification;
+
+00:01:53.639 --> 00:01:56.920
+üzemeltetés, angolul Operations.
+
+00:01:57.320 --> 00:02:02.806
+Területenként három gyakorlat van, angolul security practice,
+
+00:02:02.806 --> 00:02:08.291
+gyakorlatonként két ág, angolul stream, áganként három szint.
+
+00:02:08.291 --> 00:02:10.090
+Ez kilencven kérdés.
+
+00:02:10.992 --> 00:02:11.952
+Irányítás.
+
+00:02:11.952 --> 00:02:19.826
+Az első gyakorlat a stratégia és mérés, angolul Strategy and Metrics: legyen terv,
+
+00:02:19.826 --> 00:02:21.842
+és mérjük a haladást.
+
+00:02:22.242 --> 00:02:28.072
+A második a szabályzat és megfelelés, angolul Policy and Compliance.
+
+00:02:28.472 --> 00:02:34.036
+A harmadik a képzés és útmutatás, angolul Education and Guidance.
+
+00:02:34.036 --> 00:02:39.429
+Ide tartozik a biztonsági nagykövet, angolul security champion:
+
+00:02:39.429 --> 00:02:42.682
+ő képviseli a csapatban a biztonságot.
+
+00:02:43.580 --> 00:02:44.434
+Tervezés.
+
+00:02:44.434 --> 00:02:49.746
+Az első a fenyegetésfelmérés, angolul Threat Assessment:
+
+00:02:49.746 --> 00:02:53.350
+melyik alkalmazás mennyire kockázatos?
+
+00:02:53.750 --> 00:02:59.310
+A második a biztonsági követelmények, angolul Security Requirements:
+
+00:02:59.310 --> 00:03:02.580
+a saját szoftverre és a beszállítóra is.
+
+00:03:02.980 --> 00:03:08.402
+A harmadik a biztonságos architektúra, angolul Secure Architecture:
+
+00:03:08.402 --> 00:03:11.720
+bevált elvek és jóváhagyott technológiák.
+
+00:03:12.616 --> 00:03:13.869
+Megvalósítás.
+
+00:03:13.869 --> 00:03:19.558
+Az első a biztonságos építés, angolul Secure Build: tudjuk,
+
+00:03:19.558 --> 00:03:23.126
+miből és hogyan áll össze a szoftver.
+
+00:03:23.526 --> 00:03:28.325
+A második a biztonságos telepítés, angolul Secure Deployment:
+
+00:03:28.325 --> 00:03:31.786
+a jelszavak és kulcsok nem kerülnek a kódba.
+
+00:03:32.186 --> 00:03:38.752
+A harmadik a hibakezelés, angolul Defect Management: számon tartjuk a hibákat,
+
+00:03:38.752 --> 00:03:40.436
+és tanulunk belőlük.
+
+00:03:41.340 --> 00:03:42.365
+Ellenőrzés.
+
+00:03:42.365 --> 00:03:48.704
+Az első az architektúra értékelése, angolul Architecture Assessment:
+
+00:03:48.704 --> 00:03:51.780
+megvannak-e a szükséges védelmek?
+
+00:03:52.180 --> 00:03:58.662
+A második a követelményalapú tesztelés, angolul Requirements-driven Testing:
+
+00:03:58.662 --> 00:03:59.600
+működnek-e?
+
+00:04:00.000 --> 00:04:04.884
+A harmadik a biztonsági tesztelés, angolul Security Testing:
+
+00:04:04.884 --> 00:04:09.280
+automatikus vizsgálat széles körben, szakértői mélyen.
+
+00:04:10.184 --> 00:04:11.451
+Üzemeltetés.
+
+00:04:11.451 --> 00:04:19.684
+Az első az incidenskezelés, angolul Incident Management: észlelés és reagálás.
+
+00:04:20.084 --> 00:04:25.188
+A második a környezet kezelése, angolul Environment Management:
+
+00:04:25.188 --> 00:04:30.617
+megerősített beállítások, angolul hardening, és rendszeres javítás,
+
+00:04:30.617 --> 00:04:31.994
+angolul patching.
+
+00:04:32.394 --> 00:04:37.231
+A harmadik a működés kezelése, angolul Operational Management:
+
+00:04:37.231 --> 00:04:41.444
+az adatok védelme és az elavult rendszerek kivezetése.
+
+00:04:42.340 --> 00:04:48.462
+Áganként három érettségi szint van, angolul maturity level.
+
+00:04:48.462 --> 00:04:50.330
+Nulláról indulunk.
+
+00:04:50.730 --> 00:04:55.676
+Példa a fenyegetésmodellezés, angolul threat modeling.
+
+00:04:55.676 --> 00:05:01.630
+Az első szint eseti, angolul ad hoc: egyszerű listával dolgozunk.
+
+00:05:02.030 --> 00:05:07.940
+A második megismételhető, angolul repeatable: egységes a módszer,
+
+00:05:07.940 --> 00:05:09.850
+képzettek a csapatok.
+
+00:05:10.250 --> 00:05:15.807
+A harmadik a folyamatos fejlesztés, angolul continuous improvement:
+
+00:05:15.807 --> 00:05:17.880
+a tanulságokat beépítjük.
+
+00:05:18.784 --> 00:05:21.833
+Négyféle válasz lehetséges.
+
+00:05:21.833 --> 00:05:25.334
+Ha a válasz nem, az nulla pont.
+
+00:05:25.734 --> 00:05:30.824
+Ha néhány alkalmazásnál csináljuk, huszonöt századpont.
+
+00:05:31.224 --> 00:05:34.824
+Ha legalább a felénél, fél pont.
+
+00:05:35.224 --> 00:05:39.374
+Ha a többségnél vagy az összesnél, egy pont.
+
+00:05:39.774 --> 00:05:46.710
+De minden kérdéshez minőségi feltétel is tartozik, angolul quality criteria.
+
+00:05:46.710 --> 00:05:49.904
+Ha nem teljesül mind, a válasz nem.
+
+00:05:50.804 --> 00:05:53.509
+Nézzünk egy kitalált példát!
+
+00:05:53.509 --> 00:05:57.663
+Áganként három kérdés van, szintenként egy.
+
+00:05:57.663 --> 00:06:02.204
+Az egyik ágban a három válasz összege fél pont.
+
+00:06:02.604 --> 00:06:06.904
+A másikban egy meg fél, vagyis másfél.
+
+00:06:07.304 --> 00:06:13.874
+A gyakorlat pontszáma, angolul score, a két ág átlaga: itt pontosan egy.
+
+00:06:14.776 --> 00:06:17.290
+A terület három gyakorlatból áll.
+
+00:06:17.290 --> 00:06:22.624
+A tervezés három gyakorlata egy, fél és másfél pontos: az átlaguk egy,
+
+00:06:22.624 --> 00:06:24.376
+ez a terület pontszáma.
+
+00:06:24.776 --> 00:06:31.836
+Az összpontszám az öt terület átlaga: a példában ez is egy, a lehetséges háromból.
+
+00:06:32.732 --> 00:06:37.653
+A felmérés eredménye a kiinduló állapot, angolul baseline:
+
+00:06:37.653 --> 00:06:40.792
+kitalált példánkban ezek a kék sávok.
+
+00:06:41.192 --> 00:06:47.592
+Mellé gyakorlatonként kitűzzük a célt, angolul target, a kockázatok szerint:
+
+00:06:47.592 --> 00:06:49.192
+ezek a sárga jelek.
+
+00:06:49.592 --> 00:06:54.736
+A kettő közötti eltérés, angolul gap, a tennivaló.
+
+00:06:54.736 --> 00:06:59.572
+A csupa hármas nem reális, és nem is szükséges.
+
+00:07:00.472 --> 00:07:03.016
+Az útiterv hat lépés.
+
+00:07:03.016 --> 00:07:11.132
+Egy: előkészítés, angolul Prepare; kettő: felmérés, angolul Assess.
+
+00:07:11.532 --> 00:07:15.564
+Három: célkitűzés, angolul Set the Target.
+
+00:07:15.564 --> 00:07:22.476
+Négy: tervezés, angolul Define the Plan; ez jellemzően négy-hat szakasz,
+
+00:07:22.476 --> 00:07:25.452
+egyenként három-tizenkét hónap.
+
+00:07:25.852 --> 00:07:30.683
+Öt: megvalósítás, angolul Implement.
+
+00:07:30.683 --> 00:07:35.112
+Hat: bevezetés, angolul Roll Out.
+
+00:07:36.012 --> 00:07:41.222
+A kezdéshez elég a SAMM Toolbox, egy ingyenes táblázat.
+
+00:07:41.622 --> 00:07:45.602
+Online eszköz a SAMMwise és a külső SAMMY.
+
+00:07:46.002 --> 00:07:51.192
+A SAMM Benchmark névtelen adatokkal segíti az összehasonlítást,
+
+00:07:51.592 --> 00:07:58.042
+a megfeleltetések, angolul mapping, pedig más keretrendszerekkel kötik össze.
+
+00:07:58.442 --> 00:08:04.832
+A mesterséges intelligenciára nincs külön gyakorlat, de készül hozzá útmutató.
+
+00:08:05.728 --> 00:08:10.907
+Összefoglalva: a SAMM a szervezet érettségét méri, öt területen,
+
+00:08:10.907 --> 00:08:14.468
+tizenöt gyakorlattal és kilencven kérdéssel.
+
+00:08:14.868 --> 00:08:20.508
+A pontszám nulla és három között van, és nem kell mindenhol hármas.
+
+00:08:20.908 --> 00:08:24.259
+Mérünk, fejlődünk, és újramérünk.
+
+00:08:24.259 --> 00:08:31.875
+Aki ma egyetlen csapattal elkezdi a felmérést, már megtette az első lépést.
+
+00:08:31.875 --> 00:08:34.008
+Köszönöm a figyelmet!

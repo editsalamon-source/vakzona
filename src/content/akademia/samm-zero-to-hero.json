@@ -1,0 +1,31 @@
+{
+  "leckek": {
+    "01": {
+      "video": "https://vimeo.com/1251798322",
+      "felirat": "01.vtt",
+      "fejezetek": [
+        {
+          "ido": "0:00",
+          "cim": "Mi a SAMM?"
+        },
+        {
+          "ido": "1:09",
+          "cim": "Kinek szól?"
+        },
+        {
+          "ido": "1:35",
+          "cim": "Mit mér?"
+        },
+        {
+          "ido": "4:42",
+          "cim": "Hogyan pontozzunk?"
+        },
+        {
+          "ido": "6:32",
+          "cim": "Hogyan kezdjünk hozzá?"
+        }
+      ],
+      "leiras": "Nyolc és fél percben a SAMM-ről (Software Assurance Maturity Model), az OWASP szoftverbiztonsági érettségi modelljéről (2026. decemberi állapot): mi ez, kinek szól, mit mér, hogyan pontozzunk vele, és hogyan kezdjünk hozzá.\n\n**Fejezetek:**\n- **0:00** Mi a SAMM? Mérce és iránytű a szervezetnek, és az, hogy mi nem: nem jogszabály, nem tanúsítvány, nem verseny.\n- **1:09** Kinek szól? Vezető és megrendelő, fejlesztési csapat, biztonsági felelős és auditor.\n- **1:35** Mit mér? Az öt terület (irányítás, tervezés, megvalósítás, ellenőrzés, üzemeltetés) és a tizenöt gyakorlat.\n- **4:42** Hogyan pontozzunk? Az érettségi szintek, a kilencven kérdés négyféle válasza, és a pontszám kitalált példán kiszámolva.\n- **6:32** Hogyan kezdjünk hozzá? Kiinduló állapot, cél és eltérés, hat lépéses útiterv, ingyenes eszközök és összefoglalás."
+    }
+  }
+}
