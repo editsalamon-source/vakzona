@@ -1,0 +1,31 @@
+{
+  "leckek": {
+    "01": {
+      "video": "https://vimeo.com/1251720719",
+      "felirat": "01.vtt",
+      "fejezetek": [
+        {
+          "ido": "0:00",
+          "cim": "Mi az OWASP?"
+        },
+        {
+          "ido": "1:13",
+          "cim": "Kinek szól?"
+        },
+        {
+          "ido": "1:45",
+          "cim": "A tíz kockázat"
+        },
+        {
+          "ido": "5:38",
+          "cim": "Több mint egy lista"
+        },
+        {
+          "ido": "6:53",
+          "cim": "Útiterv és összefoglalás"
+        }
+      ],
+      "leiras": "Nyolc percben az OWASP-ról, a nyílt, világméretű alkalmazásbiztonsági projektről (2026. decemberi állapot): mi ez, kinek szól, mi a tíz legfontosabb kockázat, és hogyan védjük meg az alkalmazásainkat.\n\n**Fejezetek:**\n- **0:00** Mi az OWASP? A nonprofit közösség, a Top 10, és az, hogy mi nem: nem jogszabály, nem tanúsítvány, nem teljes ellenőrzőlista.\n- **1:13** Kinek szól? Fejlesztő és tesztelő, megrendelő és vezető, biztonsági felelős és auditor.\n- **1:45** A tíz kockázat: a 2025-ös Top 10 a hibás hozzáférés-szabályozástól a kivételes helyzetek hibás kezeléséig, példákkal és védelemmel.\n- **5:38** Több mint egy lista: a nyelvi modellek és az MI-ágensek saját listái, és az OWASP ingyenes eszköztára.\n- **6:53** Útiterv és összefoglalás: hét lépés a leltártól a folyamatos naplózásig, frissítésig és érettségmérésig."
+    }
+  }
+}

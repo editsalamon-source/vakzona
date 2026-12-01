@@ -17,7 +17,7 @@ const AKADEMIA = {
   leirasok: {
     mi: "Videós tanfolyamok a mesterséges intelligenciáról: az alapoktól a módszertanon és az ágenseken át a vállalati bevezetésig.",
     tudomany: "Videós tanfolyamok tudományos témákban.",
-    szabalyzat: "Videós tanfolyamok az uniós szabályozásról: mi a lényeg, kire vonatkozik, mit követel, és hogyan lehet megfelelni neki.",
+    szabalyzat: "Videós tanfolyamok az uniós szabályozásról és a biztonsági ajánlásokról: mi a lényeg, kire vonatkozik, mit vár el, és hogyan lehet megfelelni neki.",
     uzlet: "Videós tanfolyamok az üzleti munka módszereiről: az igények feltárásától a követelményeken át a megoldás bevezetéséig és értékeléséig.",
   },
 };

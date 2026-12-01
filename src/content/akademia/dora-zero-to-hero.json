@@ -1,0 +1,31 @@
+{
+  "leckek": {
+    "01": {
+      "video": "https://vimeo.com/1251720809",
+      "felirat": "01.vtt",
+      "fejezetek": [
+        {
+          "ido": "0:00",
+          "cim": "Miért kell, és mi a DORA?"
+        },
+        {
+          "ido": "1:10",
+          "cim": "Kikre vonatkozik?"
+        },
+        {
+          "ido": "2:07",
+          "cim": "Mit követel?"
+        },
+        {
+          "ido": "5:57",
+          "cim": "Ki ellenőrzi, és mi történhet?"
+        },
+        {
+          "ido": "6:24",
+          "cim": "Útiterv és összefoglalás"
+        }
+      ],
+      "leiras": "Hét és fél percben a DORA-ról, az Európai Unió rendeletéről a pénzügyi ágazat digitális működési rezilienciájáról (2026. novemberi jogállapot): mi ez, kikre vonatkozik, mit követel, és hogyan lehet megfelelni neki.\n\n**Fejezetek:**\n- **0:00** Miért kell, és mi a DORA? A közös informatikai függőség, a digitális működési reziliencia és a viszony a NIS2-höz.\n- **1:10** Kikre vonatkozik? Húszféle pénzügyi szervezet, az informatikai szolgáltatóik és az arányosság.\n- **2:07** Mit követel? Az öt pillér: IKT-kockázatkezelés, események bejelentése, rezilienciatesztelés, a szolgáltatók kockázata és információmegosztás, vezetői felelősséggel.\n- **5:57** Ki ellenőrzi, és mi történhet? A Magyar Nemzeti Bank felügyelete, a szankciók és a bejelentést egyszerűsítő, még el nem fogadott javaslat.\n- **6:24** Útiterv és összefoglalás: nyolc lépés az érintettség tisztázásától a tesztelésig és a folyamatos javításig."
+    }
+  }
+}

@@ -138,6 +138,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/akademia/dora-zero-to-hero</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/akademia/gdpr-zero-to-hero</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -158,6 +164,12 @@
   <url>
     <loc>https://vakzona.com/akademia/nis2-zero-to-hero</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vakzona.com/akademia/owasp-zero-to-hero</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -805,7 +805,60 @@ function Tesztsor() {
   );
 }
 
+// Bogár (OWASP zero to hero): webalkalmazás ablaka tíz sorral (a tíz kockázat), előtte nagyítókörben narancs programhiba-bogár.
+function Bogar() {
+  return (
+    <>
+      <rect x="50" y="36" width="260" height="214" rx="12" fill={BG} strokeWidth="1.5" />
+      <line x1="50" y1="64" x2="310" y2="64" strokeWidth="1.5" />
+      {[68, 82, 96].map((x) => <circle key={x} cx={x} cy="50" r="3.5" strokeWidth="1.2" />)}
+      {Array.from({ length: 10 }, (_, i) => (
+        <g key={i} opacity="0.65">
+          <circle cx="72" cy={80 + i * 17} r="3.5" strokeWidth="1.2" />
+          <line x1="86" y1={80 + i * 17} x2={258 - i * 13} y2={80 + i * 17} strokeWidth="5" opacity="0.35" />
+        </g>
+      ))}
+      <circle cx="272" cy="186" r="70" fill={BG} strokeWidth="1.5" />
+      <circle cx="272" cy="186" r="70" fill={A} fillOpacity="0.06" stroke={A} strokeWidth="1.5" strokeDasharray="4 5" />
+      <g stroke={A} strokeWidth="2">
+        <path d="M253 163 q19 -30 38 0" fill={A} fillOpacity="0.9" />
+        <path d="M262 148 l-9 -13 M282 148 l9 -13" />
+        <ellipse cx="272" cy="194" rx="24" ry="33" fill={A} fillOpacity="0.16" />
+        <line x1="272" y1="162" x2="272" y2="227" />
+        <path d="M250 180 l-20 -10 M248 196 h-24 M251 211 l-18 14 M294 180 l20 -10 M296 196 h24 M293 211 l18 14" />
+      </g>
+    </>
+  );
+}
+
+// Rugók (DORA zero to hero): pénzintézet öt rugón (az öt pillér) egy kiszolgálósoron, a középső rugó narancs.
+function Rugok() {
+  const spring = (x) => `M${x} 166 ${[0, 1, 2, 3, 4].map((j) => `L${x + (j % 2 ? -13 : 13)} ${173 + j * 10}`).join(" ")} L${x} 222`;
+  return (
+    <>
+      <path d="M86 78 L200 34 L314 78 Z" fill="currentColor" fillOpacity="0.05" strokeWidth="1.5" strokeLinejoin="round" />
+      <circle cx="200" cy="60" r="8" strokeWidth="1.5" />
+      <rect x="96" y="78" width="208" height="12" fill={BG} strokeWidth="1.5" />
+      {[112, 164, 216, 268].map((x) => (
+        <rect key={x} x={x} y="90" width="20" height="50" fill="currentColor" fillOpacity="0.05" strokeWidth="1.5" />
+      ))}
+      <rect x="80" y="140" width="240" height="14" fill={BG} strokeWidth="1.5" />
+      <line x1="64" y1="160" x2="336" y2="160" strokeWidth="2" />
+      {[96, 148, 200, 252, 304].map((x, i) => (
+        <path key={x} d={spring(x)} stroke={i === 2 ? A : "currentColor"} strokeWidth={i === 2 ? 3 : 1.5} strokeLinejoin="round" />
+      ))}
+      <rect x="64" y="226" width="272" height="36" rx="6" fill={BG} strokeWidth="1.5" />
+      {[84, 98, 112].map((x) => <circle key={x} cx={x} cy="244" r="3.5" strokeWidth="1.2" />)}
+      {[0, 1, 2, 3, 4, 5].map((i) => <line key={i} x1={200 + i * 20} y1="237" x2={200 + i * 20} y2="251" strokeWidth="1.5" opacity="0.5" />)}
+      <path d="M40 92 q-12 22 0 44 M360 92 q12 22 0 44" stroke={A} strokeWidth="1.5" opacity="0.8" />
+      <path d="M54 100 q-8 14 0 28 M346 100 q8 14 0 28" strokeWidth="1.2" opacity="0.5" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  bogar: Bogar,
+  rugok: Rugok,
   tesztsor: Tesztsor,
   ketoldal: KetOldal,
   merleg: Merleg,

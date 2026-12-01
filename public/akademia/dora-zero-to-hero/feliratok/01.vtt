@@ -1,0 +1,289 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:06.313
+Ebben a videóban nulláról végigvesszük a DORA-t: mi ez, kikre vonatkozik,
+
+00:00:06.313 --> 00:00:10.020
+mit követel, és hogyan lehet megfelelni neki.
+
+00:00:10.920 --> 00:00:14.636
+A pénzügyi szolgáltatás ma informatika.
+
+00:00:14.636 --> 00:00:21.020
+Ha leáll a rendszer, nincs fizetés, nincs hitel, nincs kárrendezés.
+
+00:00:21.420 --> 00:00:26.706
+Sok intézmény ráadásul ugyanarra a néhány felhőszolgáltatóra épít:
+
+00:00:26.706 --> 00:00:29.990
+egyetlen hiba egyszerre sokakat érinthet.
+
+00:00:30.390 --> 00:00:35.860
+A szabályok pedig korábban országonként és ágazatonként eltértek.
+
+00:00:36.764 --> 00:00:40.564
+A DORA uniós rendelet a pénzügyi ágazatnak.
+
+00:00:40.564 --> 00:00:45.954
+A név az angol Digital Operational Resilience Act rövidítése.
+
+00:00:46.354 --> 00:00:52.264
+Közvetlenül alkalmazandó, 2025. január tizenhetedike óta.
+
+00:00:52.664 --> 00:00:57.283
+A lényege a digitális működési reziliencia: az a képesség,
+
+00:00:57.283 --> 00:01:01.664
+hogy a szervezet zavar idején is megbízhatóan működjön.
+
+00:01:02.064 --> 00:01:05.328
+A NIS2-höz képest ágazati különszabály:
+
+00:01:05.328 --> 00:01:09.094
+a pénzügyi szervezeteknél a DORA az irányadó.
+
+00:01:09.992 --> 00:01:11.562
+Kikre vonatkozik?
+
+00:01:11.562 --> 00:01:18.948
+Húszféle pénzügyi szervezetre, angolul financial entity: bankokra, biztosítókra,
+
+00:01:18.948 --> 00:01:23.842
+befektetési cégekre, kriptoszolgáltatókra és másokra.
+
+00:01:24.242 --> 00:01:30.755
+És az informatikai szolgáltatóikra, angolul ICT third-party service provider:
+
+00:01:30.755 --> 00:01:34.562
+ezek felhő-, szoftver- vagy üzemeltető cégek.
+
+00:01:34.962 --> 00:01:39.212
+Magyarországon a pénzügyi vállalkozásokra is.
+
+00:01:40.108 --> 00:01:42.013
+Mindenkire ugyanúgy?
+
+00:01:42.013 --> 00:01:49.158
+Nem: a szabályokat arányosan kell alkalmazni, angolul ez a proportionality.
+
+00:01:49.558 --> 00:01:53.620
+Néhány kisebb szereplőnek egyszerűsített keret is elég,
+
+00:01:53.620 --> 00:01:57.238
+nálunk például a legtöbb pénzügyi vállalkozásnak.
+
+00:01:57.638 --> 00:02:01.015
+A mikrovállalkozásoknak kevesebb az előírás,
+
+00:02:01.015 --> 00:02:06.158
+a kis és közepes biztosításközvetítők pedig kívül esnek a hatályon.
+
+00:02:07.056 --> 00:02:08.427
+Mit követel?
+
+00:02:08.427 --> 00:02:09.684
+Öt pillért.
+
+00:02:09.684 --> 00:02:16.539
+Az első az IKT-kockázatkezelés, angolul ICT risk management.
+
+00:02:16.539 --> 00:02:22.366
+Az IKT az információs és kommunikációs technológia.
+
+00:02:22.766 --> 00:02:29.259
+A második az események kezelése és bejelentése, angolul incident reporting.
+
+00:02:29.259 --> 00:02:34.626
+A harmadik a rezilienciatesztelés, angolul resilience testing.
+
+00:02:35.026 --> 00:02:40.608
+A negyedik a harmadik felek kockázata, angolul third-party risk.
+
+00:02:40.608 --> 00:02:46.016
+Az ötödik az információmegosztás, angolul information sharing.
+
+00:02:46.916 --> 00:02:52.516
+Az alap a vezetői felelősség: a végső felelős a vezető testület,
+
+00:02:52.516 --> 00:02:54.616
+angolul management body.
+
+00:02:55.016 --> 00:02:59.422
+Jóváhagyja a stratégiát, a terveket és a költségvetést,
+
+00:02:59.422 --> 00:03:02.626
+és a tagjai rendszeresen képzik magukat.
+
+00:03:03.026 --> 00:03:08.496
+Fontos elv: a feladat kiszervezhető, a felelősség nem.
+
+00:03:09.400 --> 00:03:13.585
+Az első pillér hat lépés körforgása.
+
+00:03:13.585 --> 00:03:19.397
+Azonosítás, angolul identification: mi függ mitől.
+
+00:03:19.397 --> 00:03:25.790
+Védelem, protection: hozzáférés, titkosítás, javítások.
+
+00:03:26.190 --> 00:03:31.128
+Észlelés, detection: gyorsan vegyük észre a bajt.
+
+00:03:31.128 --> 00:03:37.980
+Reagálás, response: folytonossági tervek, legalább évente tesztelve.
+
+00:03:38.380 --> 00:03:44.442
+Helyreállítás, recovery: mentés és visszaállítás.
+
+00:03:44.442 --> 00:03:47.040
+És tanulás, learning.
+
+00:03:47.940 --> 00:03:54.155
+A második pillér: a jelentős eseményt, angolul major ICT-related incident,
+
+00:03:54.155 --> 00:03:57.010
+be kell jelenteni a felügyeletnek.
+
+00:03:57.410 --> 00:04:01.388
+A minősítéstől négy órán belül kezdeti értesítés,
+
+00:04:01.388 --> 00:04:05.690
+de legkésőbb huszonnégy órával a tudomásszerzés után.
+
+00:04:06.090 --> 00:04:11.110
+Az értesítéstől hetvenkét órán belül időközi jelentés.
+
+00:04:11.510 --> 00:04:17.320
+Ettől számítva egy hónapon belül zárójelentés, a kiváltó okkal.
+
+00:04:17.720 --> 00:04:23.310
+Ha az ügyfelek pénzügyi érdeke is sérül, őket is tájékoztatni kell.
+
+00:04:24.208 --> 00:04:26.646
+A harmadik pillér a tesztelés.
+
+00:04:26.646 --> 00:04:32.740
+A kritikus vagy fontos funkciók rendszereit legalább évente vizsgálni kell,
+
+00:04:32.740 --> 00:04:34.528
+független tesztelővel.
+
+00:04:34.928 --> 00:04:39.376
+A kijelölt szervezeteknél legalább háromévente jön a TLPT,
+
+00:04:39.376 --> 00:04:45.128
+angolul threat-led penetration testing: szimulált támadás, éles rendszeren.
+
+00:04:45.528 --> 00:04:50.038
+A mikrovállalkozásoknak egyszerűbb tesztelés is elég.
+
+00:04:50.940 --> 00:04:54.288
+A negyedik pillér a szolgáltatók kockázata.
+
+00:04:54.288 --> 00:04:58.336
+Minden IKT-szerződésről nyilvántartást kell vezetni,
+
+00:04:58.336 --> 00:05:00.827
+angolul register of information,
+
+00:05:00.827 --> 00:05:05.887
+a kritikus vagy fontos funkciókhoz pedig kilépési stratégia kell,
+
+00:05:05.887 --> 00:05:07.600
+angolul exit strategy.
+
+00:05:08.000 --> 00:05:14.023
+A szerződésnek kötelező elemei vannak: szolgáltatási szintek, helyszínek,
+
+00:05:14.023 --> 00:05:18.560
+felmondás; kritikus vagy fontos funkciónál auditjog is.
+
+00:05:18.960 --> 00:05:23.540
+Ha beszállítók vagyunk, ezekkel mi is találkozunk.
+
+00:05:24.440 --> 00:05:30.247
+A kritikus IKT-szolgáltatókat az Unió közvetlenül felvigyázza,
+
+00:05:30.247 --> 00:05:32.495
+angolul ez az oversight.
+
+00:05:32.495 --> 00:05:37.740
+Az első, 2025 novemberi listán tizenkilenc cég szerepel.
+
+00:05:38.140 --> 00:05:42.042
+Ha nem működnek együtt, naponta bírságot kaphatnak,
+
+00:05:42.042 --> 00:05:47.780
+legfeljebb a napi világpiaci forgalmuk egy százalékát, legfeljebb fél évig.
+
+00:05:48.180 --> 00:05:50.242
+Az ötödik pillér önkéntes:
+
+00:05:50.242 --> 00:05:56.270
+a szervezetek megoszthatják egymással a fenyegetésekről szóló információkat.
+
+00:05:57.172 --> 00:06:01.055
+Magyarországon a felügyelet a Magyar Nemzeti Bank.
+
+00:06:01.055 --> 00:06:06.723
+A bankok és a pénzügyi vállalkozások a nemzeti incidenskezelő központnak,
+
+00:06:06.723 --> 00:06:08.742
+a CSIRT-nek is jelentenek.
+
+00:06:09.142 --> 00:06:13.633
+A pénzügyi szervezetekre nincs egységes uniós bírságplafon:
+
+00:06:13.633 --> 00:06:16.602
+a szankciókat a tagállam állapítja meg.
+
+00:06:17.002 --> 00:06:23.312
+És figyeljük a Digital Omnibus javaslatot, mert egyszerűsítheti a bejelentést.
+
+00:06:24.216 --> 00:06:26.894
+És hogyan feleljünk meg?
+
+00:06:26.894 --> 00:06:28.567
+Nyolc lépésben.
+
+00:06:28.567 --> 00:06:32.360
+Egy: melyik keret vonatkozik ránk?
+
+00:06:32.360 --> 00:06:38.496
+Kettő: vezetői mandátum, felelőssel és költségvetéssel.
+
+00:06:38.896 --> 00:06:44.084
+Három: leltár a rendszerekről és szerződésekről.
+
+00:06:44.084 --> 00:06:48.516
+Négy: hiányelemzés, angolul gap analysis.
+
+00:06:48.916 --> 00:06:52.651
+Öt: keretrendszer és stratégia.
+
+00:06:52.651 --> 00:06:56.506
+Hat: begyakorolt eseménykezelés.
+
+00:06:56.906 --> 00:07:01.630
+Hét: rendbe tett szerződések és nyilvántartás.
+
+00:07:01.630 --> 00:07:05.636
+Nyolc: tesztelés és folyamatos javítás.
+
+00:07:06.540 --> 00:07:12.237
+Összefoglalva: a DORA a pénzügyi ágazat digitális rezilienciájáról szól,
+
+00:07:12.237 --> 00:07:16.430
+húszféle pénzügyi szervezetnek és a szolgáltatóiknak.
+
+00:07:16.830 --> 00:07:23.348
+Öt pillér, vezetői felelősséggel, és bejelentés négy óra, hetvenkét óra,
+
+00:07:23.348 --> 00:07:25.520
+illetve egy hónap alatt.
+
+00:07:25.920 --> 00:07:31.273
+A cél nem a papír, hanem hogy zavar idején is működjünk.
+
+00:07:31.273 --> 00:07:33.280
+Köszönöm a figyelmet!
