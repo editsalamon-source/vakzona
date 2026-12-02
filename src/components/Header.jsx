@@ -7,6 +7,7 @@ import analyses, { getCategories } from "../data/analyses";
 import courses, { AKADEMIA, formatLength, getAcademyCategories } from "../data/akademia";
 import { readProgress } from "../utils/haladas";
 import { FIOK, useAccount, isAdmin } from "../utils/fiok";
+import { useAdvent } from "../utils/advent";
 import { FIZETES } from "../data/fizetes";
 import { useCart } from "../utils/kosar";
 import HeaderCSS from "../css/Header.module.css";
@@ -141,6 +142,7 @@ function AdminLink() {
 // Akadémia fölé víve legördülő panel nyílik; keskenyen és érintőképernyőn sima link marad.
 function Header() {
   const latest = analyses[0];
+  const { season } = useAdvent();
 
   return (
     <header className={HeaderCSS.header}>
@@ -162,6 +164,16 @@ function Header() {
             </NavLink>
             <AcademyPanel />
           </div>
+          {season && (
+            <NavLink to="/advent" className={active(HeaderCSS.advent)} aria-label="Advent: adventi naptár" title="Adventi naptár">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9" />
+                <path d="m9.5 4.5 2.5 2 2.5-2M9.5 19.5l2.5-2 2.5 2" />
+              </svg>
+              <span>Advent</span>
+            </NavLink>
+          )}
           <NavLink to="/rolunk" className={active(HeaderCSS.about)}>
             Rólam
           </NavLink>

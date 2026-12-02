@@ -29,6 +29,10 @@ const seo = {
       { title: `${k.name} tanfolyamok – ${AKADEMIA.name}`, description: AKADEMIA.leirasok[k.slug] },
     ]),
   ),
+  "/advent": {
+    title: "Adventi naptár – Vakzóna",
+    description: "Adventi naptár munkahelyi humorral: december 1-jétől 24-éig naponta kinyílik egy ablak, mögötte egy abszurd bölcsesség a munkáról.",
+  },
   "/rolunk": {
     title: "Rólam – Vakzóna",
     description: "Salamon Edit, a Vakzóna szerzője: miről és hogyan írok, és mit kínál az Akadémia. Kérdések, adatok és összehasonlítások a hírek helyett, gyakorlati videós tanfolyamok.",

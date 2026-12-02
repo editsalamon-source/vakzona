@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Logo from "./Logo";
 import KATEGORIAK from "../data/kategoriak";
 import { AKADEMIA, getAcademyCategories } from "../data/akademia";
+import { useAdvent } from "../utils/advent";
 import { FIOK } from "../utils/fiok";
 import FooterCSS from "../css/Footer.module.css";
 
 function Footer() {
+  const { season } = useAdvent();
   return (
     <footer className={FooterCSS.footer}>
       <div className="wrap">
@@ -41,6 +43,7 @@ function Footer() {
           <div className={FooterCSS.col}>
             <span className={FooterCSS.label}>Vakzóna</span>
             <Link to="/">Főoldal</Link>
+            {season && <Link to="/advent">Adventi naptár</Link>}
             <Link to="/rolunk">Rólam</Link>
             {FIOK && <Link to="/fiok">Fiók</Link>}
             {FIOK && <Link to="/adatkezeles">Adatkezelés</Link>}
