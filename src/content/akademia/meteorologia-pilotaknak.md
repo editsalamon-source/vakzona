@@ -1,5 +1,5 @@
 ---
-cím: Meteorológia pilótáknak
+cím: Meteorológia érthetően – repülésmeteorológiával
 alcím: A légkörtől a szélen át a felhőkig: közérthető repülésmeteorológia a PPL-elmélethez, modulonként repülési leckével
 dátum: 2026-12-02
 kategória: Tudomány
@@ -9,7 +9,7 @@ bemutató: https://vimeo.com/1251945583
 ízelítő: 08 | https://vimeo.com/1251945977
 ízelítő: 17 | https://vimeo.com/1251945395
 logó: logo.svg
-logó felirat: Meteorológia pilótáknak
+logó felirat: Meteorológia érthetően
 modul: 1. rész · A légkör
 lecke: 01 | Egyórányira a világűr | 7:45
 lecke: 02 | Miért nem a Nap fűt? | 7:05

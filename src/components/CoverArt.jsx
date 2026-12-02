@@ -916,7 +916,7 @@ function Radar() {
   );
 }
 
-// Szélzsák (Meteorológia pilótáknak): árboc, a szélben kifeszülő csíkos zsák, mögötte izobárok és két felhő,
+// Szélzsák (Meteorológia érthetően): árboc, a szélben kifeszülő csíkos zsák, mögötte izobárok és két felhő,
 // a narancs elem a zsák végső csíkja.
 function Szelzsak() {
   const seg = (i) => {
