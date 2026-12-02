@@ -953,7 +953,42 @@ function Szelzsak() {
   );
 }
 
+// Érintettek (FRIA zero to hero): hatpontos ellenőrzőlap, mellette az érintettek csoportja, a nagyító alatt a narancs alak.
+function Erintettek() {
+  const people = [[250, 104], [310, 104], [220, 172], [280, 172], [340, 172]];
+  return (
+    <>
+      <rect x="56" y="64" width="124" height="176" rx="6" fill="currentColor" fillOpacity="0.04" strokeWidth="1.5" />
+      <rect x="98" y="56" width="40" height="14" rx="3" fill={BG} strokeWidth="1.5" />
+      {[0, 1, 2, 3, 4, 5].map((i) => {
+        const y = 94 + i * 25;
+        const done = i < 5;
+        const c = i === 4 ? A : "currentColor";
+        return (
+          <g key={i}>
+            <rect x="70" y={y - 7} width="13" height="13" rx="2" fill={BG} strokeWidth="1.2" />
+            {done && <path d={`M72 ${y} l4 4 l8 -9`} stroke={c} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />}
+            <line x1="94" y1={y} x2={i % 2 ? 150 : 164} y2={y} strokeWidth="1.2" opacity="0.6" />
+          </g>
+        );
+      })}
+      {people.map(([x, y], i) => {
+        const hot = i === 3;
+        return (
+          <g key={i} stroke={hot ? A : "currentColor"}>
+            <circle cx={x} cy={y} r="11" fill={hot ? A : BG} strokeWidth="1.5" />
+            <path d={`M${x - 19} ${y + 42} q0 -25 19 -25 t19 25`} fill={hot ? A : "currentColor"} fillOpacity={hot ? 0.25 : 0.06} strokeWidth="1.5" strokeLinejoin="round" />
+          </g>
+        );
+      })}
+      <circle cx="280" cy="186" r="40" stroke={A} strokeWidth="2" />
+      <line x1="309" y1="215" x2="334" y2="240" stroke={A} strokeWidth="4" strokeLinecap="round" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  erintettek: Erintettek,
   szelzsak: Szelzsak,
   radar: Radar,
   router: Router,

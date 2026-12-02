@@ -1,0 +1,295 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:06.669
+Nulláról végigvesszük a FRIA-t, vagyis az alapjogi hatásvizsgálatot: mi ez,
+
+00:00:06.669 --> 00:00:11.680
+kinek kell, mit tartalmaz, hogyan készítsük el, és mikorra.
+
+00:00:12.576 --> 00:00:17.793
+A FRIA angol rövidítés: Fundamental Rights Impact Assessment,
+
+00:00:17.793 --> 00:00:20.616
+magyarul alapjogi hatásvizsgálat.
+
+00:00:21.016 --> 00:00:22.217
+Az AI Act 27.
+
+00:00:22.217 --> 00:00:28.406
+cikke írja elő, a nagy kockázatú MI-rendszerek egyes alkalmazóinak.
+
+00:00:28.806 --> 00:00:34.110
+Akkor kell elvégezni, mielőtt a rendszert először használatba vesszük,
+
+00:00:34.110 --> 00:00:37.596
+és frissíteni, ha valami lényeges megváltozik.
+
+00:00:37.996 --> 00:00:43.857
+A kérdése egyszerű: kiket érinthet a rendszer, hogyan sérülhetnek a jogaik,
+
+00:00:43.857 --> 00:00:46.826
+és mit teszünk, ha a baj bekövetkezik.
+
+00:00:47.724 --> 00:00:49.783
+Milyen jogokról van szó?
+
+00:00:49.783 --> 00:00:54.587
+Az Európai Unió Alapjogi Chartájában rögzített jogokról.
+
+00:00:54.587 --> 00:01:01.108
+Ilyen az egyenlő bánásmód: a rendszer ne hátrányosítson senkit például neme,
+
+00:01:01.108 --> 00:01:03.424
+kora vagy származása miatt.
+
+00:01:03.824 --> 00:01:09.654
+Ilyen a magánélet és a személyes adatok védelme, és az emberi méltóság.
+
+00:01:10.054 --> 00:01:16.244
+Ilyen a hatékony jogorvoslat: az érintett megértse és megtámadhassa a döntést.
+
+00:01:16.644 --> 00:01:23.344
+És ide tartoznak a gyermekek jogai és a szociális ellátásokhoz való hozzáférés is.
+
+00:01:24.240 --> 00:01:29.018
+A FRIA az alkalmazó, angolul deployer, feladata: azé,
+
+00:01:29.018 --> 00:01:33.255
+aki a rendszert a saját folyamatában használja.
+
+00:01:33.255 --> 00:01:36.140
+A konkrét használatot vizsgálja.
+
+00:01:36.540 --> 00:01:41.047
+Nem azonos a szolgáltató megfelelőségértékelésével,
+
+00:01:41.047 --> 00:01:44.316
+sem az adatvédelmi hatásvizsgálattal.
+
+00:01:44.316 --> 00:01:49.000
+És nem tilt: azt várja, hogy kezeljük a kockázatokat.
+
+00:01:49.400 --> 00:01:54.430
+A szolgáltató azt igazolja, hogy a termék biztonságos.
+
+00:01:54.430 --> 00:01:59.740
+Az alkalmazó azt vizsgálja, mit okoz nála, az embereknek.
+
+00:02:00.644 --> 00:02:02.134
+Kinek kötelező?
+
+00:02:02.134 --> 00:02:09.585
+Először a közjogi szerveknek: minisztériumnak, önkormányzatnak, hatóságnak,
+
+00:02:09.585 --> 00:02:11.274
+állami kórháznak.
+
+00:02:11.674 --> 00:02:17.315
+Másodszor a közszolgáltatást nyújtó magáncégeknek, például az oktatásban,
+
+00:02:17.315 --> 00:02:20.174
+az egészségügyben vagy a lakhatásban.
+
+00:02:20.574 --> 00:02:26.294
+Harmadszor a bankoknak és a biztosítóknak: hitelképesség-vizsgálatnál,
+
+00:02:26.294 --> 00:02:32.668
+angolul credit scoring, valamint az élet- és egészségbiztosítás díjszabásánál.
+
+00:02:32.668 --> 00:02:34.874
+A csalásfelderítés kivétel.
+
+00:02:35.776 --> 00:02:40.892
+Akkor kell, ha nagy kockázatú MI-rendszert használunk a rendelet III.
+
+00:02:40.892 --> 00:02:45.192
+mellékletéből: például a foglalkoztatásban, az oktatásban,
+
+00:02:45.192 --> 00:02:49.196
+a közszolgáltatásokban vagy az igazságszolgáltatásban.
+
+00:02:49.596 --> 00:02:56.596
+Kivétel a kritikus infrastruktúra, például a víz-, gáz- és áramellátás.
+
+00:02:56.996 --> 00:03:00.381
+Az első használat előtt kell elkészíteni.
+
+00:03:00.381 --> 00:03:07.316
+Hasonló esetben építhetünk egy korábbi FRIA-ra vagy a szolgáltató hatásvizsgálatára.
+
+00:03:07.716 --> 00:03:14.226
+És frissíteni kell, ha megváltozik a cél, az érintettek köre vagy a kockázat.
+
+00:03:15.124 --> 00:03:17.942
+A FRIA hat kötelező elemből áll.
+
+00:03:17.942 --> 00:03:23.226
+Egy: a folyamat leírása, hol és mire használjuk a rendszert.
+
+00:03:23.226 --> 00:03:26.044
+Kettő: meddig és milyen gyakran.
+
+00:03:26.444 --> 00:03:30.991
+Három: kiket érinthet, személyeket és csoportokat.
+
+00:03:30.991 --> 00:03:33.628
+Négy: milyen kár érheti őket;
+
+00:03:33.628 --> 00:03:38.994
+ehhez a szolgáltató használati utasítása ad kiindulópontot.
+
+00:03:39.394 --> 00:03:45.430
+Öt: hogyan valósul meg az emberi felügyelet, angolul human oversight.
+
+00:03:45.430 --> 00:03:49.367
+Hat: mit teszünk, ha a kockázat bekövetkezik,
+
+00:03:49.367 --> 00:03:53.654
+beleértve a belső irányítást és a panaszkezelést.
+
+00:03:54.552 --> 00:03:56.781
+Nézzünk egy kitalált példát!
+
+00:03:56.781 --> 00:04:02.116
+Egy bank személyi kölcsönnél MI-rendszerrel pontozza az igénylőket,
+
+00:04:02.116 --> 00:04:05.062
+naponta körülbelül négyszáz kérelmet.
+
+00:04:05.462 --> 00:04:11.143
+Érintettek az igénylők, köztük a pályakezdők és a frissen ideköltözők,
+
+00:04:11.143 --> 00:04:13.740
+akiknek kevés a hiteltörténetük.
+
+00:04:13.740 --> 00:04:18.042
+Ők rosszabb pontot kaphatnak, pedig fizetni tudnának.
+
+00:04:18.442 --> 00:04:24.316
+Ezért elutasítás előtt hitelelemző nézi át az esetet, és felülbírálhatja.
+
+00:04:24.316 --> 00:04:30.431
+Az ügyfél indoklást kap, panaszt tehet, a bank pedig negyedévente vizsgálja,
+
+00:04:30.431 --> 00:04:32.362
+nem torzít-e a rendszer.
+
+00:04:33.260 --> 00:04:40.311
+Mi a különbség a FRIA és az adatvédelmi hatásvizsgálat, angolul DPIA, között?
+
+00:04:40.311 --> 00:04:46.080
+A FRIA az AI Act-ből jön, és minden érintett alapjogot vizsgál.
+
+00:04:46.480 --> 00:04:53.120
+A DPIA a GDPR-ből jön, és a személyes adatok védelmére összpontosít.
+
+00:04:53.520 --> 00:05:00.080
+Ami a DPIA-ban már megvan, azt nem kell újraírni: a FRIA kiegészíti.
+
+00:05:00.976 --> 00:05:02.542
+Ki mit ad hozzá?
+
+00:05:02.542 --> 00:05:08.119
+A szolgáltató, angolul provider, használati utasítást ad,
+
+00:05:08.119 --> 00:05:15.066
+angolul instructions for use: rendeltetés, korlátok, ismert kockázatok.
+
+00:05:15.466 --> 00:05:20.583
+Az alkalmazó elvégzi a FRIA-t, és megszervezi a felügyeletet.
+
+00:05:20.583 --> 00:05:26.456
+Érdemes bevonni az érintettek képviselőit és független szakértőket is.
+
+00:05:26.856 --> 00:05:33.305
+Az eredményt kitöltött sablonnal bejelentjük a piacfelügyeleti hatóságnak.
+
+00:05:33.305 --> 00:05:38.446
+A kérdőívsablont az MI-hivatal, angolul AI Office, készíti.
+
+00:05:39.348 --> 00:05:43.367
+A gyakorlatban hat lépésben haladhatunk.
+
+00:05:43.367 --> 00:05:49.897
+Egy: leltár, angolul inventory: van-e nagy kockázatú rendszerünk?
+
+00:05:49.897 --> 00:05:54.518
+Kettő: csapat, az érintettek hangjával együtt.
+
+00:05:54.918 --> 00:05:58.339
+Három: összegyűjtjük az információt.
+
+00:05:58.339 --> 00:06:05.182
+Négy: érintett csoportonként felmérjük, mi sérülhet, mennyire valószínű,
+
+00:06:05.182 --> 00:06:06.988
+és mennyire súlyos.
+
+00:06:07.388 --> 00:06:13.380
+Öt: intézkedéseket rendelünk hozzá, felelőssel és határidővel.
+
+00:06:13.380 --> 00:06:18.888
+Hat: bejelentjük az eredményt, és változáskor frissítjük.
+
+00:06:19.784 --> 00:06:21.539
+Négy gyakori buktató.
+
+00:06:21.539 --> 00:06:28.474
+Csak az átlagos felhasználóra gondolunk, és kimaradnak a kiszolgáltatott csoportok.
+
+00:06:28.874 --> 00:06:31.481
+Bemásoljuk a szolgáltató anyagát,
+
+00:06:31.481 --> 00:06:35.904
+pedig a mi folyamatunk és a mi érintettjeink számítanak.
+
+00:06:36.304 --> 00:06:41.110
+Papíron van emberi felügyelet, de a felügyelőnek nincs ideje,
+
+00:06:41.110 --> 00:06:44.104
+tudása vagy joga felülbírálni a gépet.
+
+00:06:44.504 --> 00:06:50.164
+És egyszer megírjuk, majd elfelejtjük, pedig élő dokumentum.
+
+00:06:51.068 --> 00:06:53.194
+Mikortól kötelező?
+
+00:06:53.194 --> 00:06:58.508
+Az AI Act 2024 augusztusában lépett hatályba.
+
+00:06:58.908 --> 00:07:05.918
+2026 nyarán a Digital Omnibus kitolta a nagy kockázatú szabályok határidejét.
+
+00:07:06.318 --> 00:07:12.862
+2026 novemberében az MI-hivatal véleményezésre bocsátotta a kérdőívsablon
+
+00:07:12.862 --> 00:07:13.848
+tervezetét.
+
+00:07:14.248 --> 00:07:15.458
+A FRIA 2027.
+
+00:07:15.458 --> 00:07:17.980
+december 2-ától kötelező.
+
+00:07:17.980 --> 00:07:24.738
+Addig van idő felkészülni, de a leltárt érdemes már most elkezdeni.
+
+00:07:25.640 --> 00:07:31.081
+Összefoglalva: a FRIA az alkalmazó alapjogi hatásvizsgálata.
+
+00:07:31.081 --> 00:07:34.618
+A közszférában, a közszolgáltatásokban,
+
+00:07:34.618 --> 00:07:38.790
+a hitelbírálatban és a biztosításban kötelező.
+
+00:07:39.190 --> 00:07:45.170
+Hat elemből áll, és a meglévő adatvédelmi hatásvizsgálatra építhet.
+
+00:07:45.570 --> 00:07:51.960
+2027 decemberétől kötelező, de a leltárt már ma elkezdhetjük.
+
+00:07:51.960 --> 00:07:54.160
+Köszönöm a figyelmet!

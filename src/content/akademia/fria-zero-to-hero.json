@@ -1,0 +1,35 @@
+{
+  "leckek": {
+    "01": {
+      "video": "https://vimeo.com/1251956193",
+      "felirat": "01.vtt",
+      "fejezetek": [
+        {
+          "ido": "0:00",
+          "cim": "Bevezetés"
+        },
+        {
+          "ido": "0:12",
+          "cim": "Mi ez?"
+        },
+        {
+          "ido": "2:00",
+          "cim": "Kinek kell?"
+        },
+        {
+          "ido": "3:14",
+          "cim": "Mit tartalmaz?"
+        },
+        {
+          "ido": "5:00",
+          "cim": "Hogyan készítsük el?"
+        },
+        {
+          "ido": "6:50",
+          "cim": "Mikorra?"
+        }
+      ],
+      "leiras": "Nyolc percben a FRIA-ról (Fundamental Rights Impact Assessment), az AI Act 27. cikke szerinti alapjogi hatásvizsgálatról (2026. decemberi állapot): mi ez, kinek kell, mit tartalmaz, hogyan készítsük el, és mikortól kötelező.\n\n**Fejezetek:**\n- **0:00** Bevezetés Miről szól a videó: mi ez, kinek kell, mit tartalmaz, hogyan készítsük el, és mikorra.\n- **0:12** Mi ez? Az alapjogi hatásvizsgálat lényege, az érintett alapjogok a Charta szerint, és az, hogy mi nem a FRIA.\n- **2:00** Kinek kell? Közjogi szervek, közszolgáltatást nyújtó cégek, bankok és biztosítók, a III. melléklet rendszerei és a kivételek.\n- **3:14** Mit tartalmaz? A hat kötelező elem, egy kitalált banki hitelbírálati példa, és a FRIA viszonya az adatvédelmi hatásvizsgálathoz (DPIA).\n- **5:00** Hogyan készítsük el? Ki mit ad hozzá, hat lépés a leltártól a bejelentésig, és a gyakori buktatók.\n- **6:50** Mikorra? A menetrend a hatálybalépéstől a 2027. december 2-i kötelező alkalmazásig, majd összefoglalás."
+    }
+  }
+}
