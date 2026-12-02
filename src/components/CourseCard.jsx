@@ -4,6 +4,7 @@ import { formatLength } from "../data/akademia";
 import { readProgress } from "../utils/haladas";
 import CoverArt from "./CoverArt";
 import FreeBadge from "./FreeBadge";
+import GrowingBadge from "./GrowingBadge";
 import CartButton from "./CartButton";
 import CartCSS from "../css/Cart.module.css";
 import CSS from "../css/Academy.module.css";
@@ -30,6 +31,7 @@ function CourseCard({ course }) {
           </span>
           <span className={CSS.cardBadges}>
             {course.free && <FreeBadge text="Szabad" />}
+            {course.growing && <GrowingBadge text="Bővül" />}
             {course.category && <span className="tag tagAccent">{course.category.name}</span>}
             {course.draft && <span className={CSS.draft}>Piszkozat</span>}
           </span>

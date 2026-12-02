@@ -916,7 +916,45 @@ function Radar() {
   );
 }
 
+// Szélzsák (Meteorológia pilótáknak): árboc, a szélben kifeszülő csíkos zsák, mögötte izobárok és két felhő,
+// a narancs elem a zsák végső csíkja.
+function Szelzsak() {
+  const seg = (i) => {
+    const x0 = 132 + i * 46;
+    const x1 = x0 + 46;
+    const h0 = 34 - i * 4.5;
+    const h1 = h0 - 4.5;
+    const y0 = 104 + i * 7;
+    const y1 = y0 + 7;
+    return `M${x0},${y0 - h0} L${x1},${y1 - h1} L${x1},${y1 + h1} L${x0},${y0 + h0} Z`;
+  };
+  return (
+    <>
+      {[0, 1, 2].map((i) => (
+        <path key={i} d={`M30,${206 + i * 26} C120,${186 + i * 26} 250,${236 + i * 26} 370,${210 + i * 26}`}
+          strokeWidth="1" opacity="0.4" strokeDasharray={i === 1 ? "4 5" : undefined} />
+      ))}
+      <path d="M232,62 a16,16 0 0 1 30,-8 a20,20 0 0 1 36,6 a13,13 0 0 1 4,25 h-68 a12,12 0 0 1 -2,-23 z"
+        fill="currentColor" fillOpacity="0.04" strokeWidth="1.3" opacity="0.7" />
+      <path d="M300,140 a11,11 0 0 1 20,-5 a14,14 0 0 1 25,4 a9,9 0 0 1 3,17 h-47 a8,8 0 0 1 -1,-16 z"
+        fill="currentColor" fillOpacity="0.04" strokeWidth="1.2" opacity="0.5" />
+      <line x1="126" y1="64" x2="126" y2="290" strokeWidth="2.2" />
+      <line x1="96" y1="290" x2="156" y2="290" strokeWidth="1.5" />
+      <ellipse cx="132" cy="104" rx="6" ry="34" fill={BG} strokeWidth="1.8" />
+      {[0, 1, 2, 3].map((i) => (
+        <path key={i} d={seg(i)} strokeWidth="1.5" strokeLinejoin="round"
+          fill={i === 3 ? A : "currentColor"} fillOpacity={i === 3 ? 0.85 : i % 2 ? 0.02 : 0.14}
+          stroke={i === 3 ? A : "currentColor"} />
+      ))}
+      {[0, 1, 2].map((i) => (
+        <path key={i} d={`M${330 + i * 6},${150 + i * 14} q10,-4 20,0`} strokeWidth="1.3" opacity="0.6" strokeLinecap="round" />
+      ))}
+    </>
+  );
+}
+
 const MOTIFS = {
+  szelzsak: Szelzsak,
   radar: Radar,
   router: Router,
   bogar: Bogar,

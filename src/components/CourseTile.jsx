@@ -6,6 +6,7 @@ import Arrow from "./Arrow";
 import Reveal from "./Reveal";
 import VideoPlayer from "./VideoPlayer";
 import FreeBadge from "./FreeBadge";
+import GrowingBadge from "./GrowingBadge";
 import CartButton from "./CartButton";
 import { ar, forint } from "../data/fizetes";
 import { megveheto } from "../utils/kosar";
@@ -23,6 +24,7 @@ function CourseTile({ course }) {
       <div className={CSS.tileBody}>
         <div className={CSS.metaRow}>
           {course.free && <FreeBadge />}
+          {course.growing && <GrowingBadge />}
           {course.category && <span className="tag tagAccent">{course.category.name}</span>}
           {course.level && <span className="meta">{course.level}</span>}
           <span className="meta">

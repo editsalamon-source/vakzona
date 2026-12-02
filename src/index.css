@@ -80,6 +80,21 @@ h3 { font-size: 1.3rem; margin: 1.6em 0 .4em; letter-spacing: -0.02em; }
   white-space: nowrap;
 }
 .badgeFree svg { color: var(--accent); }
+.badgeGrowing {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: #9a3412;
+  background: #fff;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 4px 10px 4px 8px;
+  white-space: nowrap;
+}
+.badgeGrowing svg { color: var(--accent); }
 
 .eyebrow {
   font-size: .72rem;

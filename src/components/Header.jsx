@@ -68,6 +68,7 @@ function AcademyPanel() {
             <span className={HeaderCSS.itemMeta}>
               {total} lecke{c.seconds > 0 && ` · ${formatLength(c.seconds)}`}
               {c.free && " · szabadon hozzáférhető"}
+              {c.growing && " · folyamatosan bővül"}
             </span>
             {done > 0 && (
               <span className={HeaderCSS.resume}>

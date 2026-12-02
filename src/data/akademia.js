@@ -16,6 +16,7 @@ export { AKADEMIA_NEV as AKADEMIA };
 // (scripts/akademia.mjs), a jelszó nélkül csak a fenti nyilvános adatok látszanak.
 // `szabad hozzáférés: igen`: a tanfolyam belépés nélkül nyílik, a tartalom titkosítatlanul a
 // src/content/akademia/<url-azonosító>.json fájlban van (ugyanaz a szkript írja).
+// `bővül: igen`: a tanfolyam még nincs kész, új leckék jönnek („Folyamatosan bővül” címke, GrowingBadge.jsx).
 const files = import.meta.glob("../content/akademia/*.md", {
   query: "?raw",
   import: "default",
@@ -111,6 +112,7 @@ const courses = Object.entries(files)
       draft: /^(igen|true)$/i.test(meta["piszkozat"] || ""),
       sealed: `/akademia/${slug}/tartalom.enc`,
       free: /^(igen|true)$/i.test(meta["szabad hozzáférés"] || ""),
+      growing: /^(igen|true)$/i.test(meta["bővül"] || ""),
       content: freeFiles[path.replace(/\.md$/, ".json")] || null,
       modules,
       lessons,

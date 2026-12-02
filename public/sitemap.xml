@@ -61,6 +61,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/advent</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/rolunk</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -152,6 +157,12 @@
   <url>
     <loc>https://vakzona.com/akademia/gdpr-zero-to-hero</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vakzona.com/akademia/meteorologia-pilotaknak</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

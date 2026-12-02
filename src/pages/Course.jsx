@@ -9,6 +9,7 @@ import Arrow from "../components/Arrow";
 import { KAPCSOLAT_EMAIL } from "../data/kapcsolat";
 import VideoPlayer from "../components/VideoPlayer";
 import FreeBadge from "../components/FreeBadge";
+import GrowingBadge from "../components/GrowingBadge";
 import CourseNotice from "../components/CourseNotice";
 import { ONLINE_FIZETES, ar, forint } from "../data/fizetes";
 import { useCart, addToCart, megveheto } from "../utils/kosar";
@@ -64,6 +65,7 @@ function Meta({ course, count = true }) {
       <Link to="/akademia" className="tag">{AKADEMIA.menu}</Link>
       {course.category && <span className="tag tagAccent">{course.category.name}</span>}
       {course.free && <FreeBadge />}
+      {course.growing && <GrowingBadge />}
       {course.level && <span className="meta">{course.level}</span>}
       {count && <span className="meta">{lessonCount(course)}</span>}
     </div>
