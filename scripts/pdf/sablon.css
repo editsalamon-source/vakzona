@@ -343,6 +343,8 @@ h1, h2, h3, h4 { color: var(--ink); font-weight: 600; letter-spacing: -0.03em; l
   overflow: hidden;
   break-inside: avoid;
 }
+/* a több oldalas cikk-összefoglaló törhet, különben egy üres oldal marad előtte (2026-12-05) */
+.summary > blockquote { break-inside: auto; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .summary blockquote::before {
   content: "";
   position: absolute;

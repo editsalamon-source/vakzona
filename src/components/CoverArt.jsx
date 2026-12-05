@@ -586,6 +586,38 @@ function Marionett() {
   );
 }
 
+// Jóváhagyás (Ha nem az ember dönt, nem is tanul): balra a gépi javaslat lapja teljes sorokkal,
+// jobbra az ember lapja, amelyen a saját sorok lefelé halványodnak és szaggatottá válnak (a kopó
+// tudás). Alul az aláírás vonala, rajta a narancs pecsét pipával: a formális felelősség megmarad.
+function Jovahagyas() {
+  const rows = [0, 1, 2, 3, 4, 5];
+  return (
+    <>
+      <rect x="60" y="52" width="120" height="160" rx="6" strokeWidth="1.5" opacity="0.55" />
+      <circle cx="80" cy="72" r="5" strokeWidth="1.2" opacity="0.55" />
+      <line x1="92" y1="72" x2="160" y2="72" strokeWidth="1.2" opacity="0.55" />
+      {rows.map((i) => (
+        <line key={`g${i}`} x1="76" y1={98 + i * 18} x2={164 - (i % 3) * 14} y2={98 + i * 18}
+          strokeWidth="1.2" opacity="0.55" />
+      ))}
+      <path d="M186 132 h26 m-8 -7 l8 7 l-8 7" strokeWidth="1.5" opacity="0.7" />
+      <rect x="220" y="40" width="130" height="200" rx="6" strokeWidth="2" fill={BG} />
+      {rows.map((i) => (
+        <line key={`e${i}`} x1="238" y1={66 + i * 20} x2={332 - (i % 3) * 16} y2={66 + i * 20}
+          strokeWidth="1.5" opacity={1 - i * 0.15} strokeDasharray={i < 2 ? undefined : `${12 - i * 2} ${i * 2 + 2}`} />
+      ))}
+      <line x1="238" y1="214" x2="300" y2="214" strokeWidth="1.5" />
+      <path d="M240 208 q8 -12 14 -2 t14 -4 t12 2" strokeWidth="1.3" opacity="0.8" />
+      <g stroke={A}>
+        <circle cx="316" cy="206" r="22" strokeWidth="2" fill={A} fillOpacity="0.12" />
+        <circle cx="316" cy="206" r="16" strokeWidth="1" strokeDasharray="2 3" />
+        <path d="M307 206 l6 6 l11 -12" strokeWidth="2.2" />
+      </g>
+      <line x1="40" y1="262" x2="360" y2="262" strokeWidth="1.5" />
+    </>
+  );
+}
+
 // Mérőműszer (AI-felkészültség): félköríves skála öt szakasszal (az öt érettségi szint), a mutató
 // a negyedik szakaszra áll, az a szakasz narancs. Alatta halványan az alapok sora.
 function Mero() {
@@ -988,6 +1020,7 @@ function Erintettek() {
 }
 
 const MOTIFS = {
+  jovahagyas: Jovahagyas,
   erintettek: Erintettek,
   szelzsak: Szelzsak,
   radar: Radar,
