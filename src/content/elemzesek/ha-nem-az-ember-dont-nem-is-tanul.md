@@ -17,35 +17,51 @@ pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
 
 > **Aki csak jóváhagy, az nem tanul**
 >
-> Egy ügyintéző asztalán a gép már előkészítette a döntést. Kiszámolta a pontszámot, megírta a javaslatot, az ügyintézőnek csak át kell néznie és alá kell írnia. Papíron minden rendben van: a döntés emberi, a felelősség az övé, a jogorvoslat útja nyitva áll. A kérdés csak az, hogy aki aláír, tudja-e még ellenőrizni, amit aláír.
+> Egy ügyintéző asztalán a döntést már előkészítette a gép. Kiszámolta a pontszámot, megírta a javaslatot, az ügyintézőnek csak át kell néznie és alá kell írnia. Papíron minden rendben van: a döntés emberi, a felelősség az övé, a jogorvoslat útja nyitva áll.
 >
-> Ez az elemzés 72 nyilvános forrás alapján azt járja körül, mi történik a szakmai ítélőképességgel, ha a gondolkodás egy részét a gép végzi. A kiindulópont egyszerű: a szakmai tudás használatból és visszajelzésből épül. **Aki maga dönt, és látja a döntése következményét, tanul, aki csak rábólint egy kész javaslatra, kevesebbet.** A felelősség formálisan megmarad, a gyakorlása viszont elmarad.
+> A kérdés az, hogy aki aláír, tudja-e még ellenőrizni, amit aláír. És tudni fogja-e néhány év múlva is? **A felelősség papíron megmarad, a gyakorlása viszont elmaradhat, és vele a szakmai tudás is.** Ez az elemzés 72 nyilvános forrás alapján azt járja körül, mit tudunk erről.
 >
-> A „kopás” valójában három külön esetet takar, és mindegyikhez más mérés kell. A tudás elkophat, ki sem alakulhat, vagy rossz irányba alakulhat. A felosztás egy lektorálás előtti tanulmányból származik, a szerzők maguk is kimondják, hogy empirikusan még nem tesztelték.
+> Miért kophat a tudás? Mert használatból és visszajelzésből épül. Aki maga dönt, és látja a döntése következményét, tanul. Aki csak rábólint egy kész javaslatra, kevesebbet.
 >
-> Az elkopásra orvosi adat a legerősebb. Négy lengyel endoszkópos központban 19 gyakorlott orvos (átlagosan 27,6 év gyakorlattal) gép nélküli vizsgálatain az adenomafelismerési arány, vagyis a rákmegelőző elváltozást találó vizsgálatok aránya, az MI bevezetése utáni három hónapban 28,4%-ról 22,4%-ra esett. A vizsgálat azonban megfigyeléses, ezért az okot nem bizonyítja. A szerzők feltevése szerint az orvosok gép nélkül kevésbé figyelmesek és felelősségteljesek, de ezt nem mérték.
+> > „Aki maga dönt, tanul. Aki csak rábólint egy kész javaslatra, kevesebbet.”
 >
-> > „A felelősség papíron megmarad, a gyakorlása elmarad, és vele a szakmai tudás is.”
+> A „kopás” ráadásul három különböző dolgot takar. A tudás elkophat, ki sem alakulhat, vagy rossz irányba alakulhat. Mindhárom másképp látszik, és mindegyikhez más mérés kell. A felosztás egy még nem lektorált tanulmányból származik, a szerzők szerint empirikusan nem tesztelték.
 >
-> Hogy a tudás ki sem alakul, azt tanulási kísérletek mutatják. Egy középiskolai kísérletben a korlátozás nélküli GPT-4-gyel gyakorló diákok a segítség elvétele után 17%-kal rosszabbul teljesítettek, mint akik soha nem kaptak MI-t, és ezt észre sem vették. Ahol a gép tanári tippekkel segített, a hátrány eltűnt. **Nem a gép jelenléte dönt, hanem a használat módja: kész megoldás mellett romlott a tudás, magyarázat mellett nem.** Az Air France 447-es járatának 2009-es balesetét vizsgáló zárójelentés szakmai terepen is hasonlót talált: a másodpilóták magasban, repülés közben nem kaptak képzést a kézi gépvezetésre, pedig a képzésük megfelelt az előírásoknak. Ez egyetlen baleset ok-feltárása, a fedélzeti automatika pedig nem MI.
+> Kezdjük az elkopással. Négy lengyel endoszkópos központban gyakorlott orvosok, átlagosan 27,6 év tapasztalattal, a gépi segítség bevezetése után a gép nélküli vizsgálatokon ritkábban találták meg a rákmegelőző elváltozást. **A találati arány három hónap alatt 28,4 százalékról 22,4 százalékra esett.**
 >
-> A rossz irányba alakuló tudásra csak egyszeri döntésekből van adat. Egy EKG-kísérletben a gép javaslata összességében javította a rezidensek pontosságát, de amikor a gép tévedett, a téves válaszok között a géppel egyezők aránya 34,6%-ról 67,7%-ra nőtt. Tartós hibás tudást viszont senki nem mutatott ki, ezért az elemzés erre nem épít következtetést.
+> Az okot azonban senki nem bizonyította. A vizsgálat megfigyeléses, a szerzők maguk is szelekciós torzítást és zavaró tényezőket említenek. Feltevésük szerint az orvosok gép nélkül kevésbé figyelmesek és felelősségteljesek, de ezt nem mérték.
 >
-> Kézenfekvő volna azt gondolni, hogy aki kevesebbet tud, bizonytalanabb lesz, és ezért enged a gépnek. A források ennél árnyaltabbak. Az alacsony önbizalom és az alapértelmezett elfogadás kapcsolatát több vizsgálat alátámasztja, azt viszont senki nem mérte, hogy a kopó tudás csökkentené a magabiztosságot. Sőt, a magabiztosság sokszor nem is követi a tudást: egy logikai kísérletben a leggyengébben teljesítők negyedének 73,0%-a túlbecsülte magát, a legjobbaknak csak 11,1%-a.
+> Mi a helyzet azokkal, akik még csak tanulnak? Egy középiskolai kísérletben a korlátozás nélküli GPT-4-gyel gyakorló diákok a segítség elvétele után 17 százalékkal rosszabbul teljesítettek, mint akik soha nem kaptak MI-t. A veszteséget észre sem vették.
+>
+> Ahol viszont a gép tanári tippekkel segített, a hátrány eltűnt. **Nem a gép jelenléte dönt, hanem a használat módja.** A kész megoldás mellett romlott a tudás, a magyarázat mellett nem.
+>
+> Szakmai terepen a legerősebb jelzés egy légi katasztrófa. Az Air France 447-es járatának 2009-es balesetét vizsgáló zárójelentés szerint a másodpilóták magasban, repülés közben nem kaptak képzést a kézi gépvezetésre, pedig a képzésük megfelelt az előírásoknak. Ez egyetlen baleset ok-feltárása, a fedélzeti automatika pedig nem MI. A tanulság mégis ide tartozik: a szabályszerű képzés nem bizonyítja a képességet.
+>
+> A harmadik esetre, a rossz irányba alakuló tudásra, csak egyszeri döntésekből van adat. Egy EKG-kísérletben, amikor a gép tévedett, a rezidensek téves válaszai közül a géppel egyezők aránya 34,6 százalékról 67,7 százalékra nőtt. Tartós hibás tudást viszont senki nem mutatott ki, ezért az elemzés erre nem épít.
+>
+> Kézenfekvő volna azt gondolni, hogy aki kevesebbet tud, bizonytalanabb, és ezért enged a gépnek. A bizonytalan ember valóban könnyebben elfogad, ezt több vizsgálat alátámasztja. Azt viszont senki nem mérte, hogy a fogyó tudás csökkentené a magabiztosságot.
+>
+> Sőt, a magabiztosság sokszor nem is követi a tudást. Egy logikai kísérletben a leggyengébben teljesítők negyedének 73 százaléka túlbecsülte magát, a legjobbaknak csak 11 százaléka.
 >
 > > „A kulcs nem a magabiztosság szintje, hanem az, mennyire tér el a tényleges tudástól.”
 >
-> Az elemzés ezért átfogalmazza az önerősítő kör feltevését. **A kör kulcsa a magabiztosság és a tényleges tudás eltérése, amely két úton is bezárhatja a kört.** Aki kevéssé bízik magában, alapértelmezésben elfogad. Aki túlbecsüli magát, indokolatlanul felülbírálja a jó javaslatot, aki pedig a gépben bízik túlságosan, nem ellenőriz. A két utat a források külön-külön támasztják alá, együtt nem vizsgálták őket. A legtöbbet az segít, ha a döntéshozó előbb maga dönt, és csak utána látja a gép javaslatát, de ez sem szünteti meg teljesen a csapdát.
+> **Az elemzés szerint a kör kulcsa ez az eltérés, és két úton is bezárulhat.** Aki kevéssé bízik magában, alapértelmezésben elfogad. Aki túlbecsüli magát, indokolatlanul felülbírálja a jó javaslatot, aki pedig a gépben bízik túlságosan, nem ellenőriz. A két utat a források külön-külön támasztják alá, együtt nem vizsgálták őket.
 >
-> A közigazgatásban a kép vegyes. Egyes rendszereknél másodlagos beszámolók szerint szinte mindig jóváhagyják a gépi ajánlást (a spanyol VioGén rendszernél egy külső audit szerint az esetek 95%-ában), máshol a döntéshozók tartósan eltérnek tőle. Három holland kísérletben, összesen 2854 résztvevővel, köztük 1345 köztisztviselővel, a többség felülbírálta az algoritmikus pontszámot. A közigazgatásban viszont a szakértelem kopását **a feldolgozott források között senki nem mérte közvetlenül**.
+> Van ellenszer? A legtöbbet az segít, ha a döntéshozó előbb maga dönt, és csak utána látja a gép javaslatát. Teljesen ez sem szünteti meg a csapdát, de a vizsgálatok szerint csökkenti a hibás javaslat követését.
 >
-> Az uniós MI-rendelet előírja a személyzet MI-jártasságát, a nagy kockázatú rendszereknél a kimenet felülbírálhatóságát is, azt viszont nem méri, hogy a felülbírálást gyakorolják-e. Hogy a szabályszerű képzés nem bizonyítja a képességet, más terepen is látszik: az amerikai repülőtéri csomagátvizsgálók „olvasd és írd alá” oktatása aláírással teljesült, de az ellenőrök szerint nem biztosította az alkalmazást.
+> És a közigazgatás? A kép vegyes. A spanyol VioGén rendszernél egy külső audit szerint a rendőrök az esetek 95 százalékában követték a gépi javaslatot (ez másodlagos adat). Három holland kísérletben viszont, köztük 1345 köztisztviselővel, a többség felülbírálta az algoritmust. **A szakértelem kopását a közigazgatásban a feldolgozott források között senki nem mérte közvetlenül.**
 >
-> Az elemzés legfontosabb hozadéka ezért egy mérőkeret, öt, más területen már használt elemmel: gép nélkül megoldandó ellenőrző feladat ismert helyes válaszú ügyeken, a gépi javaslatok közé tudatosan beültetett hibás javaslat, a magabiztosság és a pontosság döntésenkénti összevetése, ugyanazon szakemberek követése az időben, valamint pályakezdők és tapasztaltak összehasonlítása. A repülőtéri átvizsgálásban például a valódi röntgenképekre rendszeresen kitalált fenyegetést vetítenek, havi küszöbbel, és aki elmarad tőle, javító képzést kap.
+> A szabályozás sem méri. Az uniós MI-rendelet előírja a személyzet MI-jártasságát, a nagy kockázatú rendszereknél a felülbírálhatóságot is, azt viszont nem vizsgálja, hogy a felülbírálást gyakorolják-e.
 >
-> Két kézenfekvő mutató félrevezethet. A felülbírálati arány csak gyanújel, mert sok felülbírálat indokolt, az átlagos pontosság pedig elfedheti, hogy a hibák a gép tévedései felé tolódnak. A valódi egyetértés csak akkor látszik, ha a döntéshozó a saját döntését a gépi javaslat megismerése előtt rögzíti. Valódi ügyfelet érintő döntésbe hibás javaslatot csak jogi és etikai állásfoglalás után volna szabad beültetni, addig lezárt ügyek tesztköre használható.
+> Hogyan lehetne mérni? A repülőtéri csomagátvizsgálók képernyőjén a valódi röntgenképekre rendszeresen kitalált fenyegetést vetítenek, és aki havonta nem talál meg eleget, javító képzést kap. Az elemzés javaslata egy hasonló, öt elemből álló mérőkeret a hivataloknak.
 >
-> A következtetések ereje korlátozott: a bizonyítékok jórészt más területről, sokszor laikusokkal végzett egyszeri kísérletből származnak, egy részük nem lektorált, tizenhat forrást pedig csak kivonatból vagy összefoglalóból ismerünk. A mérési elemeket a közigazgatásban még senki nem próbálta ki. **A mérés célja nem az ügyintézők minősítése, hanem a szervezeti feltételek javítása, mielőtt a hivatal elfelejti, hogyan kell gép nélkül dönteni.**
+> Időnként gép nélkül megoldandó, ismert kimenetű ügyek. A gépi javaslatok közé rejtett hibák. A magabiztosság és a pontosság döntésenkénti összevetése. Ugyanazon szakemberek követése az időben. És a pályakezdők összevetése a tapasztaltakkal. Mindegyikre van minta más területről, a közigazgatásban egyiket sem próbálták még ki.
+>
+> Két kézenfekvő mutató viszont félrevezet. A felülbírálati arány csak gyanújel, mert sok felülbírálat indokolt. Az átlagos pontosság pedig elfedheti, hogy a hibák a gép tévedései felé tolódnak. Valódi ügyfelet érintő döntésbe hibás javaslatot csak jogi és etikai állásfoglalás után volna szabad rejteni.
+>
+> A következtetések ereje korlátozott. A bizonyítékok jórészt más területről, sokszor laikusokkal végzett egyszeri kísérletekből származnak, egy részük nem lektorált, tizenhat forrást pedig csak kivonatból vagy összefoglalóból ismerünk.
+>
+> **A mérés célja nem az ügyintézők minősítése, hanem hogy a kopás kiderüljön, mielőtt a hivatal elfelejti, hogyan kell gép nélkül dönteni.**
 
 ## Forrásanyagok
 
