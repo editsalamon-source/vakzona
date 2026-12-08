@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, NavLink, Navigate, useParams, useSearchParams } from "react-router-dom";
 import data, { BASE, EL, MT, MOD, elements, methods, modules, hrefFor, phaseOf } from "./adat";
-import { IdChip, Rich, Toolbar, useTitle } from "./Kozos";
+import { IdChip, KEYS_HINT, Rich, Toolbar, useStepKeys, useTitle } from "./Kozos";
 import CSS from "../../css/Modszertan.module.css";
 
 const TABS = [
@@ -292,6 +292,10 @@ function Routes() {
   const step = route.steps[n - 1];
   // a léptetés új előzmény-bejegyzés, így a Vissza gomb lépésenként visszalép
   const go = (ut, lepes) => setParams({ ut, lepes: String(lepes) }, { preventScrollReset: true, state: { keepScroll: true } });
+  useStepKeys(
+    () => n > 1 && go(route.id, n - 1),
+    () => n < route.steps.length && go(route.id, n + 1),
+  );
 
   return (
     <section aria-labelledby="utvonalak">
@@ -309,6 +313,7 @@ function Routes() {
         ))}
       </div>
       <p className={CSS.routeDesc}>{route.desc}</p>
+      <p className={CSS.keysHint}>{KEYS_HINT}</p>
       <ol className={CSS.routeSteps} aria-label="Lépések">
         {route.steps.map((s) => (
           <li key={s.n} data-on={s.n === n || undefined} data-done={s.n < n || undefined}>

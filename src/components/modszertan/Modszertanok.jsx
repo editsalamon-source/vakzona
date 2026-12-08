@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
-import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import data, { BASE, EL, MT, SEG, SEGMENTS, SEG_LEVEL, methods, hrefFor, phaseOf } from "./adat";
-import { ActiveFilters, ChoiceRow, IdChip, JourneyMini, Pager, Rich, SegDots, Toolbar, useFilters, useTitle } from "./Kozos";
+import { ActiveFilters, ChoiceRow, IdChip, JourneyMini, KEYS_HINT, Pager, Rich, SegDots, Toolbar, useFilters, useStepKeys, useTitle } from "./Kozos";
 import CSS from "../../css/Modszertan.module.css";
 
 const KEEP = { keepScroll: true };
@@ -79,6 +79,15 @@ export function MethodDetail() {
     const li = box?.querySelector("li[data-on]");
     if (box && li) box.scrollLeft = li.offsetLeft - (box.clientWidth - li.clientWidth) / 2;
   }, [id, fazis]);
+  // fázisléptetés nyilakkal és szóközzel (a Vissza gomb fázisonként lép vissza)
+  const navigate = useNavigate();
+  const stepBy = (d) => {
+    if (!m) return;
+    const cur = phaseOf(id, fazis) || m.phases[0];
+    const nx = m.phases[m.phases.indexOf(cur) + d];
+    if (nx) navigate(`${hrefFor(id, nx.code)}${params.toString() ? `?${params}` : ""}`, { state: KEEP });
+  };
+  useStepKeys(() => stepBy(-1), () => stepBy(1));
   if (!m) return <Navigate to={`${BASE}/modszertanok`} replace />;
   const phase = phaseOf(id, fazis) || m.phases[0];
   if (fazis && !phaseOf(id, fazis)) return <Navigate to={hrefFor(id)} replace />;
@@ -146,6 +155,7 @@ export function MethodDetail() {
 
       <section aria-labelledby="fazisok" className={CSS.stepperSection}>
         <h2 id="fazisok" className={CSS.h2small}>Fázisok</h2>
+        <p className={CSS.keysHint}>{KEYS_HINT}</p>
         <nav className={CSS.stepper} aria-label="Fázisléptető" ref={stepperRef}>
           <ol>
             {m.phases.map((p) => (

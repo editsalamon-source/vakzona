@@ -597,6 +597,8 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .spineTable tbody th { position: sticky; left: 0; background: #fff; z-index: 1; min-width: 200px; }
 .spineTable td .tipWrap + .tipWrap { margin-left: 4px; }
 
+.keysHint { margin: 0 0 10px; font-size: .8rem; color: var(--faint); }
+@media (hover: none) { .keysHint { display: none; } }
 .routeDesc { color: var(--muted); font-style: italic; margin: 14px 0 18px; }
 .routeSteps { list-style: none; margin: 0 0 16px; padding: 0; display: flex; align-items: center; gap: 0; flex-wrap: wrap; }
 .routeSteps li { position: relative; display: flex; align-items: center; }

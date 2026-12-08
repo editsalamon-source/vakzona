@@ -1,4 +1,4 @@
-import React, { Fragment, useEffect, useMemo } from "react";
+import React, { Fragment, useEffect, useMemo, useRef } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import data, { BASE, PHASE, hrefFor, kindOf, phaseOf, tipOf, MT } from "./adat";
 import CSS from "../../css/Modszertan.module.css";
@@ -113,6 +113,33 @@ function Term({ entry, children }) {
     </Tip>
   );
 }
+
+// ---------- léptetés billentyűvel ----------
+// ← → nyíl, szóköz (előre) és Shift + szóköz (vissza). Nem lép, ha szövegmezőben, választóban vagy
+// fülsoron állunk, ha nyitva a fogalomtár, illetve szóköznél, ha gomb vagy link van fókuszban (azt nyomja meg).
+export function useStepKeys(onPrev, onNext) {
+  const ref = useRef({ onPrev, onNext });
+  ref.current = { onPrev, onNext };
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+      const t = e.target;
+      if (t.closest?.("input, textarea, select, [contenteditable], [role=tab], [role=dialog]")) return;
+      if (new URLSearchParams(window.location.search).has("fogalomtar")) return;
+      const space = e.key === " ";
+      if (space && t.closest?.("button, a, [role=button]")) return;
+      const back = e.key === "ArrowLeft" || (space && e.shiftKey);
+      const fwd = e.key === "ArrowRight" || (space && !e.shiftKey);
+      const fn = back ? ref.current.onPrev : fwd ? ref.current.onNext : null;
+      if (!fn) return;
+      e.preventDefault();
+      fn();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+}
+export const KEYS_HINT = "Léptetés billentyűvel is: ← → vagy szóköz (vissza: Shift + szóköz).";
 
 // ---------- fogalomtár ----------
 export function useOpenGlossary() {
