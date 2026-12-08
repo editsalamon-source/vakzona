@@ -36,9 +36,8 @@ function entryFor(pathname) {
       noindex: Boolean(certificate),
     };
   }
-  // a Módszertan részletlapjai (pl. /modszertan/modszertanok/MT02): a nézet adatai, a pontos címet az oldal állítja
-  const view = pathname.match(/^\/modszertan\/([^/]+)\/.+$/)?.[1];
-  if (view && seo[`/modszertan/${view}`]) return seo[`/modszertan/${view}`];
+  // a védett Módszertan (/modszertan…) szándékosan nincs itt: kívülről 404-nek látszik (noindex), a címet a
+  // jogosultaknak az oldal maga állítja be (src/components/modszertan/MethodologyApp.jsx)
   return null;
 }
 

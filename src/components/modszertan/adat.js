@@ -1,6 +1,8 @@
-import data from "../../content/modszertan.json";
+import { getContent } from "./tartalom";
 
-// A módszertani keretrendszer adatai és a nézetek közös segédfüggvényei.
+// A módszertani keretrendszer adatai és a nézetek közös segédfüggvényei. Az adat a titkosított fájlból jön
+// (public/modszertan/tartalom.enc): ezt a modult csak a visszafejtés után szabad betölteni (MethodologyApp).
+const data = getContent();
 export default data;
 
 export const BASE = "/modszertan";

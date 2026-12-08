@@ -28,3 +28,6 @@ npm-debug.log*
 
 # buildkor generált (scripts/tanfolyamok.mjs)
 /szerver/tanfolyamok.gen.js
+
+# Módszertan: a nyílt tartalom és a kulcs csak helyben (scripts/modszertan.mjs), a public-ba titkosítva kerül
+/Modszertan/

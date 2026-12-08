@@ -4,7 +4,6 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import KATEGORIAK from "../src/data/kategoriak.js";
 import AKADEMIA from "../src/data/akademiaNev.js";
-import { NEZETEK } from "../src/data/modszertanNezetek.js";
 
 const SITE_URL = "https://vakzona.com";
 const dir = join(import.meta.dirname, "..", "src", "content", "elemzesek");
@@ -15,7 +14,6 @@ const pages = [
   ...KATEGORIAK.map((k) => ({ path: `/${k.slug}`, freq: "weekly", priority: "0.8" })),
   { path: "/akademia", freq: "weekly", priority: "0.8" },
   ...AKADEMIA.kategoriak.map((slug) => ({ path: `/akademia/${slug}`, freq: "weekly", priority: "0.7" })),
-  ...NEZETEK.map((n) => ({ path: n.slug ? `/modszertan/${n.slug}` : "/modszertan", freq: "monthly", priority: n.slug ? "0.6" : "0.7" })),
   { path: "/advent", freq: "yearly", priority: "0.4" },
   { path: "/rolunk", freq: "yearly", priority: "0.5" },
 ];
@@ -31,15 +29,6 @@ for (const file of existsSync(courseDir) ? readdirSync(courseDir).filter((f) => 
     priority: "0.7",
     lastmod: raw.match(/^dátum:\s*(\S+)/im)?.[1],
   });
-}
-
-// a Módszertan részletlapjai (építőelemek, módszertanok, modulok) a generált JSON-ból
-const modszertanJson = join(import.meta.dirname, "..", "src", "content", "modszertan.json");
-if (existsSync(modszertanJson)) {
-  const m = JSON.parse(readFileSync(modszertanJson, "utf8"));
-  for (const e of m.elements) pages.push({ path: `/modszertan/epitoelemek/${e.id.replace(/^É/, "E")}`, freq: "monthly", priority: "0.4" });
-  for (const x of m.methods) pages.push({ path: `/modszertan/modszertanok/${x.id}`, freq: "monthly", priority: "0.5" });
-  for (const x of m.modules) pages.push({ path: `/modszertan/modulok/${x.id}`, freq: "monthly", priority: "0.5" });
 }
 
 for (const file of readdirSync(dir).filter((f) => f.endsWith(".md"))) {

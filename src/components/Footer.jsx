@@ -4,16 +4,17 @@ import Logo from "./Logo";
 import KATEGORIAK from "../data/kategoriak";
 import { AKADEMIA, getAcademyCategories } from "../data/akademia";
 import { useAdvent } from "../utils/advent";
-import { FIOK } from "../utils/fiok";
-import { MODSZERTAN, NEZETEK } from "../data/modszertanNezetek";
+import { FIOK, useAccess } from "../utils/fiok";
+import { MODSZERTAN, MODSZERTAN_ID, NEZETEK } from "../data/modszertanNezetek";
 import FooterCSS from "../css/Footer.module.css";
 
 function Footer() {
   const { season } = useAdvent();
+  const methodAccess = useAccess(MODSZERTAN_ID);
   return (
     <footer className={FooterCSS.footer}>
       <div className="wrap">
-        <div className={FooterCSS.grid}>
+        <div className={`${FooterCSS.grid} ${methodAccess ? FooterCSS.grid5 : ""}`}>
           <div>
             <Link to="/" className={FooterCSS.brand}>
               <Logo size={26} />
@@ -41,14 +42,16 @@ function Footer() {
               </Link>
             ))}
           </div>
-          <div className={FooterCSS.col}>
-            <span className={FooterCSS.label}>{MODSZERTAN.menu}</span>
-            {NEZETEK.map((n) => (
-              <Link key={n.slug} to={n.slug ? `/modszertan/${n.slug}` : "/modszertan"}>
-                {n.name}
-              </Link>
-            ))}
-          </div>
+          {methodAccess && (
+            <div className={FooterCSS.col}>
+              <span className={FooterCSS.label}>{MODSZERTAN.menu}</span>
+              {NEZETEK.map((n) => (
+                <Link key={n.slug} to={n.slug ? `/modszertan/${n.slug}` : "/modszertan"}>
+                  {n.name}
+                </Link>
+              ))}
+            </div>
+          )}
           <div className={FooterCSS.col}>
             <span className={FooterCSS.label}>Vakzóna</span>
             <Link to="/">Főoldal</Link>

@@ -1,122 +1,57 @@
-import React from "react";
-import { Navigate, Route, Routes, useLocation } from "react-router-dom";
-import ListHead from "../components/ListHead";
-import data, { BASE } from "../components/modszertan/adat";
-import { Glossary } from "../components/modszertan/Kozos";
-import Attekintes from "../components/modszertan/Attekintes";
-import Ugyfelut from "../components/modszertan/Ugyfelut";
-import { MethodDetail, MethodList } from "../components/modszertan/Modszertanok";
-import { ElementDetail, ElementList } from "../components/modszertan/Epitoelemek";
-import { ModuleDetail, ModuleList } from "../components/modszertan/Modulok";
-import Kapcsolatok from "../components/modszertan/Kapcsolatok";
-import { NEZETEK } from "../data/modszertanNezetek";
-import PageCSS from "../css/Page.module.css";
-import CSS from "../css/Modszertan.module.css";
+import React, { Suspense, useEffect, useState } from "react";
+import lazyPage from "../utils/lazyPage";
+import { FIOK, contentKey, useAccount } from "../utils/fiok";
+import { fetchSealed, importKey, open, toB64 } from "../utils/titkositas";
+import { setContent } from "../components/modszertan/tartalom";
+import NotFound from "./NotFound";
 
-const COUNTS = {
-  modszertanok: data.methods.length,
-  epitoelemek: data.elements.length,
-  modulok: data.modules.length,
-};
+// A Módszertan oldal kapuja: csak az látja, akinek az adminoldalon megadták az "oldal/modszertan" hozzáférést.
+// A tartalom titkosítva van a public/modszertan/tartalom.enc-ben (scripts/modszertan.mjs), a kulcsot a Supabase
+// csak hozzáféréssel adja ki (kulcsok tábla, RLS). Mindenki más a 404-es oldalt látja, mintha az oldal nem létezne.
+// A nézetek kódja csak a visszafejtés után töltődik be.
+const ID = "oldal/modszertan";
+const App = lazyPage(() => import("../components/modszertan/MethodologyApp"));
+let openedFor = null; // melyik felhasználónak fejtettük már vissza (aloldalak között nem kérjük újra)
 
-// nézetenként a fejsáv szövege és száma (részletlapon nincs fejsáv, csak a szűrősor)
-const HEAD = {
-  "": {
-    eyebrow: "AI tanácsadói keretrendszer",
-    title: "Módszertan",
-    lead: `${data.meta.subtitle}: a tanácsadói munka három szintje, hogy minden szolgáltatásról látsszon, mire épül.`,
-    stat: { value: 3, label: "szint", note: `${data.elements.length} · ${data.methods.length} · ${data.modules.length}` },
-  },
-  ugyfelut: {
-    eyebrow: "Módszertan · ügyfélút",
-    title: "Ügyfélút",
-    lead: "A belépőtől a működtetésig lépcsőzetes út: minden lépcső végén rangsorolt következő lépés áll, és a következő lépcső ugyanazokat az építőelemeket használja tovább.",
-    stat: { value: data.journey.phases.length - 1, label: "fázis", note: "+ képességfejlesztés" },
-  },
-  modszertanok: {
-    eyebrow: "Módszertan · 2. szint",
-    title: "Módszertanok",
-    lead: "Végigvihető eljárások fázisokkal és döntési pontokkal. Fázisonként megadják, mely építőelemeket használják.",
-    stat: { value: data.methods.length, label: "módszertan", note: `${data.methods.reduce((n, m) => n + m.phases.length, 0)} fázis` },
-  },
-  epitoelemek: {
-    eyebrow: "Módszertan · 1. szint",
-    title: "Építőelemek",
-    lead: "Újrahasznosítható módszertani egységek: cél, fő lépések, sablon jellegű munkatermékek, időigény. Önmagukban nem szolgáltatások.",
-    stat: { value: data.elements.length, label: "építőelem", note: `${data.groups.length} csoportban` },
-  },
-  modulok: {
-    eyebrow: "Módszertan · 3. szint",
-    title: "Szolgáltatás­modulok", // feltételes elválasztás keskeny képernyőre
-    lead: data.modulesIntro,
-    stat: { value: data.modules.length, label: "modul", note: `${data.families.length} családban` },
-  },
-  kapcsolatok: {
-    eyebrow: "Módszertan · kapcsolatok",
-    title: "Kapcsolatok",
-    lead: "A keretrendszer egy képen: mely építőelemet mely módszertan használja, hogyan megy tovább egy munkatermék, és milyen úton halad egy-egy szegmens.",
-    stat: { value: data.routes.list.length, label: "útvonal", note: `${data.spine.products.length} munkatermék` },
-  },
-};
-
-// a fejsáv saját ábrája: három szint, a középső narancs
-function LevelsArt() {
-  const row = (y, n, r, cls) =>
-    Array.from({ length: n }, (_, i) => <circle key={`${y}${i}`} cx={30 + (i * 300) / (n - 1)} cy={y} r={r} className={cls} />);
-  return (
-    <svg className={CSS.headArt} viewBox="0 0 360 240" aria-hidden="true">
-      <g className={CSS.headLines}>
-        {[0, 1, 2, 3, 4, 5].map((i) => (
-          <path key={i} d={`M${30 + i * 60} 190 C${30 + i * 60} 150 ${60 + i * 50} 150 ${60 + i * 50} 120`} />
-        ))}
-        {[0, 1, 2, 3, 4, 5].map((i) => (
-          <path key={`b${i}`} d={`M${60 + i * 50} 120 C${60 + i * 50} 90 ${30 + i * 55} 90 ${30 + i * 55} 50`} />
-        ))}
-      </g>
-      {row(50, 7, 9, CSS.headMod)}
-      {row(120, 6, 12, CSS.headMt)}
-      {row(190, 11, 6, CSS.headEl)}
-    </svg>
-  );
+async function unlock() {
+  const granted = await contentKey(ID);
+  if (!granted) return false;
+  const sealed = await fetchSealed("/modszertan/tartalom.enc");
+  if (granted.so !== toB64(sealed.salt)) return false;
+  const buf = await open(await importKey(granted.kulcs), sealed);
+  if (!buf) return false;
+  setContent(JSON.parse(new TextDecoder().decode(buf)));
+  return true;
 }
 
 function Methodology() {
-  const { pathname } = useLocation();
-  const rest = pathname.replace(/\/+$/, "").slice(BASE.length).split("/").filter(Boolean);
-  const view = NEZETEK.some((n) => n.slug === rest[0]) ? rest[0] || "" : "";
-  // fejsáv csak a nézetek főlapján (és az ügyfélút, a kapcsolatok alnézetein)
-  const isDetail = rest.length > 1 && ["modszertanok", "epitoelemek", "modulok"].includes(rest[0]);
-  const head = HEAD[view];
+  const { ready, user } = useAccount();
+  const [state, setState] = useState(user && openedFor === user.id ? "ok" : "wait");
 
+  useEffect(() => {
+    if (!FIOK) return setState("none");
+    if (!ready) return setState("wait");
+    if (!user) return setState("none");
+    if (openedFor === user.id) return setState("ok");
+    let live = true;
+    setState("wait");
+    unlock()
+      .then((ok) => {
+        if (ok) openedFor = user.id;
+        if (live) setState(ok ? "ok" : "none");
+      })
+      .catch(() => live && setState("none"));
+    return () => {
+      live = false;
+    };
+  }, [ready, user?.id]);
+
+  if (state === "none") return <NotFound />;
+  if (state === "wait") return <div style={{ minHeight: "100vh" }} />;
   return (
-    <div className={`wrap ${PageCSS.page} ${PageCSS.listPage} ${CSS.page}`}>
-      <ListHead
-        label="A módszertan nézetei"
-        links={NEZETEK.map((n) => ({
-          to: n.slug ? `${BASE}/${n.slug}` : BASE,
-          label: n.name,
-          count: COUNTS[n.slug],
-          current: n.slug === view,
-        }))}
-        {...(isDetail ? {} : { eyebrow: head.eyebrow, title: head.title, lead: head.lead, stat: head.stat, visual: <LevelsArt /> })}
-      />
-      <Routes>
-        <Route index element={<Attekintes />} />
-        <Route path="ugyfelut" element={<Ugyfelut />} />
-        <Route path="ugyfelut/:fazis" element={<Ugyfelut />} />
-        <Route path="modszertanok" element={<MethodList />} />
-        <Route path="modszertanok/:id" element={<MethodDetail />} />
-        <Route path="modszertanok/:id/:fazis" element={<MethodDetail />} />
-        <Route path="epitoelemek" element={<ElementList />} />
-        <Route path="epitoelemek/:id" element={<ElementDetail />} />
-        <Route path="modulok" element={<ModuleList />} />
-        <Route path="modulok/:id" element={<ModuleDetail />} />
-        <Route path="kapcsolatok" element={<Kapcsolatok />} />
-        <Route path="kapcsolatok/:nezet" element={<Kapcsolatok />} />
-        <Route path="*" element={<Navigate to={BASE} replace />} />
-      </Routes>
-      <Glossary />
-    </div>
+    <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
+      <App />
+    </Suspense>
   );
 }
 

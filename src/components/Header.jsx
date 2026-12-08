@@ -6,11 +6,11 @@ import CoverArt from "./CoverArt";
 import analyses, { getCategories } from "../data/analyses";
 import courses, { AKADEMIA, formatLength, getAcademyCategories } from "../data/akademia";
 import { readProgress } from "../utils/haladas";
-import { FIOK, useAccount, isAdmin } from "../utils/fiok";
+import { FIOK, useAccount, isAdmin, useAccess } from "../utils/fiok";
 import { useAdvent } from "../utils/advent";
 import { FIZETES } from "../data/fizetes";
 import { useCart } from "../utils/kosar";
-import { MODSZERTAN, NEZETEK } from "../data/modszertanNezetek";
+import { MODSZERTAN, MODSZERTAN_ID, NEZETEK } from "../data/modszertanNezetek";
 import HeaderCSS from "../css/Header.module.css";
 import CartCSS from "../css/Cart.module.css";
 
@@ -159,6 +159,8 @@ function AdminLink() {
 function Header() {
   const latest = analyses[0];
   const { season } = useAdvent();
+  // a Módszertan csak annak látszik, akinek az adminoldalon megadták a hozzáférést
+  const methodAccess = useAccess(MODSZERTAN_ID);
 
   return (
     <header className={HeaderCSS.header}>
@@ -180,12 +182,14 @@ function Header() {
             </NavLink>
             <AcademyPanel />
           </div>
-          <div className={HeaderCSS.drop}>
-            <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
-              {MODSZERTAN.menu}
-            </NavLink>
-            <MethodPanel />
-          </div>
+          {methodAccess && (
+            <div className={HeaderCSS.drop}>
+              <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
+                {MODSZERTAN.menu}
+              </NavLink>
+              <MethodPanel />
+            </div>
+          )}
           {season && (
             <NavLink to="/advent" className={active(HeaderCSS.advent)} aria-label="Advent: adventi naptár" title="Adventi naptár">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"

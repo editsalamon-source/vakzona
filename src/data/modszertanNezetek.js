@@ -1,5 +1,9 @@
 // A Módszertan menüpont (AI tanácsadói módszertani keretrendszer) nézetei. Ebből épül a menü panelje, a lábléc,
-// a SEO és a sitemap; maga a tartalom a src/content/modszertan.json-ban van (scripts/modszertan.mjs generálja).
+// a SEO, maga a tartalom titkosítva a public/modszertan/tartalom.enc-ben (scripts/modszertan.mjs).
+// Az oldal védett: csak az látja (menü, lábléc, maga az oldal), akinek az adminoldalon megadták ezt a hozzáférést.
+// Ezért keresőbe sem kerül (noindex, a sitemapben nincs).
+export const MODSZERTAN_ID = "oldal/modszertan";
+
 export const MODSZERTAN = {
   menu: "Módszertan",
   name: "AI tanácsadói módszertan",

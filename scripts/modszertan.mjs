@@ -1,16 +1,27 @@
 // Az AI tanácsadói módszertani keretrendszer (modszertan.md) átalakítása JSON-ná a /modszertan oldalhoz.
 // Futtatás: node scripts/modszertan.mjs ["…\AI portfólió\Munka\modszertan.md"]
-// Kimenet: src/content/modszertan.json (verziózott, mert a forrás a repón kívül van, a build nem futtatja).
+// Az oldal csak a jogosultaknak látszik (hozzáférés: "oldal/modszertan", adminoldal), ezért a tartalom titkosítva
+// kerül ki: public/modszertan/tartalom.enc (a ProtectedPdf formátuma: "VZP1" + só + IV + AES-GCM). A kulcs véletlen,
+// a gitignore-olt Modszertan/kulcs.json-ban marad (újrafuttatáskor ugyanazt használja). Új kulcsnál a
+// Modszertan/kulcs.sql-t egyszer le kell futtatni a Supabase SQL Editorában. A nyílt JSON csak helyben van:
+// Modszertan/modszertan.json. A build nem futtatja, forrásváltozás után kézzel kell.
 //
 // A látható szövegben nem lehet pontosvessző (CLAUDE.md): a felsorolás jellegű mezőket a pontosvesszőknél
 // listává bontjuk, a többi helyen vesszőre cseréljük. Cégnév (a felhasználó cége) nem kerülhet bele: ha a
 // forrásban mégis megjelenik, a script hibával leáll.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { webcrypto as crypto } from "node:crypto";
 import { join } from "node:path";
 import { homedir } from "node:os";
 
 const SRC = process.argv[2] || join(homedir(), "Documents", "AI portfólió", "Munka", "modszertan.md");
-const OUT = join(import.meta.dirname, "..", "src", "content", "modszertan.json");
+const ROOT = join(import.meta.dirname, "..");
+const WORK = join(ROOT, "Modszertan");
+const OUT_PLAIN = join(WORK, "modszertan.json");
+const OUT_KEY = join(WORK, "kulcs.json");
+const OUT_SQL = join(WORK, "kulcs.sql");
+const OUT_ENC = join(ROOT, "public", "modszertan", "tartalom.enc");
+const CONTENT_ID = "oldal/modszertan";
 
 const raw = readFileSync(SRC, "utf8").replace(/\r\n/g, "\n");
 if (/tigra/i.test(raw)) throw new Error("A forrásban cégnév szerepel (Tigra): előbb ki kell venni.");
@@ -463,7 +474,28 @@ if (/tigra/i.test(json)) throw new Error("Cégnév a kimenetben.");
 // pontosvessző ellenőrzés (a látható szövegekben)
 const semi = json.match(/[^"]*;[^"]*/g);
 if (semi) warn("pontosvessző maradt:", semi.slice(0, 3));
-writeFileSync(OUT, json + "\n");
+mkdirSync(WORK, { recursive: true });
+mkdirSync(join(ROOT, "public", "modszertan"), { recursive: true });
+writeFileSync(OUT_PLAIN, json + "\n");
+
+// kulcs: a meglévő, vagy új (új kulcsnál a kulcs.sql-t be kell tölteni a Supabase-be)
+const b64 = (b) => Buffer.from(b).toString("base64");
+let stored = existsSync(OUT_KEY) ? JSON.parse(readFileSync(OUT_KEY, "utf8")) : null;
+const fresh = !stored;
+if (fresh) {
+  stored = { so: b64(crypto.getRandomValues(new Uint8Array(16))), kulcs: b64(crypto.getRandomValues(new Uint8Array(32))) };
+  writeFileSync(OUT_KEY, JSON.stringify(stored, null, 1) + "\n");
+}
+writeFileSync(
+  OUT_SQL,
+  `insert into public.kulcsok (tartalom, so, kulcs) values ('${CONTENT_ID}', '${stored.so}', '${stored.kulcs}')\n` +
+    `on conflict (tartalom) do update set so = excluded.so, kulcs = excluded.kulcs;\n`,
+);
+const key = await crypto.subtle.importKey("raw", Buffer.from(stored.kulcs, "base64"), "AES-GCM", false, ["encrypt"]);
+const iv = crypto.getRandomValues(new Uint8Array(12));
+const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(json)));
+writeFileSync(OUT_ENC, Buffer.concat([Buffer.from("VZP1"), Buffer.from(stored.so, "base64"), iv, sealed]));
+if (fresh) console.log("Új kulcs készült: a Modszertan/kulcs.sql-t le kell futtatni a Supabase SQL Editorában.");
 console.log(
   `modszertan.json: ${elements.length} építőelem, ${methods.length} módszertan, ${modules.length} modul, ${routes.length} útvonal, ${glossary.length} fogalom`,
 );

@@ -112,6 +112,26 @@ export async function accesses() {
   return rows.map((r) => r.tartalom);
 }
 
+// van-e a bejelentkezett felhasználónak hozzáférése egy tartalomhoz: null = még nem tudjuk, true / false.
+// Felhasználónként egyszer kérdezzük le (a menü, a lábléc és az oldal közösen használja).
+let accessCache = { user: null, promise: null };
+export function useAccess(id) {
+  const { ready, user } = useAccount();
+  const [has, setHas] = useState(null);
+  useEffect(() => {
+    if (!FIOK) return setHas(false);
+    if (!ready) return setHas(null);
+    if (!user) return setHas(false);
+    if (accessCache.user !== user.id) accessCache = { user: user.id, promise: accesses().catch(() => []) };
+    let live = true;
+    accessCache.promise.then((list) => live && setHas(list.includes(id)));
+    return () => {
+      live = false;
+    };
+  }, [ready, user?.id, id]);
+  return has;
+}
+
 // ---------- Fizetés (functions/api/fizetes-inditas.js; kapcsoló: src/data/fizetes.js) ----------
 
 // a kosár tételeinek fizetése: a szerver ellenőrzi a belépést és az árakat, és visszaadja a Stripe fizetőoldalának
