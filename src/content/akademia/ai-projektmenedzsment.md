@@ -84,7 +84,7 @@ A tanfolyam 40 leckéből és nyolc részből áll, összesen közel öt órány
 - **A hét AI-minta:** hiperperszonalizáció, társalgási AI, felismerés, anomáliadetektálás, prediktív analitika, célvezérelt és autonóm rendszerek, végül a mintaválasztás és a többmintás rendszerek.
 - **Zárás:** a módszertan egyetlen képben, a projektmenedzser teendői fázisonként.
 
-A módszertanhoz hét sablon tartozik Wordben és Excelben: AI-projekt alapító okirat, fáziskapu-ellenőrzőlista a hat kapura, kapujegyzőkönyv, AI-kockázatnapló, változásnapló, PoC-charta és sikerkritérium-lap, valamint modellátvételi és üzembe állítási átadólap. Mindegyikhez kitöltött példa is jár egy kitalált víziközmű-szolgáltató csőtörés-előrejelző projektjével. A sablonok egy csomagban az első leckénél, egyenként pedig azoknál a leckéknél tölthetők le, amelyekhez tartoznak (az I. fázis fáziskapujáról, a kísérletezésről és a modellről szóló döntésnél).
+Az első leckéhez letölthető a módszertan részletes leírása (PDF, 153 oldal): az alapelvek, a felelős AI, az életciklus hat fázisa a bemenetekkel, lépésekkel, kimenetekkel és fáziskapukkal, valamint a hét AI-minta, a végén angol–magyar fogalomtárral. A módszertanhoz hét sablon is tartozik Wordben és Excelben: AI-projekt alapító okirat, fáziskapu-ellenőrzőlista a hat kapura, kapujegyzőkönyv, AI-kockázatnapló, változásnapló, PoC-charta és sikerkritérium-lap, valamint modellátvételi és üzembe állítási átadólap. Mindegyikhez kitöltött példa is jár egy kitalált víziközmű-szolgáltató csőtörés-előrejelző projektjével. A sablonok egy csomagban az első leckénél, egyenként pedig azoknál a leckéknél tölthetők le, amelyekhez tartoznak (az I. fázis fáziskapujáról, a kísérletezésről és a modellről szóló döntésnél).
 
 ## Hogyan működik?
 
