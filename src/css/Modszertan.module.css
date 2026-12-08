@@ -309,8 +309,9 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .focusList { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 20px; }
 .focusList li { display: flex; align-items: baseline; gap: 10px; font-size: .9rem; line-height: 1.4; }
 .focusList li > .tipWrap { flex: none; }
-.focusList a { color: #334155; text-decoration: none; }
-.focusList a:hover { color: var(--accent-dark); text-decoration: underline; }
+/* csak a név linkje, az azonosító-címke (.chip) a saját színét tartja */
+.focusList a:not(.chip) { color: #334155; text-decoration: none; }
+.focusList a:not(.chip):hover { color: var(--accent-dark); text-decoration: underline; }
 .more { display: inline-flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); text-decoration: none; margin-top: 6px; }
 .more:hover { color: var(--ink); }
 
