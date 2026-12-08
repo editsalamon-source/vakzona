@@ -306,6 +306,11 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .focusHead .clearAll { margin-left: auto; }
 .focusText { margin: 10px 0 14px; color: #475569; font-size: .95rem; max-width: 860px; }
 .focusRow { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.focusList { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 20px; }
+.focusList li { display: flex; align-items: baseline; gap: 10px; font-size: .9rem; line-height: 1.4; }
+.focusList li > .tipWrap { flex: none; }
+.focusList a { color: #334155; text-decoration: none; }
+.focusList a:hover { color: var(--accent-dark); text-decoration: underline; }
 .more { display: inline-flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); text-decoration: none; margin-top: 6px; }
 .more:hover { color: var(--ink); }
 
@@ -381,7 +386,7 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .timelineMain li[data-on] .tlDot, .timelineH[data-on] .tlDot { background: var(--accent); border-color: var(--accent); color: #fff; transform: scale(1.08); }
 .timelineH { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 10px; padding: 10px 14px; border: 1px dashed #cbd5e1; background: repeating-linear-gradient(135deg, #fff 0 10px, #f8fafc 10px 20px); }
 .timelineH .tlDot { margin: 0; width: 32px; height: 32px; }
-.pickHint { color: var(--muted); padding: 24px; text-align: center; border: 1px dashed var(--line); border-radius: 1.25rem; }
+.pickHint { margin: 18px 0 0; color: var(--muted); padding: 18px 24px; text-align: center; border: 1px dashed var(--line); border-radius: 1.25rem; }
 .phaseDetail { margin-top: 18px; padding: 26px; border-radius: 1.75rem; border: 1px solid var(--line); background: #fff; }
 .phaseDetailHead h2 { margin: 6px 0 14px; font-size: 1.8rem; }
 .twoCol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }

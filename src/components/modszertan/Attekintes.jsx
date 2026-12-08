@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import data, { BASE, EL, MT, MOD, PHASE, elements, methods, modules, kindOf, hrefFor, tipOf, moduleElements, stepPhase } from "./adat";
+import data, { BASE, EL, MT, MOD, PHASE, elements, methods, modules, kindOf, hrefFor, tipOf, nameOf, moduleElements, stepPhase } from "./adat";
 import { IdChip, Rich, Toolbar, useFilters } from "./Kozos";
 import Arrow from "../Arrow";
 import CSS from "../../css/Modszertan.module.css";
@@ -137,6 +137,7 @@ function ThreeLevels() {
   const [hover, setHover] = useState(null);
   const focus = hover || sel;
   const conn = useMemo(() => (focus ? connected(focus) : null), [focus]);
+  const selConn = useMemo(() => (sel ? connected(sel) : null), [sel]);
 
   const pick = (id) => {
     const next = new URLSearchParams(params);
@@ -207,7 +208,8 @@ function ThreeLevels() {
           )}
         </svg>
       </div>
-      <FocusCard id={focus} conn={conn} onClear={() => pick(sel)} pinned={Boolean(sel) && focus === sel} />
+      {/* a kártya csak a kattintással kiválasztott pontot mutatja: rámutatásra nem villan fel, és nem tűnik el, mire odaér az egér */}
+      <FocusCard id={sel} conn={selConn} onClear={() => pick(sel)} pinned={Boolean(sel)} />
     </section>
   );
 }
@@ -215,6 +217,8 @@ function ThreeLevels() {
 function FocusCard({ id, conn, pinned, onClear }) {
   if (!id)
     return (
+      <>
+      <p className={CSS.pickHint}>Kattintson egy pontra az ábrán: itt megjelenik a neve, a leírása és a kapcsolódó elemek listája, innen a részletekre is továbbléphet.</p>
       <div className={CSS.levelCards}>
         {data.levels.map((l, i) => {
           const to = [`${BASE}/epitoelemek`, `${BASE}/modszertanok`, `${BASE}/modulok`][i];
@@ -228,6 +232,7 @@ function FocusCard({ id, conn, pinned, onClear }) {
           );
         })}
       </div>
+      </>
     );
   const t = tipOf(id);
   const k = kindOf(id);
@@ -254,15 +259,18 @@ function FocusCard({ id, conn, pinned, onClear }) {
           <span className={CSS.choiceLabel}>
             {label} · {ofKind(kk).length}
           </span>
-          <div className={CSS.chipList}>
+          <ul className={CSS.focusList}>
             {ofKind(kk).map((x) => (
-              <IdChip key={x} id={x} small />
+              <li key={x}>
+                <IdChip id={x} small noTip />
+                <Link to={hrefFor(x)}>{nameOf(x)}</Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       ))}
       <Link to={hrefFor(id)} className={CSS.more}>
-        Részletek <Arrow size={12} />
+        {t.title.split(" ")[0]} részletei <Arrow size={12} />
       </Link>
     </div>
   );
