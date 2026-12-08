@@ -1,5 +1,5 @@
 ---
-cím: Ágenstervezés Claude Code-ban
+cím: MT13 – Ágens-tervezés és ágens-governance
 alcím: Az alapoktól az építőelemeken, a mintákon és a biztonságon át a működő ágensig
 dátum: 2026-11-09
 kategória: MI

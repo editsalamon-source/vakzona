@@ -1,5 +1,5 @@
 ---
-cím: AI stratégia a gyakorlatban
+cím: MT02 – AI-stratégia
 alcím: Módszertan a kezdeményezéstől a jóváhagyott stratégiáig
 dátum: 2026-10-27
 kategória: MI

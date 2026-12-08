@@ -1,5 +1,5 @@
 ---
-cím: AI-felkészültség (AI readiness)
+cím: MT01 – AI readiness felmérés
 alcím: Hogyan készül fel egy szervezet az AI bevezetésére, skálázására és felelős irányítására?
 dátum: 2026-11-25
 kategória: MI
@@ -9,7 +9,7 @@ bemutató: https://vimeo.com/1250137042
 ízelítő: 03 | https://vimeo.com/1250137123
 ízelítő: 26 | https://vimeo.com/1250136974
 logó: logo.svg
-logó felirat: AI-felkészültség
+logó felirat: AI readiness
 modul: 1. rész · Bevezetés
 lecke: 01 | Miért számít az AI-ra való felkészültség? | 7:29
 lecke: 02 | Az AI által teremtett új versenyhelyzet | 7:27

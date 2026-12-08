@@ -1,5 +1,5 @@
 ---
-cím: AI Act megfelelés
+cím: MT08 – AI Act megfelelés
 alcím: Módszertan az MI-leltártól a besoroláson és a dokumentáción át a folyamatos megfelelésig
 dátum: 2026-11-04
 kategória: MI

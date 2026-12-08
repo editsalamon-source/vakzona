@@ -1,5 +1,5 @@
 ---
-cím: AI-projektmenedzsment
+cím: MT06 – AI-projektvezetés (életciklus és fáziskapuk)
 alcím: Módszertan az üzleti problémától az éles üzemig: hat fázis, öt terület, hét AI-minta
 dátum: 2026-11-20
 kategória: MI

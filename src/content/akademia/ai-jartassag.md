@@ -1,5 +1,5 @@
 ---
-cím: AI-jártasság
+cím: MT15 – AI-jártasság és képességfejlesztés
 alcím: Jól és biztonságosan a mesterséges intelligenciával a munkában
 dátum: 2026-11-01
 kategória: MI
