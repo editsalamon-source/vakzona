@@ -281,20 +281,20 @@ function Starter() {
   const { values, set } = useFilters(["ut", "helyzet"]);
   const route = data.routes.list.find((r) => r.id === values.ut);
   const phase = PHASE[values.helyzet] ? values.helyzet : "";
-  const routeSteps = route
-    ? route.steps.map((s) => ({ ...s, ph: stepPhase(s.modules) }))
-    : [];
-  const startIdx = route ? Math.max(0, phase ? routeSteps.findIndex((s) => s.ph == null || s.ph >= Number(phase)) : 0) : 0;
-  const suggested = routeSteps.slice(startIdx < 0 ? 0 : startIdx);
-  const fits = route && phase
-    ? modules.filter((m) => m.journey.includes(phase) && (route.segment ? m.segments[route.segment] === 2 : true))
-    : [];
+  const routeSteps = route ? route.steps.map((s) => ({ ...s, ph: stepPhase(s.modules) })) : [];
+  // az első lépés, amely a választott helyzetben vagy utána időszerű (a korábbiak „mögötte” vannak)
+  const found = phase ? routeSteps.findIndex((s) => s.ph == null || s.ph >= Number(phase)) : 0;
+  const startIdx = found < 0 ? 0 : found;
+  const startN = routeSteps[startIdx]?.n || 1;
+  // a fázisban jellemző módszertanok és modulok (szervezet választásakor csak az elsődlegesek)
+  const phaseMethods = phase ? methods.filter((m) => m.journey.includes(phase) && (!route?.segment || m.segments[route.segment] > 0)) : [];
+  const phaseModules = phase ? modules.filter((m) => m.journey.includes(phase) && (!route?.segment || m.segments[route.segment] === 2)) : [];
 
   return (
     <section className={CSS.starter} aria-labelledby="hol-kezdjem">
       <div className={CSS.sectionHead}>
         <h2 id="hol-kezdjem">Hol kezdjem?</h2>
-        <p>Válassza ki, milyen szervezetről van szó, és hol tart most az ügyfélúton. A javaslat a tipikus útvonalból jön, a döntési pontok bármikor módosíthatják.</p>
+        <p>Válassza ki, milyen szervezetről van szó, és hol tart most az ügyfélúton. A szervezet típusa adja a tipikus útvonalat, a mostani helyzet pedig azt, melyik lépésnél érdemes bekapcsolódni, és mely módszertanok, modulok jellemzők ebben a fázisban. A döntési pontok bármikor módosíthatják.</p>
       </div>
       <div className={CSS.starterGrid}>
         <div className={CSS.starterControls}>
@@ -307,7 +307,7 @@ function Starter() {
               </button>
             ))}
           </div>
-          <span className={CSS.choiceLabel}>2. Hol tart most?</span>
+          <span className={CSS.choiceLabel}>2. Hol tart most az ügyfélúton?</span>
           <div className={CSS.choiceStack} role="group" aria-label="Helyzet az ügyfélúton">
             {data.journey.phases
               .filter((p) => p.id !== "H")
@@ -322,14 +322,19 @@ function Starter() {
           </div>
         </div>
         <div className={CSS.starterResult} aria-live="polite">
-          {!route ? (
-            <p className={CSS.empty}>Előbb válassza ki a szervezet típusát.</p>
-          ) : (
+          <p className={CSS.starterSummary}>
+            <span className={CSS.choiceLabel}>Az Ön választása</span>
+            <span>Szervezet: <strong>{route ? route.name : "még nincs kiválasztva"}</strong></span>
+            <span>Most: <strong>{phase ? `${phase} ${PHASE[phase].name}` : "még nincs kiválasztva"}</strong></span>
+          </p>
+          {!route && !phase && <p className={CSS.empty}>Válasszon a bal oldalon: a javaslat itt jelenik meg.</p>}
+
+          {route && (
             <>
               <span className={CSS.eyebrow}>Javasolt útvonal · {route.name}</span>
               <ol className={CSS.suggest}>
-                {suggested.map((s) => (
-                  <li key={s.n}>
+                {routeSteps.map((s, i) => (
+                  <li key={s.n} data-past={i < startIdx || undefined} data-start={(phase && i === startIdx) || undefined}>
                     <Link
                       className={CSS.suggestNo}
                       to={`${BASE}/kapcsolatok/utvonalak?ut=${route.id}&lepes=${s.n}`}
@@ -338,45 +343,70 @@ function Starter() {
                       {s.n}
                     </Link>
                     <div>
+                      {phase && i === startIdx && <span className={CSS.startTag}>Innen érdemes kezdeni</span>}
+                      {i < startIdx && <span className={CSS.pastTag}>A választott helyzet előtti lépés</span>}
                       <p className={CSS.suggestMethod}>
                         <Rich text={s.method} terms={false} />
                       </p>
-                      <div className={CSS.chipList}>
-                        {s.modules.map((m) => (
-                          <IdChip key={m} id={m} label={MOD[m].name} small />
-                        ))}
-                      </div>
-                      <p className={CSS.suggestGives}>{s.gives}</p>
+                      {i >= startIdx && (
+                        <>
+                          <div className={CSS.chipList}>
+                            {s.modules.map((m) => (
+                              <IdChip key={m} id={m} label={MOD[m].name} small />
+                            ))}
+                          </div>
+                          <p className={CSS.suggestGives}>{s.gives}</p>
+                        </>
+                      )}
                     </div>
                   </li>
                 ))}
               </ol>
-              {startIdx > 0 && (
-                <p className={CSS.note}>
-                  Az útvonal első {startIdx} lépését kihagytuk, mert azok a választott helyzet előtti fázisba tartoznak.
-                </p>
-              )}
               {route.notes.map((n) => (
                 <p key={n} className={CSS.note}>
                   <Rich text={n} terms={false} />
                 </p>
               ))}
-              {phase && fits.length > 0 && (
-                <div className={CSS.focusRow}>
-                  <span className={CSS.choiceLabel}>
-                    Elsődleges modulok ebben a fázisban ({PHASE[phase].name})
-                  </span>
-                  <div className={CSS.chipList}>
-                    {fits.map((m) => (
-                      <IdChip key={m.id} id={m.id} label={m.name} small />
-                    ))}
-                  </div>
-                </div>
-              )}
-              <Link to={`${BASE}/kapcsolatok/utvonalak?ut=${route.id}&lepes=${suggested[0]?.n || 1}`} className={CSS.more}>
+              <Link to={`${BASE}/kapcsolatok/utvonalak?ut=${route.id}&lepes=${startN}`} className={CSS.more}>
                 Az útvonal léptetővel <Arrow size={12} />
               </Link>
             </>
+          )}
+
+          {phase && (
+            <div className={CSS.phaseFit}>
+              <span className={CSS.eyebrow}>
+                Jellemző ebben a fázisban: {phase} {PHASE[phase].name}{route?.segment ? ` · ${route.name}` : ""}
+              </span>
+              <p className={CSS.suggestGives}>
+                Cél: {PHASE[phase].goal}. Forma: {PHASE[phase].form}. Időtartam: {PHASE[phase].duration}.
+              </p>
+              <div className={CSS.focusRow}>
+                <span className={CSS.choiceLabel}>Módszertanok · {phaseMethods.length}</span>
+                <ul className={CSS.focusList}>
+                  {phaseMethods.map((m) => (
+                    <li key={m.id}>
+                      <IdChip id={m.id} small noTip />
+                      <Link to={hrefFor(m.id)}>{m.name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className={CSS.focusRow}>
+                <span className={CSS.choiceLabel}>
+                  {route?.segment ? "Elsődleges szolgáltatásmodulok" : "Szolgáltatásmodulok"} · {phaseModules.length}
+                </span>
+                <ul className={CSS.focusList}>
+                  {phaseModules.map((m) => (
+                    <li key={m.id}>
+                      <IdChip id={m.id} small noTip />
+                      <Link to={hrefFor(m.id)}>{m.name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              {!route && <p className={CSS.note}>Válassza ki a szervezet típusát is: akkor megjelenik a tipikus útvonal, kiemelve, melyik lépéssel érdemes kezdeni.</p>}
+            </div>
           )}
         </div>
       </div>
