@@ -1,4 +1,5 @@
 import { getContent } from "./tartalom";
+import courses from "../../data/akademia";
 
 // A módszertani keretrendszer adatai és a nézetek közös segédfüggvényei. Az adat a titkosított fájlból jön
 // (public/modszertan/tartalom.enc): ezt a modult csak a visszafejtés után szabad betölteni (MethodologyApp).
@@ -12,6 +13,15 @@ export const modules = data.modules;
 export const EL = Object.fromEntries(elements.map((e) => [e.id, e]));
 export const MT = Object.fromEntries(methods.map((m) => [m.id, m]));
 export const MOD = Object.fromEntries(modules.map((m) => [m.id, m]));
+// A módszertanok neve az Akadémia tanfolyamcíméből jön, ha van hozzá tanfolyam („MT01 – AI readiness felmérés”),
+// így a két oldal ugyanazt a nevet mutatja. A tanfolyam nélküli módszertanok azonosítója halványabb (IdChip).
+for (const c of courses) {
+  const hit = c.title.match(/^(MT\d\d)\s+[–-]\s+(.+)$/);
+  const m = hit && MT[hit[1]];
+  if (m) Object.assign(m, { name: hit[2], short: hit[2], course: { slug: c.slug, title: c.title } });
+}
+export const hasCourse = (id) => Boolean(MT[id]?.course);
+
 export const GROUP = Object.fromEntries(data.groups.map((g) => [g.id, g]));
 export const FAMILY = Object.fromEntries(data.families.map((f) => [f.id, f]));
 export const PHASE = Object.fromEntries(data.journey.phases.map((p) => [p.id, p]));
@@ -42,7 +52,8 @@ export function tipOf(id) {
   const x = EL[id] || MT[id] || MOD[id];
   if (!x) return id;
   const lead = EL[id] ? x.goal : MT[id] ? x.purpose : x.promise;
-  return { title: `${id} ${x.name}`, text: lead };
+  const note = MT[id] ? (x.course ? " · Tanfolyam az Akadémián." : " · Ehhez még nincs tanfolyam.") : "";
+  return { title: `${id} ${x.name}`, text: `${lead}${note}` };
 }
 
 // egy módszertan egy fázisa

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link, NavLink, Navigate, useParams, useSearchParams } from "react-router-dom";
-import data, { BASE, EL, MT, MOD, elements, methods, modules, hrefFor, phaseOf } from "./adat";
+import data, { BASE, EL, MT, MOD, elements, methods, modules, hasCourse, hrefFor, phaseOf } from "./adat";
 import { IdChip, KEYS_HINT, Rich, Toolbar, useStepKeys, useTitle } from "./Kozos";
 import CSS from "../../css/Modszertan.module.css";
 
@@ -85,7 +85,7 @@ function Heatmap() {
                 {modMode ? "Modul" : "Építőelem"}
               </th>
               {methods.map((m) => (
-                <th key={m.id} scope="col" data-hl={hover.col === m.id || undefined}>
+                <th key={m.id} scope="col" data-hl={hover.col === m.id || undefined} data-nocourse={!hasCourse(m.id) || undefined}>
                   <Link to={hrefFor(m.id)} title={m.name} onMouseEnter={() => setHover({ row: null, col: m.id })} onFocus={() => setHover({ row: null, col: m.id })}>
                     <small aria-hidden="true">MT</small>
                     {m.id.slice(2)}

@@ -17,7 +17,7 @@ export function MethodList() {
     <>
       <Toolbar
         crumbs={[{ label: "Módszertanok" }]}
-        guide="Minden módszertan fázisokra bomlik, a fázisok építőelemeket használnak, és döntési ponttal zárulnak. Szűrjön szegmensre, majd nyisson meg egy módszertant a fázisléptetőhöz."
+        guide="Minden módszertan fázisokra bomlik, a fázisok építőelemeket használnak, és döntési ponttal zárulnak. Szűrjön szegmensre, majd nyisson meg egy módszertant a fázisléptetőhöz. A halványabb azonosítójú módszertanokhoz még nincs tanfolyam az Akadémián."
       />
       <div className={CSS.filters}>
         <ChoiceRow
@@ -55,6 +55,7 @@ export function MethodList() {
               ))}
             </ol>
             <p className={CSS.cardMeta}>{m.time}</p>
+            <p className={m.course ? CSS.courseTag : CSS.noCourseTag}>{m.course ? "Van tanfolyam az Akadémián" : "Még nincs tanfolyam"}</p>
             <div className={CSS.cardFoot}>
               <SegDots segments={m.segments} />
             </div>
@@ -148,6 +149,18 @@ export function MethodDetail() {
             <dt>Ügyfélút</dt>
             <dd>
               <JourneyMini ids={m.journey} />
+            </dd>
+          </div>
+          <div>
+            <dt>Tanfolyam</dt>
+            <dd>
+              {m.course ? (
+                <Link to={`/akademia/${m.course.slug}`} className={CSS.courseLink}>
+                  {m.course.title} az Akadémián →
+                </Link>
+              ) : (
+                <span className={CSS.meta}>Ehhez a módszertanhoz még nincs tanfolyam.</span>
+              )}
             </dd>
           </div>
         </dl>

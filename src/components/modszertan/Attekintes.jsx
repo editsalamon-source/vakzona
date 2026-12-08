@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import data, { BASE, EL, MT, MOD, PHASE, elements, methods, modules, kindOf, hrefFor, tipOf, nameOf, moduleElements, stepPhase } from "./adat";
+import data, { BASE, EL, MT, MOD, PHASE, elements, methods, modules, kindOf, hrefFor, tipOf, nameOf, hasCourse, moduleElements, stepPhase } from "./adat";
 import { IdChip, Rich, Toolbar, useFilters } from "./Kozos";
 import Arrow from "../Arrow";
 import CSS from "../../css/Modszertan.module.css";
@@ -102,7 +102,7 @@ function connected(id) {
 }
 
 function Node({ id, x, y, w, h, label, kind, state, onPick, onHover }) {
-  const cls = [CSS.node, CSS[`node_${kind}`], state === "on" && CSS.nodeOn, state === "dim" && CSS.nodeDim, state === "sel" && CSS.nodeSel]
+  const cls = [CSS.node, CSS[`node_${kind}`], kind === "mt" && !hasCourse(id) && CSS.nodeNoCourse, state === "on" && CSS.nodeOn, state === "dim" && CSS.nodeDim, state === "sel" && CSS.nodeSel]
     .filter(Boolean)
     .join(" ");
   const t = tipOf(id);
@@ -443,7 +443,8 @@ function Attekintes() {
       <ThreeLevels />
       <div className={CSS.legend} aria-label="Jelmagyarázat">
         <IdChip id="É09" label="építőelem" noTip />
-        <IdChip id="MT02" label="módszertan" noTip />
+        <IdChip id="MT02" label="módszertan, van tanfolyama" noTip />
+        <IdChip id="MT03" label="módszertan, még nincs tanfolyama" noTip />
         <IdChip id="M-A3" label="szolgáltatásmodul" noTip />
         <IdChip id="MT02" phase="S2" noTip label="fázis" />
       </div>

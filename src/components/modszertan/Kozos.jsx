@@ -1,6 +1,6 @@
 import React, { Fragment, useEffect, useMemo, useRef } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
-import data, { BASE, PHASE, hrefFor, kindOf, phaseOf, tipOf, MT } from "./adat";
+import data, { BASE, PHASE, hasCourse, hrefFor, kindOf, phaseOf, tipOf, MT } from "./adat";
 import CSS from "../../css/Modszertan.module.css";
 
 // ---------- buborék ----------
@@ -24,7 +24,9 @@ const plain = (s) => String(s).replace(/\*\*/g, "");
 const KIND_CLASS = { el: CSS.chipEl, mt: CSS.chipMt, mod: CSS.chipMod };
 export function IdChip({ id, phase, label, noTip = false, small = false, state }) {
   const kind = kindOf(id);
-  const cls = [CSS.chip, phase ? CSS.chipPhase : KIND_CLASS[kind], small && CSS.chipSmall].filter(Boolean).join(" ");
+  const cls = [CSS.chip, phase ? CSS.chipPhase : KIND_CLASS[kind], kind === "mt" && !phase && !hasCourse(id) && CSS.chipNoCourse, small && CSS.chipSmall]
+    .filter(Boolean)
+    .join(" ");
   const ph = phase && phaseOf(id, phase);
   const tip = noTip ? null : ph ? { title: `${id}/${phase} ${ph.name}`, text: `${MT[id].short}: ${ph.goal}` } : tipOf(id);
   const text = phase ? `${id}/${phase}` : id;

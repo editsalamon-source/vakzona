@@ -54,6 +54,14 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .chipMt { color: var(--mt); background: var(--mt-bg); border-color: #fed7aa; }
 .chipMod { color: var(--mod); background: var(--mod-bg); }
 .chipMod .chipLabel { color: #e2e8f0; }
+/* módszertan, amelyhez még nincs tanfolyam: halványabb */
+.chipNoCourse { color: #c2410c99; background: #fff7ed; border-color: #fde7cf; }
+.chipNoCourse .chipLabel { color: var(--muted); }
+.courseLink { font-weight: 600; color: var(--accent-dark); text-decoration: none; }
+.courseLink:hover { text-decoration: underline; }
+.courseTag, .noCourseTag { margin: 0; font-size: .72rem; font-weight: 700; letter-spacing: .02em; }
+.courseTag { color: var(--accent-dark); }
+.noCourseTag { color: var(--faint); }
 .chipPhase { color: var(--mt); background: #fff; border-color: #fdba74; border-style: dashed; }
 .chipList { display: flex; flex-wrap: wrap; gap: 6px; }
 
@@ -268,6 +276,8 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .node_mod.nodeOn rect { fill: var(--accent); stroke: var(--accent); }
 .node_mt.nodeOn rect { fill: var(--accent); }
 .node_mt.nodeOn text { fill: #fff; }
+.node_mt.nodeNoCourse:not(.nodeOn):not(.nodeSel) rect { fill: #fff7ed; stroke: #fde7cf; }
+.node_mt.nodeNoCourse:not(.nodeOn):not(.nodeSel) text { fill: #c2410c99; }
 .nodeSel rect { fill: var(--accent); stroke: var(--accent-dark); stroke-width: 2.5; transform: scale(1.18); }
 .nodeSel text { fill: #fff; }
 .nodeDim rect { fill: #f8fafc; stroke: #e2e8f0; }
@@ -562,6 +572,7 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .heat thead th a { display: block; padding: 10px 2px 8px; text-decoration: none; color: var(--mt); }
 .heat thead th a small { display: block; font-size: .56rem; color: var(--faint); letter-spacing: .08em; }
 .heat thead th[data-hl] { background: var(--accent-soft); }
+.heat thead th[data-nocourse] a { color: #c2410c80; }
 .heatCorner { text-align: left !important; padding: 10px 12px !important; color: var(--faint); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
 .heat tbody th, .heat tfoot th { position: sticky; left: 0; z-index: 1; background: #fff; text-align: left; font-weight: 500; }
 .heat tbody th a { display: flex; align-items: baseline; gap: 8px; padding: 5px 12px; text-decoration: none; color: #334155; white-space: nowrap; max-width: 300px; }
