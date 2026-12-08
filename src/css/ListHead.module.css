@@ -1,6 +1,7 @@
 /* ---------- Szakasz szűrősora: szegmentált pirula, fix helyen a menü alatt ---------- */
 .sections { display: flex; justify-content: center; margin-bottom: 20px; }
 .track {
+  position: relative;
   display: flex;
   gap: 4px;
   padding: 5px;

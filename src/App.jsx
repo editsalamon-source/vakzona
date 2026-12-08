@@ -17,6 +17,7 @@ const Analysis = lazyPage(() => import("./pages/Analysis"));
 const Academy = lazyPage(() => import("./pages/Academy"));
 const Course = lazyPage(() => import("./pages/Course"));
 const Certificate = lazyPage(() => import("./pages/Certificate"));
+const Methodology = lazyPage(() => import("./pages/Methodology"));
 const Advent = lazyPage(() => import("./pages/Advent"));
 const About = lazyPage(() => import("./pages/About"));
 const Account = lazyPage(() => import("./pages/Account"));
@@ -61,6 +62,7 @@ const App = () => (
             ))}
             <Route path="/akademia/:slug" element={<Course />} />
             <Route path="/akademia/:slug/oklevel" element={<Certificate />} />
+            <Route path="/modszertan/*" element={<Methodology />} />
             <Route path="/advent" element={<Advent />} />
             <Route path="/rolunk" element={<About />} />
             <Route path="/fiok" element={<Account />} />

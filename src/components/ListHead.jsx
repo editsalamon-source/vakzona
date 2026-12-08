@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import CategoryArt from "./CategoryArt";
 import Logo from "./Logo";
@@ -10,11 +10,20 @@ import CSS from "../css/ListHead.module.css";
 // és egy nagy szám (hány elemzés, tanfolyam). Belépő animáció nincs, hogy váltáskor semmi ne mozduljon.
 //
 // links: [{ to, label, count, current }]
-function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null }) {
+// visual: saját ábra a kategóriaábra vagy a logó helyett. Cím nélkül csak a szűrősor jelenik meg (részletlapok).
+function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null, visual = null }) {
+  // keskeny képernyőn a görgethető szűrősorban az aktuális elem látszódjon (az oldal nem mozdul)
+  const trackRef = useRef(null);
+  const current = links.find((l) => l.current)?.to;
+  useEffect(() => {
+    const box = trackRef.current;
+    const a = box?.querySelector('[aria-current="page"]');
+    if (box && a && box.scrollWidth > box.clientWidth) box.scrollLeft = a.offsetLeft - (box.clientWidth - a.clientWidth) / 2;
+  }, [current]);
   return (
     <>
       <nav className={CSS.sections} aria-label={label}>
-        <div className={CSS.track}>
+        <div className={CSS.track} ref={trackRef}>
           {links.map((l) => (
             <Link key={l.to} to={l.to} aria-current={l.current ? "page" : undefined}>
               {l.label}
@@ -24,6 +33,7 @@ function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null 
         </div>
       </nav>
 
+      {title && (
       <header className={CSS.band}>
         <span className={CSS.grid} aria-hidden="true" />
         <span className={CSS.glow} aria-hidden="true" />
@@ -33,7 +43,7 @@ function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null 
           {lead && <p className={CSS.lead}>{lead}</p>}
         </div>
         <div className={CSS.visual} aria-hidden="true">
-          {art ? <CategoryArt slug={art} className={CSS.art} animated /> : <span className={CSS.logo}><Logo size={170} /></span>}
+          {visual || (art ? <CategoryArt slug={art} className={CSS.art} animated /> : <span className={CSS.logo}><Logo size={170} /></span>)}
           {stat && (
             <span className={CSS.stat}>
               <strong>{stat.value}</strong>
@@ -43,6 +53,7 @@ function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null 
           )}
         </div>
       </header>
+      )}
     </>
   );
 }

@@ -6,10 +6,12 @@ if (typeof window !== "undefined" && "scrollRestoration" in window.history) {
   window.history.scrollRestoration = "manual";
 }
 
+// Kivétel: ha a navigáció állapota keepScroll (pl. a Módszertan fázisléptetője), helyben maradunk.
 function ScrollReset() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
+  const keep = Boolean(state?.keepScroll);
   useLayoutEffect(() => {
-    window.scrollTo(0, 0);
+    if (!keep) window.scrollTo(0, 0);
   }, [pathname]);
   return null;
 }

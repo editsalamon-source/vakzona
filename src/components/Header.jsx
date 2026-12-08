@@ -10,6 +10,7 @@ import { FIOK, useAccount, isAdmin } from "../utils/fiok";
 import { useAdvent } from "../utils/advent";
 import { FIZETES } from "../data/fizetes";
 import { useCart } from "../utils/kosar";
+import { MODSZERTAN, NEZETEK } from "../data/modszertanNezetek";
 import HeaderCSS from "../css/Header.module.css";
 import CartCSS from "../css/Cart.module.css";
 
@@ -82,6 +83,20 @@ function AcademyPanel() {
         <span className={HeaderCSS.itemTitle}>{AKADEMIA.name} <Arrow size={11} /></span>
         <span className={HeaderCSS.itemMeta}>{courses.length} tanfolyam</span>
       </Link>
+    </div>
+  );
+}
+
+// Módszertan: a hat nézet rövid leírással
+function MethodPanel() {
+  return (
+    <div className={HeaderCSS.panel}>
+      {NEZETEK.map((n) => (
+        <Link key={n.slug} to={n.slug ? `/modszertan/${n.slug}` : "/modszertan"} className={HeaderCSS.item}>
+          <span className={HeaderCSS.itemTitle}>{n.name}</span>
+          <span className={HeaderCSS.itemText}>{n.short}</span>
+        </Link>
+      ))}
     </div>
   );
 }
@@ -164,6 +179,12 @@ function Header() {
               {AKADEMIA.menu}
             </NavLink>
             <AcademyPanel />
+          </div>
+          <div className={HeaderCSS.drop}>
+            <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
+              {MODSZERTAN.menu}
+            </NavLink>
+            <MethodPanel />
           </div>
           {season && (
             <NavLink to="/advent" className={active(HeaderCSS.advent)} aria-label="Advent: adventi naptár" title="Adventi naptár">

@@ -1,5 +1,6 @@
 import KATEGORIAK from "./kategoriak.js";
 import AKADEMIA, { AKADEMIA_KATEGORIAK } from "./akademiaNev.js";
+import { NEZETEK } from "./modszertanNezetek.js";
 
 export const SITE_URL = "https://vakzona.com";
 export const SITE_NAME = "Vakzóna";
@@ -28,6 +29,9 @@ const seo = {
       `/akademia/${k.slug}`,
       { title: `${k.name} tanfolyamok – ${AKADEMIA.name}`, description: AKADEMIA.leirasok[k.slug] },
     ]),
+  ),
+  ...Object.fromEntries(
+    NEZETEK.map((n) => [n.slug ? `/modszertan/${n.slug}` : "/modszertan", { title: n.title, description: n.description }]),
   ),
   "/advent": {
     title: "Adventi naptár – Vakzóna",

@@ -58,13 +58,16 @@
   transition: color .3s, background-color .3s, border-color .3s;
 }
 
-/* Elemzések és Akadémia: egyforma szöveges linkek, aktívan narancsok */
+/* Elemzések, Akadémia és Módszertan: egyforma szöveges linkek, aktívan narancsok */
 .nav a.analyses,
-.nav a.academy { padding: 10px 14px 10px 18px; }
+.nav a.academy,
+.nav a.method { padding: 10px 14px 10px 18px; }
 .nav a.analyses:hover,
-.nav a.academy:hover { color: var(--ink); }
+.nav a.academy:hover,
+.nav a.method:hover { color: var(--ink); }
 .nav a.analyses.active,
-.nav a.academy.active { color: var(--accent); }
+.nav a.academy.active,
+.nav a.method.active { color: var(--accent); }
 
 /* Advent: csak szezonban, narancs hópehellyel a felirat előtt */
 .nav a.advent { display: inline-flex; align-items: center; gap: 6px; padding: 10px 14px 10px 16px; }
@@ -220,17 +223,25 @@
   .nav { gap: 2px; }
   .nav a { letter-spacing: .1em; }
   .nav a.analyses,
-  .nav a.academy { padding: 9px 8px 9px 12px; }
+  .nav a.academy,
+  .nav a.method { padding: 9px 8px 9px 12px; }
   .nav a.advent { padding: 9px 8px 9px 10px; gap: 4px; }
   .nav a.about { margin-left: 4px; padding: 9px 10px 9px 14px; }
   .cta { display: none; }
 }
-/* a legkeskenyebb telefonokon is férjen ki az Elemzések, az Akadémia és a Rólunk */
+/* a legkeskenyebb telefonokon is férjen ki az Elemzések, az Akadémia és a Rólunk; ha a Módszertannal (és
+   adventkor) mégsem fér ki, a menüsor vízszintesen görgethető, a pirula nem lóg ki a képből */
 @media (max-width: 540px) {
+  .header { padding: 0 8px; }
+  .pill { max-width: 100%; }
+  .nav { min-width: 0; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav > * { flex: none; }
   .brand { padding: 0 4px 0 8px; font-size: 1rem; }
   .nav a { font-size: 10px; letter-spacing: .06em; }
   .nav a.analyses,
-  .nav a.academy { padding: 9px 6px 9px 10px; }
+  .nav a.academy,
+  .nav a.method { padding: 9px 6px 9px 10px; }
   .nav a.advent { padding: 9px 6px 9px 6px; gap: 3px; }
   .nav a.advent svg { width: 14px; height: 14px; }
   .nav a.about { margin-left: 2px; padding: 9px 8px 9px 10px; }
@@ -243,7 +254,8 @@
   .nav { gap: 1px; }
   .nav a { font-size: 9.5px; letter-spacing: 0; }
   .nav a.analyses,
-  .nav a.academy { padding: 9px 5px 9px 6px; }
+  .nav a.academy,
+  .nav a.method { padding: 9px 5px 9px 6px; }
   .nav a.about { margin-left: 1px; padding: 9px 6px 9px 8px; }
   .nav a.account { width: 29px; height: 29px; }
 }
@@ -251,7 +263,8 @@
   .brand { padding: 0 2px 0 6px; }
   .nav a { font-size: 9px; }
   .nav a.analyses,
-  .nav a.academy { padding: 9px 4px; }
+  .nav a.academy,
+  .nav a.method { padding: 9px 4px; }
   .nav a.advent { padding: 9px 4px; }
   .nav a.advent svg { display: none; }
   .nav a.about { padding: 9px 4px 9px 6px; }

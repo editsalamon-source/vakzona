@@ -5,6 +5,7 @@ import KATEGORIAK from "../data/kategoriak";
 import { AKADEMIA, getAcademyCategories } from "../data/akademia";
 import { useAdvent } from "../utils/advent";
 import { FIOK } from "../utils/fiok";
+import { MODSZERTAN, NEZETEK } from "../data/modszertanNezetek";
 import FooterCSS from "../css/Footer.module.css";
 
 function Footer() {
@@ -37,6 +38,14 @@ function Footer() {
             {getAcademyCategories().map((k) => (
               <Link key={k.slug} to={`/akademia/${k.slug}`}>
                 {k.name}
+              </Link>
+            ))}
+          </div>
+          <div className={FooterCSS.col}>
+            <span className={FooterCSS.label}>{MODSZERTAN.menu}</span>
+            {NEZETEK.map((n) => (
+              <Link key={n.slug} to={n.slug ? `/modszertan/${n.slug}` : "/modszertan"}>
+                {n.name}
               </Link>
             ))}
           </div>

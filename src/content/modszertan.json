@@ -1,0 +1,7527 @@
+{
+ "meta": {
+  "title": "AI tanácsadói módszertani keretrendszer",
+  "subtitle": "Építőelemek, módszertanok és szolgáltatásmodulok egy átlátható, bővíthető rendszerben",
+  "version": "2026. december"
+ },
+ "intro": [
+  "Az AI ma már szinte minden szervezetben jelen van, de többnyire szétszórtan: a munkatársak saját fiókból, saját ötlet alapján használják, a pilotok egy része elakad, és kevés helyen tudják kimutatni, mit hozott. A használat széles, a mérhető érték szűk. A vezetés ezért egyre gyakrabban kérdezi: mire költsünk, mit hagyjunk el, és hogyan tartsuk kézben?",
+  "Közben a környezet gyorsan változik. Az EU AI Act végrehajtása 2026 augusztusa óta hatósági felügyelet alatt áll, a nagy kockázatú rendszerekre vonatkozó kötelezettségek 2027 decemberétől alkalmazandók, Magyarországon pedig kijelölt hatóságokkal megvan a végrehajtási jogi keret. Mellette a GDPR, a NIS2, a Data Act és a szerződések is új kérdéseket vetnek fel, sokszor beszállítói szerepben. Az ágensek megjelenésével a kérdés már nem csak az, mit mond a modell, hanem az is, mit tehet meg önállóan. A szoftverfejlesztés maga is átalakul: kódoló ügynökök, háttérügynökök, AI-natív fejlesztési életciklus. Az adat, a költség és a szuverenitás (hol van az adat, melyik jog vonatkozik rá, ki dönt a modell elérhetőségéről) pedig minden szegmensben napirenden van.",
+  "Ezekre a kérdésekre nem egy-egy önálló „termék” a válasz, hanem következetes módszer. Ugyanaz az esetkártya, adatkészségi vizsgálat, priorizálás, business case vagy PoC-kapu kell a felmérésben, a stratégiában, a tanulmányban és a projektben is. Ha ezek minden munkában máshogy készülnek, az ügyfél minden lépésnél elölről kezdi, és a munkatermékek nem illeszkednek egymáshoz.",
+  "Ez a keretrendszer ezért három szintre bontja a tanácsadói munkát. Az **építőelemek** újrahasznosítható módszertani egységek. A **módszertanok** ezekből épülnek fel, fázisokra és döntési pontokra bontva. A **szolgáltatásmodulok** pedig azt mutatják meg, hogy egy konkrét ügyfélhelyzetben melyik módszertan mely fázisait alkalmazzuk, milyen formában és időtartamban. A rendszer átlátható (minden modulról látszik, mire épül), és bővíthető (új elem vagy módszertan azonosítóval illeszthető be)."
+ ],
+ "principles": [
+  {
+   "n": 1,
+   "title": "Értékből indulunk, nem a technológiából.",
+   "text": "Minden esethez előre rögzítjük a kiinduló és a célállapotot, a mérőszámot és az értékfelelőst."
+  },
+  {
+   "n": 2,
+   "title": "Esetenként és adatkategóriánként döntünk.",
+   "text": "Nem eszközt választunk, hanem felhasználási esetet és adatutat: mi mehet ki, mi marad helyben, melyik megvalósítási út illik hozzá."
+  },
+  {
+   "n": 3,
+   "title": "Döntési kapuk.",
+   "text": "Minden fázis döntési ponttal zárul. Új forrás csak igazolt eredmény után jár, a leállítás is jó döntés, ha időben születik."
+  },
+  {
+   "n": 4,
+   "title": "Újratervezés, nem gépesítés.",
+   "text": "A folyamatot úgy gondoljuk újra, ahogy ma terveznénk, nem a régit automatizáljuk."
+  },
+  {
+   "n": 5,
+   "title": "Arányosság.",
+   "text": "A mélység a kockázathoz, a szervezet méretéhez és a döntés súlyához igazodik: a legtöbb módszertannak van gyors és teljes változata."
+  },
+  {
+   "n": 6,
+   "title": "Gyártófüggetlenség és kezelt függőség.",
+   "text": "A szuverenitás nem önellátás, hanem kezelt függőség: több modell, egy belépési pont, kilépési terv."
+  },
+  {
+   "n": 7,
+   "title": "Magyar és uniós jogi réteg együtt.",
+   "text": "Az EU AI Act, a GDPR, a NIS2, a Data Act és a magyar végrehajtási szabályok egy térképen, szerep szerint."
+  },
+  {
+   "n": 8,
+   "title": "Ember a hurokban.",
+   "text": "Az autonómia a vállalható érettséghez kötött, minden ágensnek és rendszernek van felelős gazdája, jogokat érintő döntésnél szűkebb autonómiával."
+  },
+  {
+   "n": 9,
+   "title": "Mérés, nem hit.",
+   "text": "Kiinduló mérés, tesztkészlet, élő monitorozás. Mérés nélkül az értékről és a költségről csak vita van."
+  },
+  {
+   "n": 10,
+   "title": "Rövid, betartható szabály, hivatalos út a tiltás helyett.",
+   "text": "A hosszú szabályzatot nem olvassák el, a tiltás csak elfedi a használatot."
+  },
+  {
+   "n": 11,
+   "title": "Ügyféladat-védelem a munkában is.",
+   "text": "Dokumentumfeldolgozás előtt helyi álnevesítés, interjúalanyok szerepként, név nélkül."
+  },
+  {
+   "n": 12,
+   "title": "Átláthatóság és függetlenség.",
+   "text": "Minden szám forráshoz kötött. Aki fejlesztett, nem auditálja ugyanazt, ha a javaslattevő a lehetséges megvalósító is, ezt nyíltan jelezzük."
+  }
+ ],
+ "levels": [
+  {
+   "name": "Építőelem",
+   "what": "Újrahasznosítható módszertani egység: cél, fő lépések, sablon jellegű munkatermékek, időigény. Önmagában nem szolgáltatás.",
+   "count": "44 (9 csoportban)",
+   "example": "É09 Use-case workshop és esetkártya"
+  },
+  {
+   "name": "Módszertan",
+   "what": "Végigvihető eljárás fázisokkal és döntési pontokkal, fázisonként megadja, mely építőelemeket használja.",
+   "count": "15",
+   "example": "MT02 AI-stratégia (hat szakasz, tizennégy lépés)"
+  },
+  {
+   "name": "Szolgáltatásmodul",
+   "what": "Ügyfélhelyzetre szabott ajánlat: egy vagy több módszertan meghatározott fázisai, kiegészítő építőelemekkel, belépési formával és időtartammal.",
+   "count": "30 (7 családban)",
+   "example": "M-A3 Use-case sprint = MT02 S1 (folyamatfeltárás) + S2"
+  }
+ ],
+ "levelsNote": [
+  "A szintek egy irányba épülnek: a modul módszertant alkalmaz, a módszertan építőelemekből áll. Egy építőelem több módszertanban is szerepel, és mindenütt ugyanabban a formában készül. Így a felmérésben elkészült esetkártya vagy adatkészségi kártya változtatás nélkül megy tovább a stratégiába, a tanulmányba és a PoC-ba."
+ ],
+ "idLogic": [
+  "**É01–É44** – építőelem. A csoport (A–I) betűje nem része az azonosítónak, így egy elem csoportja változhat, az azonosítója nem.",
+  "**MT01–MT15** – módszertan. A fázisok jele általában F1, F2… Három módszertan a saját belső logikáját követi: az MT02 szakaszai **S0–S5**, az MT03 lépései **L1–L6** (a döntési kártyák D0–D8), az MT08 fázisai **F0–F7**. Ennek oka, hogy ez a három módszertan saját kézikönyvvel és sablonkészlettel rendelkezik, és a jelölés azok számozását követi: így a keretrendszerben és a munkadokumentumokban ugyanaz a jel ugyanazt a lépést jelenti. Az S a stratégia szakaszait jelöli (az S0 az előkészítő indítás), az L a szállítói lehetőségfeltárás lépéseit, a D a lépéseket lezáró döntési kártyákat, az MT08 F0 fázisa a megfelelési mandátum, amely minden további fázist megelőz.",
+  "**Hivatkozás egy fázisra:** módszertan és fázis együtt, például MT02/S2 vagy MT06/F4.",
+  "**M-xN** – szolgáltatásmodul, az x a modulcsalád betűje (A–G), az N a sorszám a családon belül.",
+  "**Bővítés:** új elem a következő szabad számot kapja (É45, MT16, M-A5 …). Azonosítót nem használunk fel újra, a név pontosítható, az azonosító marad. Új építőelem akkor kerül be, ha legalább egy módszertan valamelyik fázisa használja, utána a mátrixokat újra kell generálni."
+ ],
+ "journey": {
+  "intro": "A modulok egy lépcsőzetes ügyfélúton helyezkednek el. Minden lépcső végén rangsorolt „következő lépés” áll, és a következő lépcső ugyanazokat az építőelemeket használja tovább.",
+  "phases": [
+   {
+    "id": "0",
+    "name": "Belépő",
+    "goal": "gyors kép és első rendrakás",
+    "form": "félnapos workshop, vezetői briefing, rövid szabályzatcsomag",
+    "duration": "fél nap – 3 hét"
+   },
+   {
+    "id": "1",
+    "name": "Felmérés",
+    "goal": "diagnózis és rangsorolt következő lépés",
+    "form": "fix hatókörű felmérés",
+    "duration": "1–4 hét"
+   },
+   {
+    "id": "2",
+    "name": "Tervezés",
+    "goal": "döntésre kész terv, tanulmány vagy specifikáció",
+    "form": "stratégia, tanulmány, követelmények, platformterv, irányítási modell",
+    "duration": "1 hét – 7 hónap"
+   },
+   {
+    "id": "3",
+    "name": "Pilot/PoC",
+    "goal": "bizonyítás valós adaton, előre rögzített kapuval",
+    "form": "fix hatókörű PoC vagy pilot",
+    "duration": "4–8 hét (pilot 1–3 hónap)"
+   },
+   {
+    "id": "4",
+    "name": "Bevezetés",
+    "goal": "ellenőrzött élesítés és átvétel",
+    "form": "projektkísérés, dosszié, átvétel",
+    "duration": "a projekt idejére"
+   },
+   {
+    "id": "5",
+    "name": "Működtetés",
+    "goal": "naprakész, mért működés",
+    "form": "folyamatos szolgáltatás",
+    "duration": "havi és negyedéves ciklus"
+   },
+   {
+    "id": "H",
+    "name": "Képességfejlesztés",
+    "goal": "a tudás a szervezetben marad",
+    "form": "e-learning, workshop, mentorálás",
+    "duration": "minden fázist kísér"
+   }
+  ],
+  "rules": [
+   "Minden felmérés kimenete egy rangsorolt „következő lépés”, és ugyanazokat az építőelemeket használja, mint a következő módszertan.",
+   "Minden PoC-nak előre rögzített go/no-go kapuja van (É18). A bevezetéshez kiinduló mérés (É19), a működtetéshez negyedéves felülvizsgálat (É42) kell.",
+   "Az irányítási és megfelelési módszertanok (MT07–MT10) bármely fázissal párhuzamosan futhatnak. Az AI Act-előbesorolás (É13) már a felmérésben vagy a portfólióépítésben megtörténik."
+  ]
+ },
+ "groups": [
+  {
+   "id": "A",
+   "name": "Indítás és feltárás",
+   "focus": "A munka keretei, az érintettek és a meglévő tudás összegyűjtése.",
+   "items": [
+    "É01",
+    "É02",
+    "É03",
+    "É04",
+    "É38"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Felmérés és diagnózis",
+   "focus": "Reális kép a mai állapotról: érettség, használat, technológia, folyamatok, adat.",
+   "items": [
+    "É05",
+    "É06",
+    "É07",
+    "É08",
+    "É11"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Lehetőség és érték",
+   "focus": "Az ötletekből összehasonlítható, értékkel és felelőssel ellátott esetek és rangsor.",
+   "items": [
+    "É09",
+    "É10",
+    "É12",
+    "É14",
+    "É19"
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Döntés és tervezés",
+   "focus": "Megvalósítási út, ütemterv, kapuk, követelmények és életciklus.",
+   "items": [
+    "É15",
+    "É17",
+    "É18",
+    "É37",
+    "É39"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Irányítás és szabályozás",
+   "focus": "Ki dönt, milyen szabályok szerint, milyen leltár mellett.",
+   "items": [
+    "É20",
+    "É21",
+    "É22",
+    "É24"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Kockázat és megfelelés",
+   "focus": "Kockázatok, szabályozási szerepek, hatásvizsgálatok, szerződések, dossziék, incidensrend.",
+   "items": [
+    "É13",
+    "É23",
+    "É25",
+    "É26",
+    "É27",
+    "É28",
+    "É29",
+    "É30"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Technológia és platform",
+   "focus": "Adatút, modellkapu, modellválasztás és költségkontroll.",
+   "items": [
+    "É16",
+    "É32",
+    "É33",
+    "É34"
+   ]
+  },
+  {
+   "id": "H",
+   "name": "Minőség és biztonság",
+   "focus": "Ágenskontrollok, mérés, biztonsági tesztelés, átvétel és ágensnek írt specifikáció.",
+   "items": [
+    "É31",
+    "É35",
+    "É36",
+    "É43",
+    "É44"
+   ]
+  },
+  {
+   "id": "I",
+   "name": "Emberek és működés",
+   "focus": "Jártasság, működési modell, változáskezelés és gördülő felülvizsgálat.",
+   "items": [
+    "É40",
+    "É41",
+    "É42"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "É01",
+   "name": "Projektindítás, érintetti térkép és döntési jogok",
+   "short": "Projektindítás és döntési jogok",
+   "group": "A",
+   "goal": "A munka kereteinek, résztvevőinek és döntési rendjének rögzítése, a kontrollfunkciók (adatvédelem, információbiztonság, jog, beszerzés, munkavállalói képviselet) korai bevonása.",
+   "steps": [
+    "szponzor és projektvezető kijelölése",
+    "célok, hatókör és együttműködési rend rögzítése",
+    "érintettek azonosítása, érintetti térkép és bevonási terv",
+    "döntési jogok (RACI) a kulcsdöntésekre: eset felvétele, adathozzáférés, AI Act-besorolás, élesítés, ágensautonómia, költségkeret",
+    "projektindító műhely"
+   ],
+   "outputs": [
+    "projektalapító okirat",
+    "dokumentumbekérő lista",
+    "érintetti térkép",
+    "bevonási terv",
+    "RACI-mátrix",
+    "indító műhely forgatókönyve"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S0"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L1"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É02",
+   "name": "Vezetői interjúk és ambíció-műhely (AI-charta, értéklogika)",
+   "short": "Vezetői ambíció és AI-charta",
+   "group": "A",
+   "goal": "A vezetés kimondja, mire kell az AI és mire nem, milyen elvek szerint használjuk, ki dönt róla, és hogyan mérjük az értéket.",
+   "steps": [
+    "vezetői interjúk (45–60 perc/fő)",
+    "félnapos ambíció-műhely: a két pálya (egyéni hatékonyság / folyamat-átalakítás) aránya, tiltott területek",
+    "AI-charta megfogalmazása",
+    "értéklogika-keret: pénzügyi és nem pénzügyi haszon, értékfelelős, mérőszámok",
+    "igazodás a külső keretekhez (ágazat, szabályozás, nemzeti AI-stratégia)"
+   ],
+   "outputs": [
+    "vezetői interjú-útmutató",
+    "interjú-összesítő",
+    "ambíciónyilatkozat",
+    "AI-charta",
+    "értéklogika-keret"
+   ],
+   "time": "kb. 2–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É03",
+   "name": "Dokumentumbekérés és dokumentumalapú feltárás (álnevesítéssel)",
+   "short": "Dokumentumalapú feltárás",
+   "group": "A",
+   "goal": "A meglévő dokumentáció (stratégia, rendszer- és folyamatleírás, hibajegyek, szabályzatok) gyors, strukturált feldolgozása úgy, hogy ügyféladat ne kerüljön ki.",
+   "steps": [
+    "dokumentumbekérés és hiánylista",
+    "helyben végzett álnevesítés a feldolgozás előtt",
+    "dokumentumok leltára és besorolása",
+    "értelmezési összefoglaló",
+    "rendszerdokumentációnál funkciótérkép és AI-jelek gyűjtése"
+   ],
+   "outputs": [
+    "dokumentumbekérő és hiánylista",
+    "dokumentumleltár",
+    "értelmezési összefoglaló",
+    "funkciótérkép",
+    "AI-jel ellenőrzőlista"
+   ],
+   "time": "1–2 hét (ágenstámogatással gyorsítható).",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S0"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L2"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É04",
+   "name": "Érintett-interjú és feltáró műhelymunka",
+   "short": "Érintett-interjú és műhely",
+   "group": "A",
+   "goal": "Feltárni, amit a dokumentáció nem mond el: fájdalompontok, valós munkamód, elfogadottság, rejtett igények.",
+   "steps": [
+    "szerepalapú interjú-útmutató és kérdéssor összeállítása",
+    "interjúk és feltáró műhelyek",
+    "jegyzetek álnevesítése és feldolgozása (megerősít / pontosít / elvet / új)",
+    "fontossági szavazás, adatminta-kérés"
+   ],
+   "outputs": [
+    "interjú-útmutató",
+    "műhelymunka-forgatókönyv",
+    "feldolgozott, álnevesített jegyzetek",
+    "szavazási eredmény"
+   ],
+   "time": "1–3 hét (az interjúk számától függően).",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S1"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L3"
+     ]
+    },
+    {
+     "mt": "MT04",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É38",
+   "name": "Forrásalapú kutatás és ellenőrizhető tanulmány-összeállítás",
+   "short": "Forrásalapú kutatás",
+   "group": "A",
+   "goal": "Gyors, ellenőrizhető, forrásokkal alátámasztott elemzés és tanulmány, emberi jóváhagyási pontokkal.",
+   "steps": [
+    "kutatási kérdések jóváhagyása",
+    "forrásgyűjtés, forráskártyák",
+    "helymegjelölt megállapítás-nyilvántartás bizonyítéki szinttel",
+    "minden szám forráshoz kötése, emberi ellenőrzés",
+    "kimenet a megrendelő sablonjában, vezetői összefoglalóval"
+   ],
+   "outputs": [
+    "kutatásikérdés-lap",
+    "forráskártya",
+    "megállapítás-nyilvántartás",
+    "tanulmányváz"
+   ],
+   "time": "forrásalapú elemzésnél 1–2 nap gépi munka + emberi ellenőrzés, teljes tanulmánynál hetek.",
+   "usedBy": [
+    {
+     "mt": "MT05",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É05",
+   "name": "AI-érettségfelmérés (6 dimenzió × 5 szint)",
+   "short": "AI-érettségfelmérés",
+   "group": "B",
+   "goal": "Reális kép a szervezet mai AI-képességéről, ez lesz a portfólió és a vállalható autonómia korlátja.",
+   "steps": [
+    "érettségi kérdőív kiküldése és kiértékelése",
+    "hat dimenzió pontozása (stratégia és vezetés, adat, technológia és platform, emberek és készségek, irányítás és kockázat, kultúra és adopció) ötfokú skálán, „most” és „cél” értékkel",
+    "validáló workshop",
+    "segítő és gátló tényezők rögzítése"
+   ],
+   "outputs": [
+    "érettségi kérdőív és értékelő",
+    "érettségi profil",
+    "radar- és hőtérkép. Rövid változat: hatkérdéses 0–5-ös önértékelés. Fejlesztőcsapat-változat: ötfokú lépcső, célszint az „operatív”"
+   ],
+   "time": "rövid változat: egy workshop, teljes: 2–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S1"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É06",
+   "name": "AI-használati leltár és árnyék-AI felderítés",
+   "short": "AI-használati leltár",
+   "group": "B",
+   "goal": "Megtudni, ki milyen AI-eszközt, milyen fiókból és milyen adattal használ ma, és tiltás helyett „hivatalos utat” adni.",
+   "steps": [
+    "névtelen árnyék-AI kérdőív",
+    "licenc- és fiókkép összegyűjtése",
+    "kockázatos használati minták azonosítása",
+    "a hivatalos út javaslata"
+   ],
+   "outputs": [
+    "AI-használati leltár",
+    "árnyék-AI kérdőív és kiértékelő",
+    "licenc- és fiókkép"
+   ],
+   "time": "1–2 hét (a kérdőív futási idejével).",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S1"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT15",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É07",
+   "name": "Technológiai környezet- és adatvagyon-térkép",
+   "short": "Technológia- és adatvagyon-térkép",
+   "group": "B",
+   "goal": "Áttekinteni a rendszereket, platformokat és adatforrásokat, amelyekre az AI-esetek épülhetnek.",
+   "steps": [
+    "technológiai adatbekérés",
+    "rendszerek és platformok áttekintése",
+    "adatforrás-leltár prioritással (P1–P3), felelőssel és adatvédelmi besorolással"
+   ],
+   "outputs": [
+    "technológiai adatbekérő",
+    "technológiai áttekintés",
+    "adatvagyon-térkép vagy forrásanyag-katalógus"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É08",
+   "name": "Folyamatfeltárás és célfolyamat-újratervezés (AS-IS / TO-BE)",
+   "short": "Folyamatfeltárás és újratervezés",
+   "group": "B",
+   "goal": "Megtalálni, hol a legnagyobb lehetőség, és a munkát újragondolni („hogyan csinálnánk, ha ma terveznénk?”), nem a régit gépesíteni.",
+   "steps": [
+    "előzetes kérdőív a folyamatgazdáknak, kulcsfolyamatok kiválasztása",
+    "jelenlegi folyamat feladatszinten, AI-jelöltekkel",
+    "gyökérok-elemzés",
+    "kezdeményezések gyűjtése",
+    "célfolyamat-vázlat a 3–5 legígéretesebb folyamatra, hatás a szerepkörökre"
+   ],
+   "outputs": [
+    "folyamatkérdőív",
+    "folyamattérkép AI-jelöltekkel",
+    "gyökérok-elemzés",
+    "kezdeményezéslista",
+    "célfolyamat-vázlat és hatáselemzés"
+   ],
+   "time": "2–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S1"
+     ]
+    },
+    {
+     "mt": "MT04",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É11",
+   "name": "Esetvezérelt adatkészség-vizsgálat",
+   "short": "Adatkészség",
+   "group": "B",
+   "goal": "Az 5–10 legígéretesebb esetre megállapítani, megvan-e az adat jó minőségben, hozzáférhetően és jogszerűen.",
+   "steps": [
+    "esetek kiválasztása, szükséges adatok azonosítása",
+    "adatminta-bekérés és -vizsgálat",
+    "hozzáférés, jogalap és érzékenység ellenőrzése",
+    "minősítés zöld / sárga / piros",
+    "dokumentumalapú esetnél dokumentum-alkalmassági értékelés (14 kritérium)",
+    "hiányok és előkészítési igény"
+   ],
+   "outputs": [
+    "adatkészségi kártya",
+    "adatminta-bekérő",
+    "adatvédelmi ellenőrzőlista",
+    "dokumentum-alkalmassági értékelőlap"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S2"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L4"
+     ]
+    },
+    {
+     "mt": "MT04",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É09",
+   "name": "Use-case workshop és esetkártya (értéklogikával)",
+   "short": "Esetkártya",
+   "group": "C",
+   "goal": "A kezdeményezésekből egységes, összehasonlítható felhasználásieset-lista, minden esethez érték, mérés és felelős.",
+   "steps": [
+    "kezdeményezések tisztítása (a nem AI-jellegű igények kiszűrése)",
+    "AI-minták szerinti ötletelés",
+    "esetleírás (volumen, gyakoriság), besorolás pálya szerint",
+    "egylapos esetkártya értéklogikával: kiinduló érték → célérték → haszon → továbblépési feltétel, értékfelelős",
+    "követelmények négy csoportban, kapcsolatok és közös alapok"
+   ],
+   "outputs": [
+    "esetportfólió-munkafüzet",
+    "esetkártya",
+    "értéklogika-kártya",
+    "kapcsolati térkép"
+   ],
+   "time": "1–2 workshop + kb. 1 hét kidolgozás.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S2"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L4"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É10",
+   "name": "Megoldásminta, ágens-indokoltság és autonómiaszint",
+   "short": "Megoldásminta és autonómia",
+   "group": "C",
+   "goal": "Esetenként eldönteni, milyen AI illik a feladathoz, indokolt-e ágens, és mekkora önállóságot kaphat.",
+   "steps": [
+    "megoldásminta döntési fával (AI-asszisztens, tudásbázis/RAG, dokumentum- és adatfeldolgozás, munkafolyamat-automatizálás, ágens vagy többágenses rendszer, prediktív/klasszikus gépi tanulás)",
+    "ágens-indokoltság vizsgálata",
+    "autonómiaszint A0–A4 a vállalható érettséghez kötve",
+    "döntési határok és emberi felügyelet",
+    "A3–A4 szintnél információbiztonsági és jogi véleményezés"
+   ],
+   "outputs": [
+    "megoldásminta- és autonómia-munkalap",
+    "előzetes ágens-adatlap",
+    "véleményezési lap"
+   ],
+   "time": "esetenként 0,5–1 nap, workshopelemként is.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S2"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L4"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É12",
+   "name": "Priorizálás és portfóliódöntés",
+   "short": "Priorizálás",
+   "group": "C",
+   "goal": "Rangsorolt, kiegyensúlyozott portfólió, amelyet a vezetés jóváhagy.",
+   "steps": [
+    "ICE-gyorsszűrés legalább három független értékelővel",
+    "súlyozott priorizálási mátrix",
+    "kizáró feltételek (piros adat, hiányzó biztosíték, az érettséget meghaladó autonómia, tiltott gyakorlat)",
+    "kvadránsok: gyors nyereség, stratégiai fogadás, kiegészítő, később",
+    "portfólió-kiegyensúlyozás és hullámok",
+    "„nem javasoljuk” lista"
+   ],
+   "outputs": [
+    "ICE-pontozólap",
+    "priorizálási mátrix",
+    "portfólió-térkép",
+    "portfóliódöntési előterjesztés",
+    "priorizáló műhely forgatókönyve"
+   ],
+   "time": "egy priorizáló műhely + kb. 1 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S2"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É14",
+   "name": "Business case: TCO, egységköltség, skálázási teszt, értékmodell",
+   "short": "Business case és TCO",
+   "group": "C",
+   "goal": "Számszerű, ellenőrizhető üzleti indoklás: mennyibe kerül valójában, mennyit hoz, és mi történik 10× vagy 100× volumennél.",
+   "steps": [
+    "TCO-tényezők esetenként („a költség jéghegye”: integráció, adat-előkészítés és tesztkészlet, infrastruktúra, üzemeltetés, irányítás, emberi felügyelet, képzés)",
+    "egységköltség",
+    "skálázási teszt 1×/10×/100×",
+    "beszerzési utak összevetése",
+    "értékmodell, megtérülés, NPV",
+    "feltételezések és érzékenységvizsgálat"
+   ],
+   "outputs": [
+    "TCO-munkalap",
+    "beszerzési utak összevetése",
+    "értékmodell",
+    "közszféra-változatban üzleti indoklás váza"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L5"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É19",
+   "name": "Kiinduló mérés és értékmérési terv",
+   "short": "Kiinduló mérés",
+   "group": "C",
+   "goal": "Mérés nélkül az értékről (és a költségről) csak vita van: alapállapot és mérési rend minden bevezetett esethez.",
+   "steps": [
+    "mérőszámok kiválasztása négy csoportban: üzleti érték, adopció, minőség, kockázat és megfelelés",
+    "alapállapot mérése",
+    "mérési ütem és felelős",
+    "fejlesztőcsapatnál saját termelékenység- és minőségmérés"
+   ],
+   "outputs": [
+    "mérési terv",
+    "mutatókatalógus",
+    "alapállapot-jegyzőkönyv"
+   ],
+   "time": "3–5 nap + a mérési időszak.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S4"
+     ]
+    },
+    {
+     "mt": "MT04",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É15",
+   "name": "Alternatívák és megvalósítási út",
+   "short": "Megvalósítási út",
+   "group": "D",
+   "goal": "Esetenként eldönteni, hogy előfizetés, piaci termék, saját platformon konfigurált vagy egyedileg fejlesztett megoldás kell, és kitől szerezzük be.",
+   "steps": [
+    "négy út vizsgálata: Használ (vállalati előfizetés) / Beszerez (piaci AI-termék) / Konfigurál (saját platformon) / Fejleszt (egyedi)",
+    "make / buy / partner döntés",
+    "alternatívák súlyozott pontozása, SWOT",
+    "szolgáltatók értékelése"
+   ],
+   "outputs": [
+    "négykérdéses döntési folyamatábra",
+    "szolgáltatóértékelő lap",
+    "alternatíva-pontozó",
+    "SWOT"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É17",
+   "name": "Ütemterv, döntési kapuk és első 90 nap",
+   "short": "Ütemterv és első 90 nap",
+   "group": "D",
+   "goal": "A jóváhagyott portfólióból végrehajtható, kapukkal tagolt ütemterv és azonnal induló első lépések.",
+   "steps": [
+    "alapozó elemek és esetek ütemezése hullámokban",
+    "döntési kapuk és továbblépési feltételek",
+    "szabályozási mérföldkövek és erőforrásterv",
+    "első 90 nap (1. hónap: szabályzat, jóváhagyott eszközök, alapképzés, 2. hónap: leltár, kiinduló mérés, 3. hónap: gyors nyereség PoC, felülvizsgálat)",
+    "vezetői prezentáció"
+   ],
+   "outputs": [
+    "ütemterv",
+    "döntésikapu-ellenőrzőlista és jegyzőkönyv",
+    "első 90 nap terve",
+    "vezetői prezentáció váza"
+   ],
+   "time": "gyors változat kb. 1 hét, teljes 3–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT01",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT02",
+     "phases": [
+      "S4"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L6"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É18",
+   "name": "PoC-charta, sikerkritériumok és go/no-go kapu",
+   "short": "PoC-charta és go/no-go",
+   "group": "D",
+   "goal": "Előre rögzíteni, mit kell a kísérletnek bizonyítania, és milyen feltétellel megy tovább vagy áll le.",
+   "steps": [
+    "PoC-charta és kísérleti vászon",
+    "sikerkritériumok négy csoportban: érték, minőség, költség és skálázás, kontrollok",
+    "szerepek és stop-feltételek",
+    "go/no-go kapu",
+    "PoC-jelentés"
+   ],
+   "outputs": [
+    "PoC-charta",
+    "kísérleti vászon",
+    "sikerkritérium-lap",
+    "PoC-jelentés (8 fejezet)",
+    "kapujegyzőkönyv"
+   ],
+   "time": "tervezés kb. 1 hét, maga a PoC jellemzően 4–8 hét.",
+   "usedBy": [
+    {
+     "mt": "MT06",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É37",
+   "name": "AI-projekt követelményspecifikáció és átvételi kritériumok",
+   "short": "Követelmények és átvétel",
+   "group": "D",
+   "goal": "Pontosan leírt igények, hogy a szállító azt építse, amire szükség van, és az átvétel mérhető legyen.",
+   "steps": [
+    "problémameghatározás, célok és KPI-k",
+    "MoSCoW-igények",
+    "funkcionális és nem funkcionális követelmények, köztük adat-, minőség- és emberi felügyeleti követelmények",
+    "user story-k, döntési táblák, nyomonkövethetőség",
+    "átvételi kritériumok és változáskérési rend"
+   ],
+   "outputs": [
+    "követelményspecifikáció",
+    "user story-sablon",
+    "döntési tábla",
+    "nyomonkövethetőségi mátrix",
+    "átvételi kritériumlap",
+    "változáskérelem"
+   ],
+   "time": "2–6 hét a projekt méretétől függően.",
+   "usedBy": [
+    {
+     "mt": "MT04",
+     "phases": [
+      "F3",
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É39",
+   "name": "AI-projekt-életciklus és fáziskapuk",
+   "short": "Életciklus és fáziskapuk",
+   "group": "D",
+   "goal": "Iteratív AI-projektvezetés az üzleti problémától az éles üzemig, kapukkal és felelős AI-ellenőrzéssel.",
+   "steps": [
+    "hat fázis: üzleti megértés → adatmegértés → adatelőkészítés → megoldásfejlesztés → értékelés → üzembe állítás és monitorozás",
+    "fázisonkénti outputok és szerepek",
+    "fáziskapu-ellenőrzőlista felelős AI-szempontokkal",
+    "modellátvételi kritériumok",
+    "monitorozási és visszacsatolási terv"
+   ],
+   "outputs": [
+    "életciklus-térkép",
+    "fáziskapu-ellenőrzőlista",
+    "AI-projekt alapító okirat",
+    "modellátvételi lap"
+   ],
+   "time": "a projekt teljes idejére, egy kapufelülvizsgálat 1–2 nap.",
+   "usedBy": [
+    {
+     "mt": "MT03",
+     "phases": [
+      "L6"
+     ]
+    },
+    {
+     "mt": "MT04",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É20",
+   "name": "Rövid AI-használati szabályzat és eszközmelléklet",
+   "short": "Rövid AI-szabályzat",
+   "group": "E",
+   "goal": "Rövid, betartható szabály a napi AI-használatra (a hosszút nem olvassák el).",
+   "steps": [
+    "nyolcpontos váz kitöltése: hatály, alapelvek, piros lista, ügyféladat/ügyfélkód, jóváhagyott eszközök, kulcsok, incidens, képzés",
+    "eszközmelléklet „mehet-e bele érzékeny adat” oszloppal",
+    "nagyvállalatnál AI-szabályzat és elfogadható használati szabályzat",
+    "elfogadtatás és kihirdetés"
+   ],
+   "outputs": [
+    "1–2 oldalas szabályzatsablon",
+    "eszközmelléklet",
+    "AI-szabályzat és elfogadható használati szabályzat váza"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT07",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT15",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É21",
+   "name": "Eszközjóváhagyási folyamat",
+   "short": "Eszközjóváhagyás",
+   "group": "E",
+   "goal": "Új AI-eszköz bevezetése gyorsan, de ellenőrzötten: egy felelős néhány órája negyedévente, nem bizottság.",
+   "steps": [
+    "öt lépés: igény → értékelés → próba → döntés → felülvizsgálat",
+    "tíz kérdés új eszközhöz: tanítás, adatmegőrzés és EU, céges SSO, adminnapló, kizárás, hozzáférés, IP-felelősség, költségplafon, kilépés, bővítmények/MCP",
+    "negyedéves felülvizsgálat"
+   ],
+   "outputs": [
+    "eszközjóváhagyási kérdéssor",
+    "jóváhagyott eszközlista",
+    "felülvizsgálati napló"
+   ],
+   "time": "2–3 nap.",
+   "usedBy": [
+    {
+     "mt": "MT07",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É22",
+   "name": "AI-rendszer- és ágensleltár (MI-nyilvántartás)",
+   "short": "MI-nyilvántartás",
+   "group": "E",
+   "goal": "Tudni, milyen AI-rendszerek és ágensek működnek, ki a gazdájuk, milyen adattal és milyen kockázattal.",
+   "steps": [
+    "rendszerek és ágensek összegyűjtése",
+    "rendszerenként: cél, szolgáltató, adat, szerep, kockázati szint, felelős",
+    "ágensenként: emberi gazda, jogosultságok, naplózás, vészleállítás",
+    "rendszeradatlapok, frissítési rend"
+   ],
+   "outputs": [
+    "MI-nyilvántartás",
+    "ágensleltár",
+    "rendszeradatlap"
+   ],
+   "time": "kezdő leltár 1–2 hét, utána folyamatos.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É24",
+   "name": "AI-irányítási modell és felelősségi rend",
+   "short": "Irányítási modell",
+   "group": "E",
+   "goal": "Világos, ki dönt az AI-ról: testület vagy (kis szervezetnél) egy felelős, szerepek és döntési rend.",
+   "steps": [
+    "irányítási forma kiválasztása (AI-irányító testület vagy kijelölt felelős)",
+    "szerepek és RACI",
+    "döntési struktúrák és felelős AI-elvek",
+    "audit- és jelentési rend"
+   ],
+   "outputs": [
+    "irányítási modell leírása",
+    "RACI",
+    "felelős AI-elvek",
+    "jelentési rend"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F0"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É13",
+   "name": "Kockázati és megfelelési gyorsszűrés",
+   "short": "Megfelelési gyorsszűrés",
+   "group": "F",
+   "goal": "Korán kiszűrni a tiltott, nagy kockázatú vagy adatvédelmileg problémás eseteket, mielőtt pénz megy beléjük.",
+   "steps": [
+    "AI Act-előbesorolás esetenként (tiltott / nagy kockázatú / átláthatósági / minimális)",
+    "szereposztás (szolgáltató / alkalmazó)",
+    "GDPR-döntési fa",
+    "piros zászlók és továbbvizsgálandó esetek kijelölése"
+   ],
+   "outputs": [
+    "gyorsbesorolási lap",
+    "GDPR-döntési fa",
+    "piros zászló lista"
+   ],
+   "time": "esetenként 1–2 óra, teljes listára 2–3 nap.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S2"
+     ]
+    },
+    {
+     "mt": "MT03",
+     "phases": [
+      "L5"
+     ]
+    },
+    {
+     "mt": "MT05",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É23",
+   "name": "AI Act szerep- és kockázati besorolás",
+   "short": "AI Act-besorolás",
+   "group": "F",
+   "goal": "Rendszerenként dokumentáltan megállapítani a szerepet és a kockázati szintet, az alul- és túlbesorolás elkerülésével.",
+   "steps": [
+    "szerep megállapítása (szolgáltató / alkalmazó / forgalmazó, lényeges módosítás, az IT-szállító helyzete)",
+    "besorolás a III. melléklet pontjai szerint",
+    "a 6. cikk (3) bekezdés szerinti nem-nagy-kockázatú értékelés dokumentálása",
+    "tiltott gyakorlatok kivezetési terve, piros zászlók"
+   ],
+   "outputs": [
+    "besorolási jegyzőkönyv",
+    "nem-nagy-kockázatú értékelés lapja",
+    "kivezetési terv"
+   ],
+   "time": "rendszerenként 0,5–2 nap.",
+   "usedBy": [
+    {
+     "mt": "MT03",
+     "phases": [
+      "L5"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É25",
+   "name": "AI-kockázatnyilvántartás és kockázatkezelési terv",
+   "short": "Kockázatnyilvántartás",
+   "group": "F",
+   "goal": "Az AI-kockázatok (technikai, jogi, adat-, ágens- és szolgáltatói függőségi kockázatok) egy helyen, kezelési tervvel.",
+   "steps": [
+    "kockázatok azonosítása és értékelése",
+    "a szolgáltatói függőség három kockázata (ár, elérhetőség, adat) és kilépési terv",
+    "feltérképezés a NIST AI RMF négy funkciója (irányít, feltérképez, mér, kezel) szerint, jelen- és célprofillal",
+    "kezelési terv felelősökkel",
+    "bemenet az ISO/IEC 42001 kockázati regiszterhez és alkalmazhatósági nyilatkozathoz"
+   ],
+   "outputs": [
+    "kockázatnyilvántartás",
+    "kockázatkezelési terv",
+    "jelen- és célprofil"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É26",
+   "name": "Hatásvizsgálatok: DPIA és FRIA összehangolva",
+   "short": "DPIA és FRIA",
+   "group": "F",
+   "goal": "Eldönteni, kell-e adatvédelmi és alapjogi hatásvizsgálat, és ha igen, egy folyamatban, átfedések nélkül elvégezni.",
+   "steps": [
+    "kötelezőség eldöntése (adatvédelmi hatósági lista, AI Act 27. cikk)",
+    "DPIA elvégzése",
+    "FRIA elvégzése",
+    "átfedések kezelése, előzetes konzultáció előkészítése"
+   ],
+   "outputs": [
+    "DPIA-sablon",
+    "FRIA-sablon",
+    "kötelezőségi döntési lap"
+   ],
+   "time": "rendszerenként 2–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT08",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É27",
+   "name": "Szabályozási térkép és szerepelemzés",
+   "short": "Szabályozási térkép",
+   "group": "F",
+   "goal": "Egy térképen látni, mely szabályok vonatkoznak a szervezetre, milyen szerepben (közvetlenül vagy beszállítóként), és mikortól.",
+   "steps": [
+    "szerepek szabályonként: AI Act (alkalmazó / szolgáltató), GDPR (adatkezelő / adatfeldolgozó / al-feldolgozó), NIS2 (közvetlenül vagy szerződésen át), CRA (gyártó-e), Data Act, DORA, szerződés (vállalkozó, szerző, titoktartó)",
+    "kötelezettséglista",
+    "idővonal",
+    "magyar végrehajtási réteg (2025. évi LXXV. törvény és végrehajtási rendelete)"
+   ],
+   "outputs": [
+    "szerepelemző mátrix",
+    "kötelezettséglista",
+    "szabályozási idővonal"
+   ],
+   "time": "3–10 nap.",
+   "usedBy": [
+    {
+     "mt": "MT03",
+     "phases": [
+      "L5"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F1"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É28",
+   "name": "Szerződéses minimum, AI-záradék és kilépési terv",
+   "short": "Szerződéses minimum és kilépés",
+   "group": "F",
+   "goal": "A szerződésben is garantálni, amit az architektúra garantál: adat, napló, auditjog, modellcsere, kilépés.",
+   "steps": [
+    "négy szerződéses kérdés: mit kérünk / ki és hogyan / mennyiért / mi van, ha",
+    "a kilépés öt eleme: adat és konfiguráció kinyerhető, modell cserélhető, rögzített kilépési idő és költség, tartalék az üzletmenet-folytonossági tervben",
+    "AI-záradék a saját szerződésekbe",
+    "ügyfélkód- és ügyféladat-döntési fa",
+    "beszállítói MI-kérdőív, adatfeldolgozói szerződés ellenőrzése"
+   ],
+   "outputs": [
+    "szerződéses ellenőrzőlista",
+    "AI-záradék minta",
+    "ügyfélkód-döntési fa",
+    "beszállítói MI-kérdőív"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT10",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É29",
+   "name": "Megfelelési dosszié (alkalmazói / szolgáltatói)",
+   "short": "Megfelelési dosszié",
+   "group": "F",
+   "goal": "Az AI Act szerinti dokumentáció összeállítása úgy, hogy hatósági ellenőrzésnél és ügyfélnek is bizonyíték legyen.",
+   "steps": [
+    "alkalmazói dosszié: átláthatóság (50. cikk), emberi felügyelet, naplózás, FRIA-hivatkozás",
+    "szolgáltatói dosszié: IV. melléklet szerinti műszaki dokumentáció, kockázatkezelés, adatkormányzás, teszt- és validációs jelentés, minőségirányítás, megfelelőségértékelés, forgalomba hozatal utáni nyomon követés",
+    "aláírás előtti ellenőrzés"
+   ],
+   "outputs": [
+    "alkalmazói dossziéváz",
+    "szolgáltatói dossziéváz",
+    "aláírási ellenőrzőlista"
+   ],
+   "time": "4–12 hét a rendszertől és a kockázati szinttől függően.",
+   "usedBy": [
+    {
+     "mt": "MT08",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É30",
+   "name": "AI-incidenskezelési terv (AI Act – GDPR – NIS2)",
+   "short": "Incidensrend",
+   "group": "F",
+   "goal": "Egy incidensrend az AI-hibákra, adatvédelmi incidensekre és kiberbiztonsági eseményekre, a határidőkkel összehangolva.",
+   "steps": [
+    "incidenskategóriák",
+    "felismerés és eszkaláció",
+    "határidők összehangolása: GDPR 72 órás bejelentés",
+    "NIS2 24/72 órás és záró jelentés",
+    "AI Act súlyos váratlan esemény",
+    "runbook és gyakorlat"
+   ],
+   "outputs": [
+    "incidenskezelési terv",
+    "runbook",
+    "gyakorlati forgatókönyv"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT07",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É16",
+   "name": "Adatbesorolás és szuverenitási mátrix",
+   "short": "Adatbesorolás és szuverenitás",
+   "group": "G",
+   "goal": "Nem eszközönként, hanem adatkategóriánként dönteni arról, hova mehet az adat és hol kell helyben maradnia.",
+   "steps": [
+    "háromszínű (zöld / sárga / piros) adat- és kódbesorolás",
+    "adatkategória (nyilvános / belső / bizalmas és személyes / különösen érzékeny) × megvalósítási út mátrix GO / feltételes / NO-GO értékkel",
+    "a szuverenitás három kérdése: hol az adat, melyik jog vonatkozik rá, ki dönt a modell elérhetőségéről",
+    "útválasztási szabály (kifelé mehet / helyben marad)",
+    "négyrétegű technikai szűrés terve (tiltólista, mintafelismerés, anonimizálás, emberi döntés)"
+   ],
+   "outputs": [
+    "adatbesorolási útmutató",
+    "szuverenitási mátrix",
+    "útválasztási szabály"
+   ],
+   "time": "2–5 nap.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT10",
+     "phases": [
+      "F2"
+     ]
+    },
+    {
+     "mt": "MT11",
+     "phases": [
+      "F3"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É32",
+   "name": "Közös modellkapu (AI-gateway) célarchitektúrája",
+   "short": "Modellkapu",
+   "group": "G",
+   "goal": "Egy belépési pont minden AI-hívónak, a szervezet saját szabályaival, cserélhető szolgáltató és modell.",
+   "steps": [
+    "hívók köre (chat, belső alkalmazások, kódoló ügynökök, CI/CD)",
+    "egy API, kulcsok, útválasztás adatérzékenység szerint (kifelé / helyben), költségkeret, guardrailek, napló",
+    "skill- és MCP-tár jóváhagyással és verziókkal",
+    "helyi modellek és bérelt GPU üresjárati leállással",
+    "platformegységek (RAG, jogosultság, értékelés)"
+   ],
+   "outputs": [
+    "célarchitektúra-leírás",
+    "útválasztási szabályok",
+    "bevezetési ütemterv"
+   ],
+   "time": "tervezés 2–4 hét, a kivitelezés fejlesztőpartnerrel.",
+   "usedBy": [
+    {
+     "mt": "MT11",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É33",
+   "name": "Modellválasztás és -összevetés méréssel",
+   "short": "Modellválasztás",
+   "group": "G",
+   "goal": "A feladathoz, adatérzékenységhez és költségkerethez illő modell kiválasztása saját adaton végzett méréssel, lock-in nélkül.",
+   "steps": [
+    "modelljelöltek (felhős zárt, nyílt súlyú, kis/helyi)",
+    "mérés saját adaton",
+    "memória-, kvantálás- és sebességbecslés helyi futtatáshoz",
+    "eszköztérkép: mire jó, hova megy az adat, díjmodell, kilépés",
+    "döntési dokumentum"
+   ],
+   "outputs": [
+    "modellösszevetési munkalap",
+    "eszköztérkép",
+    "méretezési tábla",
+    "döntési dokumentum"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT11",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É34",
+   "name": "AI-költségkontroll és használatmérés (FinOps)",
+   "short": "Költségkontroll (FinOps)",
+   "group": "G",
+   "goal": "Látható, felhasználónként és hívónként mért költség, ésszerű díjmodellel és egy felelőssel.",
+   "steps": [
+    "használatmérés a modellkapun",
+    "licenckihasználtság elemzése",
+    "díjmodell-döntés felhasználói csoportonként (előfizetés / token / vegyes, „nem a létszám dönt”)",
+    "havi keret és riport, egy felelős"
+   ],
+   "outputs": [
+    "FinOps-elvek és ellenőrzőlista",
+    "díjmodell-döntési lap",
+    "havi költségriport"
+   ],
+   "time": "beállítás 1–2 hét, utána havi ciklus.",
+   "usedBy": [
+    {
+     "mt": "MT11",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É31",
+   "name": "Ágens-kontrollok és ügynökkeret (agent harness)",
+   "short": "Ágenskontrollok",
+   "group": "H",
+   "goal": "Az ügynök már futtat is: a jogosultság fontosabb kérdés, mint a modell.",
+   "steps": [
+    "jogosultsági mátrix (szabad / emberi jóváhagyással / tilos)",
+    "MCP- és bővítmény-jóváhagyás, prompt injection elleni védelem",
+    "négy kontrollréteg: technikai keret → gépi ellenőrzés a CI-ban → kockázatalapú review → felelős ember",
+    "izolációs szint és sandbox-szabályok (engedélylistás kimenő forgalom, egy sandboxra szűkített jog, titok nélkül)",
+    "bizalmi zónák többágenses rendszerben"
+   ],
+   "outputs": [
+    "jogosultsági mátrix",
+    "MCP- és bővítmény-jóváhagyási lap",
+    "sandbox-szabálykészlet",
+    "bizalmizóna-terv"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT11",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É35",
+   "name": "Eval-keretrendszer és tesztkészlet",
+   "short": "Eval és tesztkészlet",
+   "group": "H",
+   "goal": "Mérés, nem hit: az AI-rendszer minőségét tesztkészlettel és élő méréssel igazolni.",
+   "steps": [
+    "arany kérdés–válasz párok és értékelési szempontok összeállítása",
+    "offline mérés és online monitoring",
+    "RAG-keresés mérése (kulcsszavas / szemantikus / hibrid, „nincs ilyen adat” küszöb)",
+    "gépi és LLM-bíró",
+    "hallucináció- és regressziómérés, átvételi küszöbök"
+   ],
+   "outputs": [
+    "tesztkészlet",
+    "értékelési szempontrendszer",
+    "mérési jelentés",
+    "átvételi küszöbök"
+   ],
+   "time": "az első készlet 2–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT06",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F2",
+      "F6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É36",
+   "name": "AI-fenyegetésmodell és biztonsági tesztelés (red teaming)",
+   "short": "Fenyegetésmodell és red teaming",
+   "group": "H",
+   "goal": "Az AI-specifikus támadási felület feltérképezése és ellenőrzése élesítés előtt.",
+   "steps": [
+    "fenyegetésmodell (prompt injection, adatszivárgás, eszközvisszaélés, jogosultság-eszkaláció, ellátási lánc)",
+    "ellenőrzés az OWASP LLM és Agentic Top 10 szerint",
+    "guardrail- és modellkapu-konfiguráció review",
+    "támadási forgatókönyvek végrehajtása (red teaming)"
+   ],
+   "outputs": [
+    "fenyegetésmodell",
+    "ellenőrzőlista",
+    "támadási forgatókönyvek",
+    "biztonsági tesztjelentés"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT11",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT13",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É43",
+   "name": "Felhasználói elfogadási teszt és AI-generált tesztek ellenőrzése",
+   "short": "UAT és AI-generált tesztek",
+   "group": "H",
+   "goal": "Az átvétel és a tesztelés megbízhatósága akkor is, ha a teszteket AI-ágens írja.",
+   "steps": [
+    "emberi nyelvű, kockázatalapú tesztterv",
+    "tesztek generáltatása és futtatása",
+    "AI-generált tesztek „rontsd el” próbája",
+    "a javító ágens javításainak elfogadási szabálya",
+    "hibajelentés, kiadási jelentés maradék kockázattal"
+   ],
+   "outputs": [
+    "egyoldalas tesztterv",
+    "kockázati lista",
+    "hibajelentés-sablon",
+    "kiadási jelentés"
+   ],
+   "time": "1–3 hét.",
+   "usedBy": [
+    {
+     "mt": "MT04",
+     "phases": [
+      "F4"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F4",
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É44",
+   "name": "Ágens által végrehajtható specifikáció és review-pontok",
+   "short": "Ágensnek írt specifikáció",
+   "group": "H",
+   "goal": "A gép a rossz leírást is pontosan végrehajtja: ezért a feladatleírás és a review-pontok tervezése kulcs.",
+   "steps": [
+    "feladatleírás ágensnek: cél, elfogadási feltétel, korlátok",
+    "specifikációvezérelt munkamenet, azonosítós követelmények és elfogadási tesztek",
+    "review-pontok kijelölése",
+    "projektszintű utasításfájl",
+    "„előbb a tesztek és a keret” szabály"
+   ],
+   "outputs": [
+    "ágens-feladatleírás sablon",
+    "utasításfájl-minta",
+    "review-pont lista"
+   ],
+   "time": "1–2 hét.",
+   "usedBy": [
+    {
+     "mt": "MT12",
+     "phases": [
+      "F6",
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É40",
+   "name": "Szerepkör-alapú AI-jártassági mátrix és képzési nyilvántartás",
+   "short": "Jártassági mátrix",
+   "group": "I",
+   "goal": "Az AI Act 4. cikke szerinti AI-jártasság támogatása szerepre szabva, dokumentált bizonyítékkal.",
+   "steps": [
+    "szerepkörök és szintek meghatározása (alap, felhasználói, vezetői, fejlesztői, AI-nagykövet)",
+    "képzési terv",
+    "részvételi nyilvántartás",
+    "éves frissítés"
+   ],
+   "outputs": [
+    "szerepkör × szint mátrix",
+    "képzési terv",
+    "részvételi nyilvántartás"
+   ],
+   "time": "1 hét + a képzések.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT15",
+     "phases": [
+      "F1",
+      "F2",
+      "F5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É41",
+   "name": "Működési modell, változáskezelés és AI-nagykövetek",
+   "short": "Működési modell és változáskezelés",
+   "group": "I",
+   "goal": "Az AI-val együtt működő szervezet: szerepek, kompetenciák, elfogadtatás és ösztönzők.",
+   "steps": [
+    "működési modell kiválasztása (központi / szövetségi / kiválósági központ)",
+    "hatás a munkakörökre",
+    "új szerepek és kompetenciák",
+    "elfogadtatási és kommunikációs terv, AI-nagykövet hálózat",
+    "ösztönzők és mutatók",
+    "fejlesztőcégnél a review-kapacitás és a juniorok tanulási útja"
+   ],
+   "outputs": [
+    "működési modell és szerepkör-terv",
+    "szerepkör-leírások",
+    "elfogadtatási és kommunikációs terv"
+   ],
+   "time": "2–4 hét.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S3"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT12",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT15",
+     "phases": [
+      "F4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "É42",
+   "name": "Gördülő felülvizsgálat és kivezetés",
+   "short": "Gördülő felülvizsgálat",
+   "group": "I",
+   "goal": "A stratégia, a portfólió és a megfelelés naprakészen tartása, a nem működő esetek tudatos leállítása.",
+   "steps": [
+    "negyedéves portfólió- és kapufelülvizsgálat",
+    "éves érettség-újramérés",
+    "rendkívüli felülvizsgálat",
+    "kivezetés ellenőrzőlistával",
+    "tanulságnapló, megfelelési állapot frissítése"
+   ],
+   "outputs": [
+    "negyedéves felülvizsgálati jelentés",
+    "kivezetési ellenőrzőlista",
+    "éves felülvizsgálat váza",
+    "tanulságnapló"
+   ],
+   "time": "negyedévente 1–3 nap.",
+   "usedBy": [
+    {
+     "mt": "MT02",
+     "phases": [
+      "S5"
+     ]
+    },
+    {
+     "mt": "MT06",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT07",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT08",
+     "phases": [
+      "F7"
+     ]
+    },
+    {
+     "mt": "MT09",
+     "phases": [
+      "F5"
+     ]
+    },
+    {
+     "mt": "MT14",
+     "phases": [
+      "F6"
+     ]
+    },
+    {
+     "mt": "MT15",
+     "phases": [
+      "F5"
+     ]
+    }
+   ]
+  }
+ ],
+ "methods": [
+  {
+   "id": "MT01",
+   "name": "AI-felkészültségi (readiness) felmérés",
+   "short": "Readiness-felmérés",
+   "purpose": "kiinduló kép az AI-képességről és a következő lépésről",
+   "goal": "Röntgenkép, nem osztályzat: hat dimenzióban megmutatja, mire képes ma a szervezet az AI terén, hol a kockázat, és mi kell a következő szinthez.",
+   "when": "Az ügyfél AI-ra költene vagy már használja, de nem tudja, elég érett-e az adat, a technológia, a szabályozás és a csapat, a pilotok elakadnak, vagy a stratégia előtt szeretne tiszta kiinduló képet.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "variants": [
+    {
+     "name": "Gyorsdiagnózis",
+     "text": "félnapos workshop hatkérdéses 0–5-ös önértékeléssel (cél és mérés, eszközök és fiókok, adat és ügyféladat, minőség, tudás, költség és felelős), gyors árnyék-AI képpel, első adatbesorolással és javasolt következő lépéssel. Az F3 és az F5 fázis egy alkalomba sűrítve."
+    },
+    {
+     "name": "Általános (teljes) felmérés",
+     "text": "mind az öt fázis, interjúkkal, kérdőívvel, workshoppal és jelentéssel."
+    },
+    {
+     "name": "Platformérettségi változat",
+     "text": "kiegészül a platformérettség öt jelével (több folyamat-átalakító eset, érzékeny adat, szétszórt használat, drága licencek, üzemeltetési kapacitás)."
+    },
+    {
+     "name": "Tudásbázis- és dokumentumalapú változat",
+     "text": "technikai dimenziókkal, forrásanyag-katalógussal és dokumentum-alkalmassági értékeléssel (RAG-előkészítéshez)."
+    },
+    {
+     "name": "Fejlesztőcsapat-változat",
+     "text": "ötfokú lépcső (ismerkedés → aktív → operatív → rendszerszintű → átalakító), célszint az „operatív”."
+    }
+   ],
+   "time": "gyorsdiagnózis: fél nap + 2–3 nap összefoglaló, teljes: 2–4 hét, KKV-nál 1–2 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Indítás és dokumentumbekérés",
+     "goal": "a hatókör, az érintettek és a meglévő anyagok rögzítése",
+     "elements": [
+      "É01",
+      "É03"
+     ],
+     "steps": [
+      "hatókör (teljes szervezet vagy üzletág)",
+      "interjúlista",
+      "kérdőívek előkészítése"
+     ],
+     "outputs": [
+      "projektalapító lap",
+      "dokumentumlista és hiánylista"
+     ],
+     "decision": "a szponzor jóváhagyja a hatókört és az érintettek körét"
+    },
+    {
+     "code": "F2",
+     "name": "Adatgyűjtés",
+     "goal": "a valós használat, a technológia és az adatvagyon feltárása",
+     "elements": [
+      "É04",
+      "É06",
+      "É07"
+     ],
+     "steps": [
+      "interjúk",
+      "névtelen árnyék-AI kérdőív",
+      "technológiai adatbekérő"
+     ],
+     "outputs": [
+      "interjújegyzetek",
+      "AI-használati leltár",
+      "technológia- és adatvagyon-térkép"
+     ],
+     "decision": "elég adat gyűlt-e (válaszadási arány, kulcsterületek lefedése)"
+    },
+    {
+     "code": "F3",
+     "name": "Érettségi értékelés",
+     "goal": "reális érettségi profil",
+     "elements": [
+      "É05"
+     ],
+     "steps": [
+      "hat dimenzió pontozása „most” és „cél” értékkel",
+      "validáló workshop",
+      "segítő és gátló tényezők"
+     ],
+     "outputs": [
+      "érettségi profil",
+      "radar- és hőtérkép"
+     ],
+     "decision": "a kulcsszereplők elfogadják a profilt"
+    },
+    {
+     "code": "F4",
+     "name": "Kiemelt területek adatkészsége",
+     "goal": "előzetes kép arról, hol van meg az adat",
+     "elements": [
+      "É11"
+     ],
+     "steps": [
+      "3–5 kiemelt terület kiválasztása",
+      "dokumentumalapú változatban dokumentum-alkalmassági értékelés"
+     ],
+     "outputs": [
+      "előzetes adatkészségi kártyák"
+     ],
+     "decision": "mely területek mennek tovább use-case feltárásra"
+    },
+    {
+     "code": "F5",
+     "name": "Fejlesztési terv és következő lépés",
+     "goal": "rangsorolt teendők és döntésre kész javaslat",
+     "elements": [
+      "É17"
+     ],
+     "steps": [
+      "akadályok és segítő tényezők összefésülése",
+      "rangsorolt fejlesztési javaslatok",
+      "vezetői bemutató"
+     ],
+     "outputs": [
+      "fejlesztési terv",
+      "ütemterv-vázlat",
+      "első 90 nap",
+      "vezetői bemutató"
+     ],
+     "decision": "a vezetés dönt a következő lépésről (stratégia, use-case feltárás, szabályzat, platformdöntés)"
+    }
+   ],
+   "deliverables": [
+    "érettségi profil (most / cél)",
+    "AI-használati és árnyék-AI leltár",
+    "technológia- és adatvagyon-térkép",
+    "akadályok és segítő tényezők",
+    "előzetes adatkészség a kiemelt területekre",
+    "fejlesztési terv és ütemterv-vázlat",
+    "vezetői bemutató"
+   ],
+   "prev": [],
+   "next": [
+    "MT02",
+    "MT07",
+    "MT11",
+    "MT12"
+   ],
+   "modules": [
+    "M-A1",
+    "M-A2",
+    "M-D4"
+   ],
+   "journey": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "MT02",
+   "name": "AI-stratégia",
+   "short": "AI-stratégia",
+   "purpose": "értékre épülő, jóváhagyott AI-stratégia és portfólió",
+   "goal": "Jóváhagyott, értékre épülő AI-stratégia: ambíció és charta, priorizált esetportfólió, keretek, költség és ütemterv, minden lépésnél döntési ponttal.",
+   "when": "Az AI-kezdeményezések szétszórtak, nincs közös cél, értékmérés, keret és felelős, így a vezetés nem tud megalapozottan dönteni. Akkor is, ha egy meglévő stratégiát kell felülvizsgálni.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "variants": [
+    {
+     "name": "Teljes",
+     "text": "hat szakasz, tizennégy lépés, Stratégiai terv (15–25 oldal) és kilenc melléklet (érintetti és felelősségi térkép, helyzetelemzés és AI-érettség, üzleti célok és esetportfólió, technológiai, adat- és platformstratégia, AI-irányítás és megfelelés, kockázatkezelési terv, változásmenedzsment és AI-jártasság, költségbecslés és értékmodell, megvalósítási ütemterv)."
+    },
+    {
+     "name": "Gyorsított",
+     "text": "KKV-nak, egy üzletágnak vagy stratégiafrissítésre: a lépések szakaszonként összevonva (S0–S4), rövid Stratégiai terv (8–12 oldal) és három melléklet. Ebben sem hagyható el: értéklogika és értékfelelős, megoldásminta és autonómia, adatkészség, AI Act-előbesorolás, kapuk és negyedéves felülvizsgálat."
+    },
+    {
+     "name": "Közszféra-változat",
+     "text": "közérték az üzleti érték mellett, a jogszabály által kötelező és a megszokásból létező lépések elkülönítése, jogokat érintő döntésnél legfeljebb A2 autonómia, korai előbesorolás az AI Act III. melléklete szerint, közbeszerzési utak korai rögzítése, nyilvános algoritmus-nyilvántartás, igazodás a költségvetési ciklushoz."
+    }
+   ],
+   "time": "teljes: 6–7 hónap, gyorsított: 6–8 hét, közszféra-változat teljes vagy gyorsított ütemben.",
+   "phases": [
+    {
+     "code": "S0",
+     "name": "Indítás és ambíció",
+     "goal": "keretek, döntési jogok és a stratégia „alkotmánya”",
+     "elements": [
+      "É01",
+      "É02",
+      "É03"
+     ],
+     "steps": [
+      "RACI a hét kulcsdöntésre",
+      "kétpályás modell (egyéni hatékonyság / folyamat-átalakítás) aránya",
+      "tiltott területek"
+     ],
+     "outputs": [
+      "érintetti és felelősségi térkép",
+      "AI-charta",
+      "értéklogika-keret"
+     ],
+     "decision": "a felsővezetés elfogadja a chartát és az értéklogika-keretet, enélkül nem indul az S2"
+    },
+    {
+     "code": "S1",
+     "name": "Helyzetfelmérés (AS-IS)",
+     "goal": "reális kép a képességekről és a folyamatokról",
+     "elements": [
+      "É04",
+      "É05",
+      "É06",
+      "É07",
+      "É08"
+     ],
+     "steps": [
+      "érettségfelmérés és folyamatfeltárás párhuzamosan",
+      "célfolyamat-vázlat a 3–5 legígéretesebb folyamatra"
+     ],
+     "outputs": [
+      "helyzetelemzés és AI-érettség melléklet",
+      "folyamattérképek",
+      "kezdeményezéslista"
+     ],
+     "decision": "a szponzor elfogadja az érettségi profilt, a folyamatgazdák a kezdeményezéseket"
+    },
+    {
+     "code": "S2",
+     "name": "Lehetőségek és portfólió",
+     "goal": "egységes esetlista, rangsor és első hullám",
+     "elements": [
+      "É09",
+      "É10",
+      "É11",
+      "É12",
+      "É13"
+     ],
+     "steps": [
+      "esetkártyák értékfelelőssel",
+      "megoldásminta és autonómia",
+      "adatkészségi kártyák az 5–10 legígéretesebb esetre",
+      "ICE és súlyozott mátrix",
+      "kizáró feltételek",
+      "AI Act-előbesorolás"
+     ],
+     "outputs": [
+      "üzleti célok és esetportfólió melléklet",
+      "portfólió-térkép",
+      "hullámok"
+     ],
+     "decision": "a felsővezetés jóváhagyja a portfóliót és az első hullámot, az A3–A4 javaslatokat az információbiztonság és a jog véleményezi"
+    },
+    {
+     "code": "S3",
+     "name": "Képességek és keretek",
+     "goal": "technológia, irányítás, emberek és költség",
+     "elements": [
+      "É14",
+      "É15",
+      "É16",
+      "É22",
+      "É24",
+      "É25",
+      "É40",
+      "É41"
+     ],
+     "steps": [
+      "beszerzési út esetenként",
+      "modellstratégia és célarchitektúra",
+      "szuverenitási döntés adatkategóriánként",
+      "irányítási modell, leltár, kockázatnyilvántartás",
+      "működési modell és jártassági program",
+      "TCO és értékmodell"
+     ],
+     "outputs": [
+      "technológiai, adat- és platformstratégia",
+      "irányítás és megfelelés",
+      "kockázatkezelési terv",
+      "változásmenedzsment",
+      "költségbecslés és értékmodell"
+     ],
+     "decision": "részdöntések: az IT-vezetés, a jog, a HR és a pénzügyi vezető elfogadja a saját területét"
+    },
+    {
+     "code": "S4",
+     "name": "Ütemterv és döntés",
+     "goal": "végrehajtható ütemterv és vezetői jóváhagyás",
+     "elements": [
+      "É17",
+      "É19"
+     ],
+     "steps": [
+      "hullámok",
+      "döntési kapuk",
+      "szabályozási mérföldkövek",
+      "mérési keretrendszer négy mutatócsoporttal",
+      "Stratégiai terv és vezetői prezentáció"
+     ],
+     "outputs": [
+      "Stratégiai terv",
+      "megvalósítási ütemterv",
+      "első 90 nap",
+      "vezetői prezentáció"
+     ],
+     "decision": "záró döntés: a felsővezetés jóváhagyja a stratégiát, az első hullámot, a költségkeretet és a működési modellt"
+    },
+    {
+     "code": "S5",
+     "name": "Működtetés és felülvizsgálat",
+     "goal": "naprakész portfólió, tudatos kivezetés",
+     "elements": [
+      "É42"
+     ],
+     "steps": [
+      "negyedéves portfólió-felülvizsgálat",
+      "éves stratégia-felülvizsgálat",
+      "visszacsatolás az S2-be"
+     ],
+     "outputs": [
+      "negyedéves jelentés",
+      "frissített ütemterv",
+      "kivezetési tervek"
+     ],
+     "decision": "negyedévente az AI-irányító testület, évente a felsővezetés dönt"
+    }
+   ],
+   "deliverables": [
+    "Stratégiai terv és mellékletei",
+    "jóváhagyott esetportfólió és első hullám",
+    "esetkártyák és adatkészségi kártyák",
+    "költségbecslés és értékmodell",
+    "megvalósítási ütemterv",
+    "vezetői prezentáció",
+    "első 90 nap terve"
+   ],
+   "prev": [
+    "MT01"
+   ],
+   "next": [
+    "MT05",
+    "MT06",
+    "MT07",
+    "MT11",
+    "MT15"
+   ],
+   "modules": [
+    "M-A3",
+    "M-A4",
+    "M-G1"
+   ],
+   "journey": [
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "MT03",
+   "name": "AI-lehetőségfeltárás szoftverszállítóknak (AI a termékben)",
+   "short": "Szállítói lehetőségfeltárás",
+   "purpose": "AI-bővítési javaslat egy meglévő szoftvertermékre",
+   "goal": "A szoftverszállító a saját rendszere dokumentációjából megalapozott, átlátható AI-bővítési javaslatot tesz az ügyfelének, és tudja, mit vállal szolgáltatóként.",
+   "when": "Az ügyfél azt kéri a szállítótól: „tegyetek javaslatot AI-ra a rendszerben”. A szállítónál megvan a dokumentáció, de nincs módszere, és nem látja a szolgáltatói kötelezettségeit.",
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 1,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Teljes",
+     "text": "felhasználói interjúkkal és műhellyel (L3-mal), 3–6 hét."
+    },
+    {
+     "name": "Gyors",
+     "text": "interjúk nélkül, csak dokumentumból (L3 nélkül), kb. 2 hét."
+    },
+    {
+     "name": "",
+     "text": "Mindkét változat ágenstámogatással is végrehajtható, a feldolgozás előtt helyben végzett álnevesítéssel, minden lépés emberi döntési ponttal (D0–D8) zárul."
+    }
+   ],
+   "time": "gyors kb. 2 hét, teljes 3–6 hét.",
+   "phases": [
+    {
+     "code": "L1",
+     "name": "Megbízás és keretek",
+     "goal": "mit kér pontosan az ügyfél, milyen keretek között",
+     "elements": [
+      "É01"
+     ],
+     "steps": [
+      "6–8 kérdés a háttérről, célról, hatókörről, szereplőkről, ütemezésről",
+      "dokumentumok szöveggé alakítása",
+      "helyi álnevesítés öt rétegben",
+      "dokumentumtípus-osztályozás"
+     ],
+     "outputs": [
+      "megbízási lap",
+      "dokumentum- és hozzáférés-bekérő hiánylistával"
+     ],
+     "decision": "D0 álnevesítés jóváhagyása, D1 keret és változat, D2 hiányzó dokumentumok"
+    },
+    {
+     "code": "L2",
+     "name": "Rendszer- és dokumentumfeltárás",
+     "goal": "hol mutat a rendszer AI-jeleket",
+     "elements": [
+      "É03"
+     ],
+     "steps": [
+      "előszűrés",
+      "funkciótérkép, entitások, folyamatlépések",
+      "hibajegy- és tesztstatisztika",
+      "tizennégy típusú AI-jel felismerése és összevonása lehetőségekké",
+      "ágazati lefedettség esetkatalógusból"
+     ],
+     "outputs": [
+      "AI-lehetőség munkafüzet",
+      "AI-jelek ellenőrzőlistája"
+     ],
+     "decision": "D3 előzetes lehetőséglista (megtart / elvet / összevon)"
+    },
+    {
+     "code": "L3",
+     "name": "Validálás a felhasználókkal (csak teljes változat)",
+     "goal": "amit a dokumentáció nem mond el",
+     "elements": [
+      "É04"
+     ],
+     "steps": [
+      "testre szabott interjú-útmutató és műhelymunka-forgatókönyv",
+      "jegyzetek álnevesítése",
+      "fontossági szavazás"
+     ],
+     "outputs": [
+      "validált lehetőséglista"
+     ],
+     "decision": "D4 interjúalanyok és témák, D5 validált lehetőséglista"
+    },
+    {
+     "code": "L4",
+     "name": "Esetek kidolgozása",
+     "goal": "mi a megoldás, mennyit ér, van-e adat",
+     "elements": [
+      "É09",
+      "É10",
+      "É11"
+     ],
+     "steps": [
+      "kiválasztás (eset / beolvad / nem AI-változáskérés / később)",
+      "esetkártya beillesztési ponttal",
+      "kritikai nézőpontok (IT, jog, pénzügy)"
+     ],
+     "outputs": [
+      "esetkártyák"
+     ],
+     "decision": "D6 esetkártyák jóváhagyása"
+    },
+    {
+     "code": "L5",
+     "name": "Értékelés és rangsor",
+     "goal": "melyikkel kezdjünk, és melyiket ne",
+     "elements": [
+      "É12",
+      "É13",
+      "É14",
+      "É23",
+      "É27"
+     ],
+     "steps": [
+      "ICE-előpontozás két szállítói nézőpontból, egymástól függetlenül",
+      "ügyfél-ellenőrző kérdőív",
+      "költségsávok és hullámok",
+      "AI Act-szereposztás és GDPR-döntési fa"
+     ],
+     "outputs": [
+      "rangsor",
+      "költségsávok",
+      "AI Act- és adatvédelmi gyorsellenőrzés",
+      "„nem javasoljuk” lista"
+     ],
+     "decision": "D7 pontszámok, költségparaméterek, hullámok"
+    },
+    {
+     "code": "L6",
+     "name": "Javaslat és döntés",
+     "goal": "mit javaslunk, milyen ütemben és feltételekkel",
+     "elements": [
+      "É17",
+      "É39"
+     ],
+     "steps": [
+      "javaslatszöveg csak jóváhagyott adatokból",
+      "minden számnak van forrása",
+      "első lépés esetenként (PoC, pilot vagy változáskérés)",
+      "átláthatósági nyilatkozat arról, hogy a javaslatot a lehetséges megvalósító írta"
+     ],
+     "outputs": [
+      "AI-bővítési javaslat",
+      "javaslatbemutató és döntési megbeszélés forgatókönyve"
+     ],
+     "decision": "D8 végső jóváhagyás"
+    }
+   ],
+   "deliverables": [
+    "megbízási lap és hiánylista",
+    "AI-lehetőség munkafüzet",
+    "validált lehetőséglista",
+    "esetkártyák",
+    "rangsor, költségsávok, hullámok",
+    "AI Act-szereposztás és GDPR-gyorsellenőrzés",
+    "AI-bővítési javaslat átláthatósági nyilatkozattal",
+    "első lépés esetenként"
+   ],
+   "prev": [
+    "MT12",
+    "MT01"
+   ],
+   "next": [
+    "MT06",
+    "MT08",
+    "MT09",
+    "MT14"
+   ],
+   "modules": [
+    "M-E2"
+   ],
+   "journey": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "MT04",
+   "name": "Üzleti elemzés AI-projektekhez",
+   "short": "Üzleti elemzés",
+   "purpose": "AI-specifikus követelmények és mérhető átvétel",
+   "goal": "Az AI-projekt pontosan leírt igényekkel, mérhető célokkal és átvételi kritériumokkal indul, így a szállító azt építi, amire szükség van, és az átvétel nem vita.",
+   "when": "Az AI-projekt követelményei homályosak, hiányoznak az adat-, minőségi és emberi felügyeleti követelmények, a megrendelő és a szállító nem ugyanazt érti „kész” alatt.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Projektindító elemzés",
+     "text": "F1–F3 egy döntés vagy beszerzés előtt."
+    },
+    {
+     "name": "Beágyazott üzleti elemző",
+     "text": "F1–F5 a projekt teljes idején."
+    },
+    {
+     "name": "Átvétel-előkészítés",
+     "text": "F4 önállóan, megrendelői oldalon."
+    }
+   ],
+   "time": "fázisonként 2–6 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Igényfeltárás és problémameghatározás",
+     "goal": "a valódi probléma és a hatókör",
+     "elements": [
+      "É04",
+      "É08"
+     ],
+     "steps": [
+      "tünet és valódi probléma szétválasztása („öt miért”)",
+      "SIPOC",
+      "érintettek",
+      "„kell-e egyáltalán AI”"
+     ],
+     "outputs": [
+      "problémameghatározás",
+      "gyökérok-elemzés",
+      "érintettlista",
+      "AS-IS folyamat"
+     ],
+     "decision": "a megrendelő elfogadja a problémát és a hatókört"
+    },
+    {
+     "code": "F2",
+     "name": "Jövőállapot, célok és mérőszámok",
+     "goal": "mérhető cél és kiinduló állapot",
+     "elements": [
+      "É19"
+     ],
+     "steps": [
+      "SMART-célok",
+      "üzleti KPI leképezése technikai mutatóra",
+      "célállapot"
+     ],
+     "outputs": [
+      "célállapot-leírás",
+      "KPI-lista",
+      "mérési terv"
+     ],
+     "decision": "a célok és a KPI-k jóváhagyása"
+    },
+    {
+     "code": "F3",
+     "name": "Adat- és megoldáskövetelmények",
+     "goal": "teljes, AI-specifikus követelménykészlet",
+     "elements": [
+      "É11",
+      "É37"
+     ],
+     "steps": [
+      "funkcionális és nem funkcionális követelmények",
+      "adat-, minőségi és emberi felügyeleti követelmények",
+      "user story-k, döntési táblák",
+      "MoSCoW"
+     ],
+     "outputs": [
+      "követelményspecifikáció",
+      "nyomonkövethetőségi mátrix"
+     ],
+     "decision": "a követelmény-alapvonal jóváhagyása"
+    },
+    {
+     "code": "F4",
+     "name": "Átvételi kritériumok és tesztterv",
+     "goal": "mérhető átvétel",
+     "elements": [
+      "É37",
+      "É43"
+     ],
+     "steps": [
+      "adat- és modellátvételi követelmények",
+      "UAT-terv",
+      "átvételi küszöbök egyeztetése a szállítóval"
+     ],
+     "outputs": [
+      "átvételi kritériumok",
+      "tesztterv"
+     ],
+     "decision": "az átvételi kritériumokat a megrendelő és a szállító elfogadja"
+    },
+    {
+     "code": "F5",
+     "name": "Változáskezelés és életciklus-kísérés",
+     "goal": "a követelmények követése a kapukon át",
+     "elements": [
+      "É39"
+     ],
+     "steps": [
+      "változáskérési rend",
+      "követelmények állapota fáziskapunként",
+      "utóértékelés"
+     ],
+     "outputs": [
+      "változáskérési napló",
+      "utóértékelés"
+     ],
+     "decision": "változáskérések döntése, utóértékelés elfogadása"
+    }
+   ],
+   "deliverables": [
+    "problémameghatározás és gyökérok",
+    "KPI-k",
+    "követelményspecifikáció (adat-, minőség-, felügyeleti követelményekkel)",
+    "user story-k, döntési táblák",
+    "nyomonkövethetőségi mátrix",
+    "átvételi kritériumok és tesztterv",
+    "változáskezelési rend"
+   ],
+   "prev": [
+    "MT05",
+    "MT02"
+   ],
+   "next": [
+    "MT06",
+    "MT14"
+   ],
+   "modules": [
+    "M-B2",
+    "M-D4",
+    "M-E6"
+   ],
+   "journey": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "MT05",
+   "name": "Megvalósíthatósági tanulmány és business case",
+   "short": "Megvalósíthatósági tanulmány",
+   "purpose": "döntésre kész tanulmány egy AI-beruházásról",
+   "goal": "Döntésre kész tanulmány: helyzet, gyökérokok, alternatívák, költség-haszon és egyértelmű javaslat (javasolt / feltételekkel javasolt / nem javasolt), forrásokkal alátámasztva.",
+   "when": "Egy AI-beruházás előtt a vezetés, egy pályázat vagy a beszerzés megalapozott, ellenőrizhető indoklást kér, de a belső csapatnak nincs rá ideje vagy módszere.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "variants": [
+    {
+     "name": "Forrásalapú döntés-előkészítő elemzés",
+     "text": "jóváhagyott kutatási kérdésekre (helyzetkép, trend, szakpolitika), az F2–F4 helyett kérdésenkénti megállapítás-nyilvántartás bizonyítéki szinttel."
+    },
+    {
+     "name": "Gyors tanulmány",
+     "text": "mind az öt fázis szűkebb forrás- és interjúkörrel."
+    },
+    {
+     "name": "Teljes tanulmány",
+     "text": "kiegészül ütemtervvel, átállási tervvel, RACI-val és nyomonkövethetőségi mellékletekkel."
+    }
+   ],
+   "time": "forrásalapú elemzés 1–2 hét, gyors tanulmány 2–4 hét, teljes 6–10 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Indítás, kérdések és források",
+     "goal": "a döntési kérdés és a bizonyítékok köre",
+     "elements": [
+      "É03",
+      "É38"
+     ],
+     "steps": [
+      "döntési vagy kutatási kérdések jóváhagyása",
+      "belső anyagok leltára",
+      "külső forrásgyűjtés és forráskártyák"
+     ],
+     "outputs": [
+      "kérdéslista",
+      "forrásjegyzék",
+      "dokumentumleltár"
+     ],
+     "decision": "a kérdések és a forráslista jóváhagyása"
+    },
+    {
+     "code": "F2",
+     "name": "Jelenlegi állapot és gyökérokok",
+     "goal": "mi a probléma valójában",
+     "elements": [
+      "É04",
+      "É08"
+     ],
+     "steps": [
+      "szerepalapú interjúk, az interjúalanyok csak szerepként, név nélkül",
+      "problémakatalógus"
+     ],
+     "outputs": [
+      "AS-IS fejezet",
+      "problémák és gyökérokok"
+     ],
+     "decision": "a helyzetkép elfogadása"
+    },
+    {
+     "code": "F3",
+     "name": "Jövőbeli állapot és igények",
+     "goal": "célok, hiányok és igények",
+     "elements": [
+      "É19",
+      "É37"
+     ],
+     "steps": [
+      "célok",
+      "gap-elemzés",
+      "MoSCoW-igények",
+      "trendek és jó gyakorlatok"
+     ],
+     "outputs": [
+      "TO-BE fejezet",
+      "igénylista"
+     ],
+     "decision": "az igények rangsorának jóváhagyása"
+    },
+    {
+     "code": "F4",
+     "name": "Alternatívák, kockázatok, költség-haszon",
+     "goal": "melyik út éri meg",
+     "elements": [
+      "É13",
+      "É14",
+      "É15"
+     ],
+     "steps": [
+      "legalább három alternatíva, köztük a „nem változtatunk”",
+      "súlyozott pontozás",
+      "SWOT",
+      "kockázatok",
+      "TCO, NPV, érzékenységvizsgálat"
+     ],
+     "outputs": [
+      "alternatívaelemzés",
+      "kockázati tábla",
+      "költség-haszon elemzés"
+     ],
+     "decision": "a preferált alternatíva kiválasztása"
+    },
+    {
+     "code": "F5",
+     "name": "Döntési javaslat és megvalósítási terv",
+     "goal": "egyértelmű, feltételekkel ellátott javaslat",
+     "elements": [
+      "É17"
+     ],
+     "steps": [
+      "javaslat (javasolt / feltételekkel javasolt / nem javasolt)",
+      "vezetői összefoglaló",
+      "teljes változatban ütemterv, átállás, RACI",
+      "minden szám forráshoz kötve"
+     ],
+     "outputs": [
+      "tanulmány Word/PDF-ben a megrendelő sablonjában"
+     ],
+     "decision": "a megrendelő döntése (GO / feltételes GO / NO-GO)"
+    }
+   ],
+   "deliverables": [
+    "tanulmány: vezetői összefoglaló",
+    "jelenlegi állapot és gyökérokok",
+    "jövőbeli állapot célokkal és MoSCoW-igényekkel",
+    "gap-elemzés",
+    "alternatívák súlyozott pontozással, SWOT",
+    "kockázatok",
+    "költség-haszon (TCO, NPV)",
+    "döntési javaslat feltételekkel",
+    "nyomonkövethetőségi mellékletek"
+   ],
+   "prev": [
+    "MT02",
+    "MT01"
+   ],
+   "next": [
+    "MT04",
+    "MT06",
+    "MT11"
+   ],
+   "modules": [
+    "M-B1"
+   ],
+   "journey": [
+    "2"
+   ]
+  },
+  {
+   "id": "MT06",
+   "name": "AI-projektvezetés (életciklus és fáziskapuk)",
+   "short": "AI-projektvezetés",
+   "purpose": "AI-projekt vezetése kapukkal az ötlettől az éles üzemig",
+   "goal": "Az AI-projekt az ötlettől az éles üzemig kézben marad: fáziskapuk, adatdöntések, PoC-kapu, modellátvétel és monitorozás egységes, iteratív módszerrel.",
+   "when": "Az AI-projektet hagyományos IT-projektként vezetik, az adatkockázat, a kísérletezés és az üzembe állítás utáni minőségromlás kezeletlen, a pilotok „pilot-temetőben” végzik, mert nincs előre rögzítve, mit kell bizonyítani.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Indító workshop (1 nap)",
+     "text": "F1–F2 sűrítve: problémakeretezés, KPI → technikai mutató, AI-minta, adatkészültségi döntés."
+    },
+    {
+     "name": "PoC-kapu",
+     "text": "F4–F5 önállóan, fix hatókörrel, a fejlesztést az ügyfél csapata vagy fejlesztőpartner végzi, a tanácsadó tervez, mér és értékel."
+    },
+    {
+     "name": "Állapotfelmérés futó projekten",
+     "text": "kapufelülvizsgálat az aktuális fázisra (1–2 hét)."
+    },
+    {
+     "name": "Projektkísérés és életciklus-bevezetés",
+     "text": "mind a hat fázis, illetve egységes AI-projekt-életciklus a projektirodában, szerepekkel."
+    }
+   ],
+   "time": "workshop 1 nap, PoC-tervezés 1–2 hét, maga a PoC jellemzően 4–8 hét, állapotfelmérés 1–2 hét, kísérés a projekt idejére.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Üzleti megértés és indítás",
+     "goal": "van-e üzleti indok és mérhető cél",
+     "elements": [
+      "É01",
+      "É10",
+      "É39"
+     ],
+     "steps": [
+      "problémakeretezés (tünet vagy valódi probléma, „öt miért”)",
+      "üzleti KPI → technikai mutató",
+      "AI-minta kiválasztása",
+      "életciklus- és kaputerv"
+     ],
+     "outputs": [
+      "AI-projekt alapító okirat",
+      "mintaválasztás",
+      "kaputerv"
+     ],
+     "decision": "1. kapu: van-e üzleti indok, mérhető cél és szponzor"
+    },
+    {
+     "code": "F2",
+     "name": "Adatmegértés",
+     "goal": "megvan-e a szükséges adat",
+     "elements": [
+      "É11",
+      "É13"
+     ],
+     "steps": [
+      "adatforrások, minőség, hozzáférés, jogalap",
+      "megfelelési gyorsszűrés"
+     ],
+     "outputs": [
+      "adatkészségi kártya",
+      "gyorsbesorolás"
+     ],
+     "decision": "2. kapu: megy / előkészítés kell / leáll"
+    },
+    {
+     "code": "F3",
+     "name": "Adatelőkészítés",
+     "goal": "használható adat és elkülönített tesztkészlet",
+     "elements": [
+      "É25"
+     ],
+     "steps": [
+      "tisztítás, címkézés, adatfelosztás",
+      "a tesztkészlet elkülönítése",
+      "adatkockázatok felvétele"
+     ],
+     "outputs": [
+      "előkészített adatkészlet",
+      "kockázatnyilvántartás"
+     ],
+     "decision": "3. kapu: kész-e az adat és a tesztkészlet"
+    },
+    {
+     "code": "F4",
+     "name": "Megoldásfejlesztés és PoC",
+     "goal": "bizonyítás valós adaton, előre rögzített kritériumokkal",
+     "elements": [
+      "É14",
+      "É18",
+      "É19"
+     ],
+     "steps": [
+      "PoC-charta",
+      "sikerkritériumok négy csoportban",
+      "kiinduló mérés",
+      "költség-skálázási teszt (1×/10×/100×)",
+      "kísérletmenedzsment",
+      "szakaszos finanszírozás (kísérlet → bevezetés → kiterjesztés)"
+     ],
+     "outputs": [
+      "PoC-charta",
+      "kísérleti napló",
+      "PoC-jelentés"
+     ],
+     "decision": "4. kapu (go/no-go): pilot, bevezetés vagy leállítás"
+    },
+    {
+     "code": "F5",
+     "name": "Értékelés és modellátvétel",
+     "goal": "mért minőség és felelős AI-ellenőrzés",
+     "elements": [
+      "É35"
+     ],
+     "steps": [
+      "offline mérés tesztkészleten",
+      "felelős AI-szempontok (méltányosság, átláthatóság, magyarázhatóság, adatvédelem, elszámoltathatóság, biztonság)",
+      "modellátvételi kritériumok"
+     ],
+     "outputs": [
+      "értékelési jelentés",
+      "modellátvételi jegyzőkönyv"
+     ],
+     "decision": "5. kapu: átvétel vagy újabb iteráció"
+    },
+    {
+     "code": "F6",
+     "name": "Üzembe állítás és monitorozás",
+     "goal": "stabil éles működés és visszacsatolás",
+     "elements": [
+      "É42"
+     ],
+     "steps": [
+      "telepítési stratégia",
+      "kétrétegű (üzleti és technikai) monitorozás",
+      "sodródás figyelése",
+      "visszacsatolási hurok",
+      "kivezetési feltételek"
+     ],
+     "outputs": [
+      "üzembe állítási és monitorozási terv",
+      "felülvizsgálati rend"
+     ],
+     "decision": "élesítési döntés, utána rendszeres felülvizsgálat és szükség esetén kivezetés"
+    }
+   ],
+   "deliverables": [
+    "AI-projekt alapító okirat",
+    "kaputerv és fáziskapu-ellenőrzőlista",
+    "adatkészségi döntés",
+    "kockázat- és érintettlista",
+    "PoC-charta és PoC-jelentés go/no-go javaslattal",
+    "modellátvételi kritériumok",
+    "üzembe állítási és monitorozási terv"
+   ],
+   "prev": [
+    "MT05",
+    "MT04"
+   ],
+   "next": [
+    "MT14",
+    "MT08"
+   ],
+   "modules": [
+    "M-B3",
+    "M-B4",
+    "M-D4",
+    "M-G2"
+   ],
+   "journey": [
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT07",
+   "name": "AI-irányítás és kockázatkezelés",
+   "short": "AI-irányítás",
+   "purpose": "ki dönt, milyen szabályok és kockázati rend szerint",
+   "goal": "Működő AI-irányítás: ki dönt, milyen elvek és szabályok szerint, milyen leltár és kockázatnyilvántartás mellett, szabályozási kötelezettségtől függetlenül is.",
+   "when": "A munkatársak magánfiókból, céges adattal használnak AI-t, sok kezdeményezés és ágens fut szétszórt felelősséggel, nincs szabály, eszközlista, testület, leltár és kockázati rend.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "„Start” alapcsomag",
+     "text": "KKV, fejlesztőcég, belépő: F1–F3 sablonalapon, kiegészítve adatbesorolással, incidensbejelentési renddel és jártassági minimummal."
+    },
+    {
+     "name": "Irányítási modell",
+     "text": "nagyvállalat, közszféra: mind a hat fázis, kiválósági központ (CoE) vagy szövetségi modell, üzleti–IT közös irányítás, NIST AI RMF szerinti jelen- és célprofil."
+    },
+    {
+     "name": "Folyamatos irányítás",
+     "text": "az F6 szolgáltatásként, negyedéves ciklusban („részidős AI-felelős”)."
+    }
+   ],
+   "time": "„Start”: 2–3 hét, irányítási modell: 4–8 hét, folyamatos: negyedéves ciklus.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Helyzetkép: használat és leltár",
+     "goal": "mi fut ma, kinél, milyen adattal",
+     "elements": [
+      "É06",
+      "É22"
+     ],
+     "steps": [
+      "árnyék-AI felmérés",
+      "rendszer- és ágensleltár indítása"
+     ],
+     "outputs": [
+      "AI-használati leltár",
+      "MI-nyilvántartás"
+     ],
+     "decision": "a leltár hatókörének elfogadása"
+    },
+    {
+     "code": "F2",
+     "name": "Irányítási modell és felelősségek",
+     "goal": "ki dönt az AI-ról",
+     "elements": [
+      "É24"
+     ],
+     "steps": [
+      "testület vagy kijelölt felelős",
+      "RACI",
+      "felelős AI-elvek",
+      "KKV-nál egyetlen felelős"
+     ],
+     "outputs": [
+      "irányítási modell",
+      "RACI"
+     ],
+     "decision": "a vezetés elfogadja az irányítási modellt"
+    },
+    {
+     "code": "F3",
+     "name": "Szabályok és hivatalos eszközút",
+     "goal": "rövid, betartható szabály és gyors eszközjóváhagyás",
+     "elements": [
+      "É20",
+      "É21"
+     ],
+     "steps": [
+      "nyolcpontos szabályzat",
+      "eszközmelléklet",
+      "jóváhagyási folyamat tíz kérdéssel"
+     ],
+     "outputs": [
+      "AI-szabályzat",
+      "jóváhagyott eszközlista"
+     ],
+     "decision": "a szabályzat kihirdetése, az eszközlista életbe lépése"
+    },
+    {
+     "code": "F4",
+     "name": "Kockázatkezelés és incidensrend",
+     "goal": "a kockázatok egy helyen, kezelési tervvel",
+     "elements": [
+      "É25",
+      "É30"
+     ],
+     "steps": [
+      "kockázatnyilvántartás",
+      "szolgáltatói függőség és kilépési terv",
+      "NIST AI RMF szerinti feltérképezés",
+      "ágenskontroll-elvek",
+      "incidensrend"
+     ],
+     "outputs": [
+      "kockázatnyilvántartás és kezelési terv",
+      "incidenskezelési terv"
+     ],
+     "decision": "a kockázatkezelési felelős jóváhagyja a tervet"
+    },
+    {
+     "code": "F5",
+     "name": "Működési modell és bevezetés",
+     "goal": "az irányítás beágyazása a szervezetbe",
+     "elements": [
+      "É41"
+     ],
+     "steps": [
+      "AI-nagykövetek",
+      "kommunikáció",
+      "első 90 nap irányítási csomagja"
+     ],
+     "outputs": [
+      "működési modell",
+      "bevezetési és kommunikációs terv"
+     ],
+     "decision": "a bevezetési terv elfogadása"
+    },
+    {
+     "code": "F6",
+     "name": "Gördülő felülvizsgálat",
+     "goal": "naprakész leltár, szabály és kockázati kép",
+     "elements": [
+      "É42"
+     ],
+     "steps": [
+      "negyedéves leltár-, eszközlista- és kockázatfrissítés",
+      "szabályozási változáskövetés",
+      "kivezetési döntések"
+     ],
+     "outputs": [
+      "negyedéves felülvizsgálati jelentés"
+     ],
+     "decision": "negyedéves döntések (új eszköz, kivezetés, szabálymódosítás)"
+    }
+   ],
+   "deliverables": [
+    "AI-használati leltár és MI-nyilvántartás",
+    "irányítási modell és RACI",
+    "rövid AI-szabályzat és eszközmelléklet",
+    "eszközjóváhagyási folyamat",
+    "kockázatnyilvántartás és kezelési terv",
+    "incidensrend",
+    "működési modell",
+    "negyedéves felülvizsgálati rend"
+   ],
+   "prev": [
+    "MT01",
+    "MT02"
+   ],
+   "next": [
+    "MT08",
+    "MT09",
+    "MT13",
+    "MT15"
+   ],
+   "modules": [
+    "M-C1",
+    "M-C5",
+    "M-G1"
+   ],
+   "journey": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT08",
+   "name": "AI Act megfelelés",
+   "short": "AI Act megfelelés",
+   "purpose": "megfelelés az EU AI Act szerint, szerepre és kockázatra szabva",
+   "goal": "Az MI-leltártól a besoroláson és a dokumentáción át a folyamatos megfelelésig: szerepre és kockázati szintre szabott megfelelési program, a magyar végrehajtási réteggel együtt.",
+   "when": "Nem tudják, mely rendszereik tartoznak az AI Act alá, milyen szerepben (szolgáltató vagy alkalmazó), és mit kell dokumentálni. A hatósági végrehajtás 2026 augusztusa óta él, a III. melléklet szerinti nagy kockázatú kötelezettségek 2027. december 2-től, az I. melléklet szerintiek 2028. augusztus 2-től alkalmazandók.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Gyorsdiagnózis",
+     "text": "F1–F4 (leltár, szerep, besorolás, réselemzés)."
+    },
+    {
+     "name": "Alkalmazói csomag",
+     "text": "különösen közszféra: FRIA, átláthatóság az 50. cikk szerint, beszállítói MI-kérdőív és szerződéses kikötések."
+    },
+    {
+     "name": "Szolgáltatói dosszié",
+     "text": "fejlesztőcégeknek: IV. melléklet szerinti műszaki dokumentáció, minőségirányítás, naplózás, emberi felügyelet, megfelelőségértékelés."
+    }
+   ],
+   "time": "gyorsdiagnózis 2–3 hét, teljes program 2–6 hónap, utána éves ciklus.",
+   "phases": [
+    {
+     "code": "F0",
+     "name": "Mandátum és irányítás",
+     "goal": "felhatalmazás és felelős",
+     "elements": [
+      "É24"
+     ],
+     "steps": [
+      "megbízás",
+      "felelős kijelölése",
+      "hatókör"
+     ],
+     "outputs": [
+      "megfelelési mandátum",
+      "felelősségi rend"
+     ],
+     "decision": "vezetői mandátum"
+    },
+    {
+     "code": "F1",
+     "name": "MI-leltár",
+     "goal": "minden AI-rendszer és ágens ismert",
+     "elements": [
+      "É22"
+     ],
+     "steps": [
+      "rendszerek gyűjtése",
+      "rendszeradatlapok"
+     ],
+     "outputs": [
+      "MI-nyilvántartás"
+     ],
+     "decision": "a leltár teljességének megerősítése"
+    },
+    {
+     "code": "F2",
+     "name": "Hatály és szerepkör",
+     "goal": "mi tartozik az AI Act alá, milyen szerepben",
+     "elements": [
+      "É27"
+     ],
+     "steps": [
+      "szolgáltató / alkalmazó / forgalmazó",
+      "lényeges módosítás",
+      "az IT-szállító helyzete",
+      "magyar végrehajtási réteg"
+     ],
+     "outputs": [
+      "szerepelemzés rendszerenként"
+     ],
+     "decision": "a szerep rögzítése rendszerenként"
+    },
+    {
+     "code": "F3",
+     "name": "Kockázati besorolás",
+     "goal": "dokumentált kockázati szint",
+     "elements": [
+      "É23"
+     ],
+     "steps": [
+      "tiltott / nagy kockázatú / átláthatósági / minimális",
+      "a 6. cikk (3) bekezdés szerinti kivétel dokumentálása",
+      "tiltott gyakorlat kivezetése"
+     ],
+     "outputs": [
+      "besorolási jegyzőkönyvek"
+     ],
+     "decision": "a besorolás jóváhagyása (jogi megerősítéssel)"
+    },
+    {
+     "code": "F4",
+     "name": "Réselemzés és ütemterv",
+     "goal": "mi hiányzik, és mikorra pótoljuk",
+     "elements": [
+      "É25"
+     ],
+     "steps": [
+      "kötelezettségenkénti gap",
+      "kockázatok",
+      "ütemterv az alkalmazási határidőkhöz"
+     ],
+     "outputs": [
+      "gap-elemzés",
+      "ütemterv",
+      "kockázatnyilvántartás"
+     ],
+     "decision": "az ütemterv és az erőforrás jóváhagyása"
+    },
+    {
+     "code": "F5",
+     "name": "Dokumentáció",
+     "goal": "bizonyítékként használható dosszié",
+     "elements": [
+      "É26",
+      "É29",
+      "É40"
+     ],
+     "steps": [
+      "FRIA és DPIA",
+      "alkalmazói vagy szolgáltatói dosszié",
+      "jártassági nyilvántartás"
+     ],
+     "outputs": [
+      "megfelelési dosszié",
+      "hatásvizsgálatok",
+      "jártassági nyilvántartás"
+     ],
+     "decision": "a dosszié aláírása (aláírási ellenőrzőlistával)"
+    },
+    {
+     "code": "F6",
+     "name": "Élesítés",
+     "goal": "csak megfelelő rendszer megy élesbe",
+     "elements": [
+      "É30"
+     ],
+     "steps": [
+      "élesítési kapu: naplózás, emberi felügyelet, átláthatóság, incidensrend kész"
+     ],
+     "outputs": [
+      "élesítési jegyzőkönyv",
+      "incidenskezelési terv"
+     ],
+     "decision": "élesítési engedély"
+    },
+    {
+     "code": "F7",
+     "name": "Folyamatos megfelelés és audit",
+     "goal": "a megfelelés naprakész marad",
+     "elements": [
+      "É42"
+     ],
+     "steps": [
+      "forgalomba hozatal utáni nyomon követés",
+      "belső audit",
+      "szabályozási változáskövetés"
+     ],
+     "outputs": [
+      "éves megfelelési jelentés",
+      "auditjelentés"
+     ],
+     "decision": "éves felülvizsgálat és szükség esetén újrabesorolás"
+    }
+   ],
+   "deliverables": [
+    "MI-nyilvántartás",
+    "szerep- és kockázati besorolás jegyzőkönyvekkel",
+    "gap-elemzés és ütemterv",
+    "irányítás és kockázatnyilvántartás",
+    "DPIA/FRIA",
+    "alkalmazói vagy szolgáltatói dosszié",
+    "incidenskezelés",
+    "jártassági nyilvántartás",
+    "folyamatos megfelelési rend"
+   ],
+   "prev": [
+    "MT07",
+    "MT10"
+   ],
+   "next": [
+    "MT09",
+    "MT14"
+   ],
+   "modules": [
+    "M-C2",
+    "M-G1"
+   ],
+   "journey": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT09",
+   "name": "ISO/IEC 42001 AI-irányítási rendszer",
+   "short": "ISO/IEC 42001 AIMS",
+   "purpose": "tanúsítható AI-irányítási rendszer",
+   "goal": "Tanúsításra felkészített AI-irányítási rendszer (AIMS), amely összeköthető a meglévő információbiztonsági és minőségirányítási rendszerrel és az AI Act-megfeleléssel.",
+   "when": "Ügyfelek, megrendelők vagy a piac bizonyítékot kér a felelős AI-működésről, és a szervezet nem tudja, mi kell az AI-irányítási rendszerhez. Fontos: a tanúsítvány önmagában nem ad megfelelőségi vélelmet az AI Act szerint, ezt kifelé is jelezzük.",
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Hiányelemzés",
+     "text": "F1 önállóan, bevezetési ütemtervvel."
+    },
+    {
+     "name": "Bevezetés-kísérés",
+     "text": "F1–F6, a tanúsítást független tanúsító testület végzi."
+    },
+    {
+     "name": "Integrált változat",
+     "text": "megfeleltetés a meglévő ISO/IEC 27001 és ISO 9001 rendszerrel."
+    }
+   ],
+   "time": "hiányelemzés 2–4 hét, bevezetés 4–9 hónap.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Hiányelemzés és hatókör",
+     "goal": "honnan indulunk, mire terjed ki a rendszer",
+     "elements": [
+      "É22"
+     ],
+     "steps": [
+      "kontextus és érdekelt felek",
+      "hatókör",
+      "gap a szabvány követelményeihez és a meglévő irányítási rendszerekhez"
+     ],
+     "outputs": [
+      "hiányelemzés",
+      "hatókör-nyilatkozat",
+      "bevezetési ütemterv"
+     ],
+     "decision": "a hatókör és az ütemterv jóváhagyása"
+    },
+    {
+     "code": "F2",
+     "name": "Vezetés és politika",
+     "goal": "elkötelezett vezetés, világos szerepek",
+     "elements": [
+      "É24"
+     ],
+     "steps": [
+      "MI-politika",
+      "szerepek és felelősségek",
+      "célok"
+     ],
+     "outputs": [
+      "MI-politika",
+      "szerepkör-leírások"
+     ],
+     "decision": "a politika jóváhagyása"
+    },
+    {
+     "code": "F3",
+     "name": "Kockázat és hatás",
+     "goal": "kockázatalapú kontrollválasztás",
+     "elements": [
+      "É25",
+      "É26"
+     ],
+     "steps": [
+      "kockázati regiszter",
+      "alkalmazhatósági nyilatkozat",
+      "MI-hatásvizsgálat"
+     ],
+     "outputs": [
+      "kockázati regiszter",
+      "alkalmazhatósági nyilatkozat",
+      "hatásvizsgálat"
+     ],
+     "decision": "az alkalmazhatósági nyilatkozat jóváhagyása"
+    },
+    {
+     "code": "F4",
+     "name": "Működtetés és életciklus",
+     "goal": "dokumentált, mért működés",
+     "elements": [
+      "É19",
+      "É29"
+     ],
+     "steps": [
+      "életciklus-eljárás",
+      "dokumentált információk",
+      "célok és KPI-k mérése"
+     ],
+     "outputs": [
+      "eljárásrend",
+      "KPI-riport"
+     ],
+     "decision": "a működés elindítása, mérési időszak"
+    },
+    {
+     "code": "F5",
+     "name": "Belső audit és vezetőségi átvizsgálás",
+     "goal": "a rendszer működésének igazolása",
+     "elements": [
+      "É42"
+     ],
+     "steps": [
+      "belső auditprogram",
+      "vezetőségi átvizsgálás",
+      "helyesbítő intézkedések"
+     ],
+     "outputs": [
+      "auditjelentés",
+      "vezetőségi átvizsgálás jegyzőkönyve"
+     ],
+     "decision": "tanúsítási felkészültség megállapítása"
+    },
+    {
+     "code": "F6",
+     "name": "Tanúsítási felkészülés",
+     "goal": "sikeres tanúsítási audit",
+     "elements": [],
+     "steps": [
+      "felkészülés a kétszakaszos tanúsítási auditra",
+      "ISO/IEC 42001, 27001 és 9001 megfeleltetés"
+     ],
+     "outputs": [
+      "tanúsítási felkészültségi lista",
+      "megfeleltetési táblázat"
+     ],
+     "decision": "a tanúsítási audit indítása"
+    }
+   ],
+   "deliverables": [
+    "hiányelemzés és bevezetési ütemterv",
+    "hatókör, kontextus és érdekelt felek",
+    "MI-politika",
+    "kockázati regiszter és alkalmazhatósági nyilatkozat",
+    "hatásvizsgálat",
+    "célok és KPI-k",
+    "életciklus-eljárás",
+    "belső audit és vezetőségi átvizsgálás",
+    "tanúsítási felkészültség"
+   ],
+   "prev": [
+    "MT07",
+    "MT08"
+   ],
+   "next": [
+    "MT07"
+   ],
+   "modules": [
+    "M-C4"
+   ],
+   "journey": [
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT10",
+   "name": "Adatvédelem és integrált megfelelés (GDPR/DPIA, NIS2, Data Act)",
+   "short": "Adatvédelem és integrált megfelelés",
+   "purpose": "adatvédelem és az átfedő szabályok közös kezelése",
+   "goal": "Tisztázott szerepek és kötelezettségek szabályonként, AI-ra szabott adatvédelmi hatásvizsgálat, rendezett szerződések és egy közös incidensrend, közös kontrollokkal az átfedő szabályokra.",
+   "when": "Személyes adat kerül AI-rendszerbe vagy LLM-szolgáltatóhoz, nem tisztázott a jogalap, a szerep, a harmadik országba továbbítás és az, hogy kell-e DPIA. Az AI Act mellett a NIS2, a Data Act, a CRA, a DORA és a szerződések is kötelezettséget rónak a szervezetre, sokszor beszállítóként.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "GDPR-gyorsaudit",
+     "text": "KKV: F2 és F4 rövidítve, adattérkép, nyilvántartás, jogalap, adatfeldolgozói szerződés."
+    },
+    {
+     "name": "AI-specifikus DPIA",
+     "text": "közszféra, nagyvállalat: F2–F3, FRIA-val összehangolva."
+    },
+    {
+     "name": "Integrált szabályozási térkép",
+     "text": "F1, F4 és F5, vezetői briefinggel, a szerep szerinti kötelezettségek és a közös kontrollok."
+    }
+   ],
+   "time": "gyorsaudit 1–2 hét, DPIA rendszerenként 2–4 hét, szabályozási térkép 2–4 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Szabályozási térkép és szerepelemzés",
+     "goal": "mely szabály, milyen szerepben, mikortól",
+     "elements": [
+      "É27"
+     ],
+     "steps": [
+      "AI Act, GDPR, NIS2, CRA, Data Act, DORA, szerződés",
+      "magyar végrehajtási réteg",
+      "idővonal"
+     ],
+     "outputs": [
+      "szerepelemzés",
+      "kötelezettség- és idővonal-térkép"
+     ],
+     "decision": "a szerepek és a hatály elfogadása"
+    },
+    {
+     "code": "F2",
+     "name": "Adattérkép és besorolás",
+     "goal": "hol, milyen adat, milyen jogalappal",
+     "elements": [
+      "É16",
+      "É22"
+     ],
+     "steps": [
+      "adatkezelési nyilvántartás AI-tételekkel",
+      "adatbesorolás",
+      "harmadik országba továbbítás",
+      "az LLM-szolgáltató mint al-feldolgozó"
+     ],
+     "outputs": [
+      "adatkezelési nyilvántartás",
+      "adatbesorolás"
+     ],
+     "decision": "a nyilvántartás és a besorolás elfogadása"
+    },
+    {
+     "code": "F3",
+     "name": "Hatásvizsgálat",
+     "goal": "kell-e DPIA, és ha igen, elvégezve",
+     "elements": [
+      "É26"
+     ],
+     "steps": [
+      "kötelezőség eldöntése",
+      "DPIA",
+      "FRIA-val összehangolás",
+      "előzetes konzultáció előkészítése"
+     ],
+     "outputs": [
+      "DPIA (és FRIA)"
+     ],
+     "decision": "mehet / feltétellel mehet / előzetes konzultáció szükséges"
+    },
+    {
+     "code": "F4",
+     "name": "Szerződések és beszállítói lánc",
+     "goal": "a kötelezettségek a szerződésekben is",
+     "elements": [
+      "É28"
+     ],
+     "steps": [
+      "adatfeldolgozói szerződés ellenőrzése",
+      "AI-záradék",
+      "NIS2-beszállítói kötelezettségek",
+      "szolgáltatóváltás feltételei"
+     ],
+     "outputs": [
+      "szerződéses hiánylista",
+      "javasolt kikötések"
+     ],
+     "decision": "a szerződésmódosítások jóváhagyása"
+    },
+    {
+     "code": "F5",
+     "name": "Közös kontrollok és incidensrend",
+     "goal": "egy incidensrend, átfedések nélkül",
+     "elements": [
+      "É25",
+      "É30"
+     ],
+     "steps": [
+      "közös kontrollok az átfedő kötelezettségekre",
+      "határidők összehangolása",
+      "gyakorlat"
+     ],
+     "outputs": [
+      "kockázatnyilvántartás",
+      "incidens-runbook",
+      "prioritásos teendőlista"
+     ],
+     "decision": "a runbook elfogadása és a gyakorlat lefuttatása"
+    }
+   ],
+   "deliverables": [
+    "szerepelemzés szabályonként",
+    "kötelezettség- és idővonal-térkép",
+    "adatkezelési nyilvántartás AI-tételekkel",
+    "adatbesorolás",
+    "DPIA (FRIA-val összehangolva)",
+    "szerződéses ellenőrzés és kikötések",
+    "közös incidensrend",
+    "vezetői briefing"
+   ],
+   "prev": [
+    "MT07"
+   ],
+   "next": [
+    "MT08",
+    "MT11"
+   ],
+   "modules": [
+    "M-C3",
+    "M-C6"
+   ],
+   "journey": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "MT11",
+   "name": "Platform- és szuverenitási döntés",
+   "short": "Platform- és szuverenitási döntés",
+   "purpose": "előfizetés, piaci termék vagy saját platform, modellkapu",
+   "goal": "Nem eszközönként, hanem felhasználási esetenként és adatkategóriánként dönt: mi mehet vállalati előfizetésre, mi piaci termékre, mi saját platformra, kilépési úttal, ha kell, megtervezi a közös modellkaput.",
+   "when": "Licencajánlatok és platformígéretek között kell dönteni, szétszórt fiókok és kulcsok, láthatatlan költség, nem világos, hova megy az adat, melyik ország joga vonatkozik rá, és ki dönti el, melyik modell marad elérhető.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "variants": [
+    {
+     "name": "Döntési workshop és rövid elemzés",
+     "text": "F1–F6, a hétlépéses döntési útvonal."
+    },
+    {
+     "name": "Platform- és modellkapu-tervezés",
+     "text": "F3, F5 és F7, a kivitelezés fejlesztőpartnerrel."
+    },
+    {
+     "name": "Költség- és licencaudit (FinOps)",
+     "text": "F1, F5 és az F7 költségkontroll-része, utána havi riport."
+    }
+   ],
+   "time": "döntési workshop és elemzés 1–3 hét, platformterv 2–4 hét, költségaudit 2–3 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Két pálya és használati kép",
+     "goal": "ki mit használ, melyik pályán",
+     "elements": [
+      "É06"
+     ],
+     "steps": [
+      "egyéni hatékonyság vagy folyamat-átalakítás",
+      "licenc- és fiókkép",
+      "platformérettség öt jele"
+     ],
+     "outputs": [
+      "használati kép",
+      "pályák szerinti esetlista"
+     ],
+     "decision": "mely esetek kerülnek döntésre"
+    },
+    {
+     "code": "F2",
+     "name": "Felhasználási esetek",
+     "goal": "döntés esetenként, nem eszközönként",
+     "elements": [
+      "É09"
+     ],
+     "steps": [
+      "esetkártyák a döntésre kerülő esetekre"
+     ],
+     "outputs": [
+      "esetkártyák"
+     ],
+     "decision": "az esetkör elfogadása"
+    },
+    {
+     "code": "F3",
+     "name": "Adat és szuverenitás",
+     "goal": "hova mehet az adat",
+     "elements": [
+      "É16"
+     ],
+     "steps": [
+      "a szuverenitás három kérdése",
+      "GO / feltételes / NO-GO adatkategóriánként",
+      "útválasztási szabály"
+     ],
+     "outputs": [
+      "szuverenitási mátrix"
+     ],
+     "decision": "az adatkategóriánkénti útválasztási szabály jóváhagyása"
+    },
+    {
+     "code": "F4",
+     "name": "Kontroll és jogi keret",
+     "goal": "milyen feltételekkel",
+     "elements": [
+      "É13",
+      "É27",
+      "É28"
+     ],
+     "steps": [
+      "jogi térkép (EU, harmadik országbeli hozzáférés, AI Act, GDPR, Data Act, magyar szabályok)",
+      "szerződéses minimum és kilépés",
+      "jogosultság-átvilágítás asszisztens-bevezetés előtt (túlmegosztási kockázat)"
+     ],
+     "outputs": [
+      "jogi térkép",
+      "szerződéses minimum"
+     ],
+     "decision": "a kontrollfeltételek elfogadása"
+    },
+    {
+     "code": "F5",
+     "name": "Megvalósítási út és költség",
+     "goal": "melyik út éri meg esetenként",
+     "elements": [
+      "É14",
+      "É15",
+      "É33"
+     ],
+     "steps": [
+      "Használ / Beszerez / Konfigurál / Fejleszt",
+      "TCO három költségmodellel (előfizetés, API saját kapun át, saját futtatás) és 1×/10×/100× skálázási teszttel",
+      "modellválasztás méréssel",
+      "„mikor nem éri meg saját platform” ellenőrzés"
+     ],
+     "outputs": [
+      "TCO-összevetés",
+      "modellösszevetés",
+      "útdöntés esetenként"
+     ],
+     "decision": "esetenkénti útdöntés"
+    },
+    {
+     "code": "F6",
+     "name": "PoC és kapuk",
+     "goal": "bizonyítás a döntés előtt",
+     "elements": [
+      "É18"
+     ],
+     "steps": [
+      "szakaszos finanszírozás",
+      "a kapu előtt az értéklánc öt kérdése (eredmény, megbízhatóság, költség 10×/100× használatnál, kontrollok, használat)"
+     ],
+     "outputs": [
+      "PoC-charta",
+      "kapujegyzőkönyv"
+     ],
+     "decision": "kapudöntés"
+    },
+    {
+     "code": "F7",
+     "name": "Platform- és modellkapu-terv",
+     "goal": "egy kapu minden AI-hívónak, saját szabályokkal",
+     "elements": [
+      "É31",
+      "É32",
+      "É34",
+      "É36"
+     ],
+     "steps": [
+      "célarchitektúra (útválasztás, guardrailek, napló, költségkeret, skill- és MCP-tár, helyi modellek)",
+      "ágens- és sandbox-szabályok",
+      "költségkontroll",
+      "biztonsági review",
+      "üzemeltetési modell"
+     ],
+     "outputs": [
+      "célarchitektúra",
+      "bevezetési ütemterv",
+      "FinOps-folyamat"
+     ],
+     "decision": "platformdöntés és bevezetési ütemterv"
+    }
+   ],
+   "deliverables": [
+    "esetkártyák négy megvalósítási úttal",
+    "szuverenitási mátrix",
+    "jogi térkép",
+    "TCO-összevetés skálázási teszttel",
+    "modellválasztási döntés",
+    "szerződéses minimum és kilépés",
+    "döntési javaslat",
+    "szükség esetén modellkapu-célarchitektúra és bevezetési ütemterv"
+   ],
+   "prev": [
+    "MT01",
+    "MT02"
+   ],
+   "next": [
+    "MT06",
+    "MT12",
+    "MT13"
+   ],
+   "modules": [
+    "M-B5",
+    "M-D1",
+    "M-D2",
+    "M-D3"
+   ],
+   "journey": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT12",
+   "name": "AI-támogatott fejlesztés és szoftvergyár (AI-natív SDLC)",
+   "short": "AI-natív SDLC",
+   "purpose": "AI-támogatott fejlesztés szabályokkal, méréssel, szoftvergyár felé",
+   "goal": "AI-támogatott fejlesztés szuverenitással: több modellre épülő eszközstratégia, rövid szabályok, ügynökjogosultságok, költségkontroll és mérés, majd lépcsőzetes út az interaktív kódoló ügynöktől a háttérügynökön át a szoftvergyárig.",
+   "when": "A fejlesztők már AI-eszközöket használnak (néha ügyfélkóddal, magánfiókból), de nincs stratégia, szabály és költségkontroll, és nem tudják, valóban gyorsult-e a fejlesztés, vagy nagyobb volument futtatnának ügynökökkel, de gyenge a gépi kapu, pontatlan a feladatleírás, és nincs elszigetelt környezet.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Indító workshop (fél nap)",
+     "text": "F1 a hatkérdéses önértékeléssel, adatbesorolással és szabályzatvázlattal."
+    },
+    {
+     "name": "Governance-csomag (AI-jal fejlesztünk)",
+     "text": "F1–F6, formák: néhány hetes felmérés, majd teljes kísérés pilottal és bevezetéssel."
+    },
+    {
+     "name": "Szoftvergyár-lépcső",
+     "text": "F7 (előfeltétel az F4–F5): (1) interaktív ügynök, (2) háttérügynök jól leírt feladatból, (3) saját gyár nagy volumenre. Alapszabály: előbb a tesztek és a keret, utána a gyár."
+    }
+   ],
+   "time": "workshop fél nap, felmérés 2–4 hét, pilot 1–3 hónap, szoftvergyár-felmérés 2–3 hét, pilot 4–8 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Indító workshop és érettség",
+     "goal": "hol tart a csapat, mi a jó első lépés",
+     "elements": [
+      "É05"
+     ],
+     "steps": [
+      "hatkérdéses önértékelés (cél és mérés, eszközök és fiókok, adat és ügyfélkód, kódminőség, tudás, költség és felelős)",
+      "fejlesztőcsapat-lépcső"
+     ],
+     "outputs": [
+      "érettségi profil",
+      "javasolt első lépés"
+     ],
+     "decision": "van-e szponzor és szándék a folytatásra"
+    },
+    {
+     "code": "F2",
+     "name": "Felmérés: használat és szabályozási szerepek",
+     "goal": "kockázati kép",
+     "elements": [
+      "É06",
+      "É27"
+     ],
+     "steps": [
+      "árnyék-AI és eszközleltár",
+      "szerepek az AI Act, a GDPR, a NIS2 (beszállítóként), a CRA és a szerződések szerint"
+     ],
+     "outputs": [
+      "eszközleltár",
+      "szerepelemzés"
+     ],
+     "decision": "a kockázati kép elfogadása"
+    },
+    {
+     "code": "F3",
+     "name": "Közös alap: szuverenitás, adat, szerződés",
+     "goal": "kezelt függőség és tiszta adatút",
+     "elements": [
+      "É16",
+      "É28"
+     ],
+     "steps": [
+      "„a szuverenitás nem önellátás, hanem kezelt függőség”",
+      "eszköztérkép (szerkesztőbe épített eszköz + kódoló ügynök a nagy feladatokra)",
+      "háromszínű besorolás és négyrétegű technikai szűrés",
+      "ügyfélkód-döntési fa",
+      "AI-záradék"
+     ],
+     "outputs": [
+      "eszközstratégia",
+      "adat- és kódbesorolás",
+      "ügyfélkód-szabály"
+     ],
+     "decision": "az eszközstratégia és az ügyfélkód-szabály elfogadása"
+    },
+    {
+     "code": "F4",
+     "name": "Szabályok és ügynökkeret",
+     "goal": "betartható szabály és ellenőrzött ügynökjogok",
+     "elements": [
+      "É20",
+      "É21",
+      "É31"
+     ],
+     "steps": [
+      "rövid szabályzat",
+      "eszközjóváhagyás",
+      "jogosultsági mátrix",
+      "MCP-jóváhagyás",
+      "négy kontrollréteg"
+     ],
+     "outputs": [
+      "szabályzat",
+      "jóváhagyott eszközlista",
+      "jogosultsági mátrix"
+     ],
+     "decision": "a szabályzat és a jogosultsági mátrix életbe lép"
+    },
+    {
+     "code": "F5",
+     "name": "Pilot mérési kapuval",
+     "goal": "mért hatás egy csapaton",
+     "elements": [
+      "É18",
+      "É19",
+      "É34"
+     ],
+     "steps": [
+      "egy csapat, egy projekt",
+      "kiinduló mérés (termelékenység, minőség)",
+      "díjmodell (előfizetés vagy token, kerettel)",
+      "go/no-go"
+     ],
+     "outputs": [
+      "pilotjelentés",
+      "költségriport"
+     ],
+     "decision": "kiterjesztés / korrekció (modellcsere, szabály, költségplafon) / leállítás"
+    },
+    {
+     "code": "F6",
+     "name": "Bevezetés és szervezeti felkészítés",
+     "goal": "a szűk keresztmetszet a review és a döntés, nem az eszköz",
+     "elements": [
+      "É40",
+      "É41",
+      "É44"
+     ],
+     "steps": [
+      "szerepalapú jártasság",
+      "review-kapacitás tervezése",
+      "a juniorok tanulási útja",
+      "ágens által végrehajtható specifikáció és review-pontok"
+     ],
+     "outputs": [
+      "jártassági terv",
+      "működési szabályok",
+      "specifikációs sablonok"
+     ],
+     "decision": "kiterjesztés a többi csapatra, újramérés fél-egy évente"
+    },
+    {
+     "code": "F7",
+     "name": "Szoftvergyár-lépcső",
+     "goal": "nagyobb volumen ügynökökkel, ellenőrzötten",
+     "elements": [
+      "É32",
+      "É35",
+      "É44"
+     ],
+     "steps": [
+      "alkalmas feladattípusok (függőségfrissítés, migráció, tesztpótlás, kis hibajavítás)",
+      "feltételvizsgálat (tesztek, feladatleírás, keret)",
+      "platformkövetelmények (eldobható sandbox, kvóta, költségplafon, eseménynapló, titokproxy, modellkapu)",
+      "független, az ügynök elől rejtett tesztek",
+      "háttérügynök-pilot"
+     ],
+     "outputs": [
+      "feltételvizsgálat",
+      "platformkövetelmények",
+      "háttérügynök-pilot jelentése"
+     ],
+     "decision": "a következő lépcsőre csak teljesült feltételekkel lépünk"
+    }
+   ],
+   "deliverables": [
+    "érettségi profil és újramérési rend",
+    "eszközleltár és eszközstratégia",
+    "adat- és kódbesorolás, technikai szűrés",
+    "ügyfélkód-szabály és AI-záradék",
+    "szabályzat és eszközjóváhagyás",
+    "ügynökkeret",
+    "költségkontroll",
+    "pilot mérési kapuval",
+    "jártassági és szervezeti terv",
+    "szoftvergyár-feltételvizsgálat és platformkövetelmények"
+   ],
+   "prev": [
+    "MT01"
+   ],
+   "next": [
+    "MT03",
+    "MT13",
+    "MT14"
+   ],
+   "modules": [
+    "M-A1",
+    "M-E1",
+    "M-E3"
+   ],
+   "journey": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "MT13",
+   "name": "Ágens-tervezés és ágens-governance",
+   "short": "Ágens-governance",
+   "purpose": "ágensek indokoltsága, autonómiája és kontrolljai",
+   "goal": "Csak ott ágens, ahol indokolt, és ott is meghatározott autonómiával, emberi gazdával, jogosultságokkal, naplóval és vészleállítással.",
+   "when": "Ágensprojektek indulnak üzleti indoklás és kontroll nélkül, nincs ágensleltár, nem tisztázott, mit tehet az ágens önállóan, holott a jogosultság nagyobb kockázat, mint a modell.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Ágens-readiness workshop (1 nap)",
+     "text": "F1 és az F2 vázlata."
+    },
+    {
+     "name": "Ágenskeret kialakítása",
+     "text": "F1–F6."
+    },
+    {
+     "name": "Többágenses rendszerek",
+     "text": "bizalmi zónák (az írni tudó ágens nem olvas webet, a forrást olvasó nem ér el hálózatot) és emberi kapuk tervezése az F3-ban."
+    }
+   ],
+   "time": "workshop 1 nap, felmérés és keretkialakítás 3–6 hét.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Ágens-indokoltság és autonómia",
+     "goal": "kell-e ágens, és mennyi önállósággal",
+     "elements": [
+      "É10"
+     ],
+     "steps": [
+      "megoldásminta",
+      "ágens-indokoltság",
+      "autonómiaszint A0–A4 a vállalható érettséghez kötve",
+      "döntési határok"
+     ],
+     "outputs": [
+      "ágens-adatlap tervezete",
+      "autonómiadöntés"
+     ],
+     "decision": "csak indokolt esetben ágens, A3–A4 szintnél információbiztonsági és jogi jóváhagyás"
+    },
+    {
+     "code": "F2",
+     "name": "Ágensleltár és felelősségek",
+     "goal": "minden ágensnek van gazdája",
+     "elements": [
+      "É22",
+      "É24"
+     ],
+     "steps": [
+      "emberi gazda, jogosultságok, naplózás, vészleállítás ágensenként",
+      "irányítási szerepek"
+     ],
+     "outputs": [
+      "ágensleltár",
+      "ágens-adatlapok",
+      "RACI"
+     ],
+     "decision": "minden ágens gazdával és jóváhagyott adatlappal fut"
+    },
+    {
+     "code": "F3",
+     "name": "Kontrollok és keret",
+     "goal": "a jogosultság a valódi kockázat",
+     "elements": [
+      "É31"
+     ],
+     "steps": [
+      "jogosultsági mátrix",
+      "MCP- és eszközjóváhagyás",
+      "sandbox és izolációs szint",
+      "bizalmi zónák",
+      "emberi kapuk"
+     ],
+     "outputs": [
+      "kontrollkészlet",
+      "sandbox-szabályok"
+     ],
+     "decision": "a kontrollkészlet jóváhagyása"
+    },
+    {
+     "code": "F4",
+     "name": "Fenyegetések és kockázatok",
+     "goal": "ismert támadási felület",
+     "elements": [
+      "É25",
+      "É36"
+     ],
+     "steps": [
+      "fenyegetésmodell az OWASP Agentic Top 10 szerint",
+      "kockázatnyilvántartás"
+     ],
+     "outputs": [
+      "fenyegetésmodell",
+      "kockázatnyilvántartás"
+     ],
+     "decision": "a maradék kockázat elfogadása"
+    },
+    {
+     "code": "F5",
+     "name": "Viselkedésértékelés",
+     "goal": "mért ágensviselkedés élesítés előtt",
+     "elements": [
+      "É35"
+     ],
+     "steps": [
+      "feladatsikeresség, hibás eszközhasználat, határsértés és emberi kapuk tesztelése"
+     ],
+     "outputs": [
+      "értékelési jelentés"
+     ],
+     "decision": "élesítési döntés"
+    },
+    {
+     "code": "F6",
+     "name": "Üzemeltetés és incidensrend",
+     "goal": "felügyelt működés",
+     "elements": [
+      "É30"
+     ],
+     "steps": [
+      "naplók figyelése",
+      "incidensrend",
+      "vészleállítás próbája",
+      "rendszeres felülvizsgálat"
+     ],
+     "outputs": [
+      "incidenskezelési terv",
+      "felülvizsgálati rend"
+     ],
+     "decision": "rendszeres felülvizsgálat, autonómiaszint emelése vagy csökkentése"
+    }
+   ],
+   "deliverables": [
+    "ágens-indokoltság és megoldásminta esetenként",
+    "autonómiaszint és döntési határok",
+    "ágensleltár és ágens-adatlapok",
+    "jogosultsági mátrix, MCP- és eszközjóváhagyás, sandbox-szabályok",
+    "fenyegetésmodell",
+    "kockázatnyilvántartás",
+    "viselkedésértékelés",
+    "incidensrend",
+    "irányítási szerepek"
+   ],
+   "prev": [
+    "MT02",
+    "MT07",
+    "MT11"
+   ],
+   "next": [
+    "MT14"
+   ],
+   "modules": [
+    "M-E4",
+    "M-F3"
+   ],
+   "journey": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT14",
+   "name": "AI-minőségbiztosítás (eval, red teaming, tesztelés)",
+   "short": "AI-minőségbiztosítás",
+   "purpose": "mért minőség, biztonsági tesztelés, megbízható átvétel",
+   "goal": "Mérés, nem hit: tesztkészlettel, offline és élő méréssel igazolt AI-minőség, ellenőrzött ellenállás a támadásokkal szemben, és megbízható átvétel akkor is, ha a teszteket AI-ágens írja.",
+   "when": "Az AI-rendszer „jónak tűnik”, de nincs mérőszám a pontosságra, a hallucinációra és a regresszióra, a biztonsági kockázatok teszteletlenek, kevés a tesztelő, a vakon elfogadott, AI által generált tesztek pedig hamis biztonságot adnak.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Független megrendelői minőségbiztosítás",
+     "text": "F1–F3 és F5. Függetlenségi szabály: aki fejlesztette a rendszert, nem auditálja."
+    },
+    {
+     "name": "Eval a CI/CD-ben",
+     "text": "fejlesztőcég: F2 és F6 a fejlesztési folyamatba építve."
+    },
+    {
+     "name": "Ágenses tesztautomatizálási pilot és UAT-workshop",
+     "text": "F4–F5."
+    }
+   ],
+   "time": "QA-projekt 3–6 hét, tesztautomatizálási pilot 3–6 hét, workshop 1 nap, monitorozás folyamatos.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Minőségi célok és átvételi küszöbök",
+     "goal": "mit és mihez mérünk",
+     "elements": [
+      "É18",
+      "É37"
+     ],
+     "steps": [
+      "kockázatalapú tesztstratégia",
+      "sikerkritériumok",
+      "mérőszámok (pontosság, hallucináció, regresszió, biztonság)"
+     ],
+     "outputs": [
+      "tesztstratégia",
+      "átvételi küszöbök"
+     ],
+     "decision": "a küszöbök elfogadása (megrendelő és szállító)"
+    },
+    {
+     "code": "F2",
+     "name": "Tesztkészlet és eval-keret",
+     "goal": "megismételhető mérés",
+     "elements": [
+      "É35"
+     ],
+     "steps": [
+      "arany kérdés–válasz párok",
+      "értékelési szempontok",
+      "gépi és LLM-bíró",
+      "RAG-keresés mérése"
+     ],
+     "outputs": [
+      "tesztkészlet",
+      "eval-keret",
+      "első mérési jelentés"
+     ],
+     "decision": "a tesztkészlet szakértői validálása"
+    },
+    {
+     "code": "F3",
+     "name": "Fenyegetésmodell és biztonsági tesztelés",
+     "goal": "ellenőrzött támadási felület",
+     "elements": [
+      "É36"
+     ],
+     "steps": [
+      "OWASP LLM és Agentic Top 10",
+      "guardrail- és kapukonfiguráció review",
+      "támadási forgatókönyvek"
+     ],
+     "outputs": [
+      "biztonsági tesztjelentés",
+      "intézkedési terv"
+     ],
+     "decision": "a kritikus sérülékenységek kezelése élesítés előtt"
+    },
+    {
+     "code": "F4",
+     "name": "Tesztautomatizálás és AI-generált tesztek ellenőrzése",
+     "goal": "megbízható automatizált tesztek",
+     "elements": [
+      "É43",
+      "É44"
+     ],
+     "steps": [
+      "emberi nyelvű tesztterv → generált tesztek → CI",
+      "bizonyítékgyűjtés",
+      "„rontsd el” próba",
+      "a javító ágens javításainak elfogadási szabálya",
+      "fals pozitív és negatív kezelése"
+     ],
+     "outputs": [
+      "automatizált tesztkészlet",
+      "ellenőrzési szabályok"
+     ],
+     "decision": "megbízható-e a tesztkészlet"
+    },
+    {
+     "code": "F5",
+     "name": "Átvétel és kiadási döntés",
+     "goal": "dokumentált átvétel maradék kockázattal",
+     "elements": [
+      "É43"
+     ],
+     "steps": [
+      "UAT a kulcsfelhasználókkal",
+      "hibajelentés",
+      "kiadási jelentés"
+     ],
+     "outputs": [
+      "átvételi jegyzőkönyv",
+      "kiadási jelentés"
+     ],
+     "decision": "átvétel vagy kiadás / javítási kör"
+    },
+    {
+     "code": "F6",
+     "name": "Élő minőségmonitorozás",
+     "goal": "a minőség élesítés után is mért",
+     "elements": [
+      "É19",
+      "É35",
+      "É42"
+     ],
+     "steps": [
+      "online monitoring",
+      "összevetés a kiinduló méréssel",
+      "regressziómérés minden változásnál",
+      "küszöbalapú riasztás",
+      "negyedéves felülvizsgálat"
+     ],
+     "outputs": [
+      "monitorozási terv",
+      "havi minőségriport"
+     ],
+     "decision": "beavatkozás (hangolás, tudásbázis-frissítés, modellcsere) vagy kivezetés"
+    }
+   ],
+   "deliverables": [
+    "tesztstratégia és átvételi küszöbök",
+    "tesztkészlet és eval-keret",
+    "RAG- és válaszminőség-mérés",
+    "fenyegetésmodell és biztonsági tesztjelentés",
+    "automatizált tesztek és ellenőrzési szabályok",
+    "UAT- és kiadási jelentés",
+    "monitorozási terv"
+   ],
+   "prev": [
+    "MT06",
+    "MT04",
+    "MT13"
+   ],
+   "next": [
+    "MT07"
+   ],
+   "modules": [
+    "M-B5",
+    "M-E5",
+    "M-E6",
+    "M-F3",
+    "M-G2"
+   ],
+   "journey": [
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "MT15",
+   "name": "AI-jártasság és képességfejlesztés",
+   "short": "AI-jártasság",
+   "purpose": "szerepre szabott jártasság és belső módszertani tudás",
+   "goal": "Szerepre szabott, gyakorlati AI-jártasság és módszertani tudás dokumentált nyilvántartással, a munkatársaktól a vezetőkön és a szakértőkön át az AI-nagykövetekig, hogy a tudás a tanácsadó távozása után is megmaradjon.",
+   "when": "A munkatársak képzés nélkül használják az AI-t, az AI Act 4. cikke szerinti jártasság támogatását nem tudják igazolni, vagy a belső elemzők, projektvezetők, fejlesztők és megfelelési szakemberek nem ismerik az AI-specifikus módszereket.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "variants": [
+    {
+     "name": "Jártassági program",
+     "text": "F1–F5 a teljes szervezetre, vezetői briefinggel."
+    },
+    {
+     "name": "Módszertani akadémia",
+     "text": "e-learning, sablonkészlet, blended workshop az ügyfél saját esetén és mentorálás a többi módszertanra (MT02, MT04–MT10, MT14)."
+    },
+    {
+     "name": "Technikai és ágensképzések",
+     "text": "fejlesztői, üzleti elemzői és vezetői útvonal (ágensek, kódoló ügynökök, helyi modellek, AI-támogatott tesztelés, specifikációalapú munka)."
+    }
+   ],
+   "time": "vezetői briefing fél–egy nap, program 2–6 hét, workshop 1 óra – 1 nap, e-learning folyamatos.",
+   "phases": [
+    {
+     "code": "F1",
+     "name": "Igény- és szerepkör-felmérés",
+     "goal": "ki mit használ, kinek mit kell tudnia",
+     "elements": [
+      "É06",
+      "É40"
+     ],
+     "steps": [
+      "szerepkörök és meglévő tudás felmérése",
+      "a használati kép alapján kockázatos minták"
+     ],
+     "outputs": [
+      "szerepkörlista",
+      "tudásfelmérés"
+     ],
+     "decision": "a célcsoportok és szintek elfogadása"
+    },
+    {
+     "code": "F2",
+     "name": "Képzési terv",
+     "goal": "szerepre szabott útvonalak",
+     "elements": [
+      "É40"
+     ],
+     "steps": [
+      "szerepkör × szint mátrix (alap, felhasználói, vezetői, fejlesztői, nagykövet)",
+      "útvonalak"
+     ],
+     "outputs": [
+      "képzési mátrix",
+      "képzési terv"
+     ],
+     "decision": "a terv jóváhagyása"
+    },
+    {
+     "code": "F3",
+     "name": "Képzés és gyakorlat",
+     "goal": "gyakorlati, a saját szabályokra épülő tudás",
+     "elements": [
+      "É20"
+     ],
+     "steps": [
+      "e-learning és élő workshop (szabályzat a gyakorlatban, adatvédelem, promptolás, ágensek)",
+      "gyakorlás az ügyfél saját esetén"
+     ],
+     "outputs": [
+      "képzési anyagok",
+      "gyakorlati feladatok"
+     ],
+     "decision": "a résztvevők teljesítik a szintjük minimumát"
+    },
+    {
+     "code": "F4",
+     "name": "Nagykövetek és beágyazás",
+     "goal": "a tudás a szervezetben marad",
+     "elements": [
+      "É41"
+     ],
+     "steps": [
+      "AI-nagykövet hálózat",
+      "mentorálás",
+      "belső akadémia"
+     ],
+     "outputs": [
+      "nagykövet-hálózat",
+      "mentorálási terv"
+     ],
+     "decision": "a hálózat indítása"
+    },
+    {
+     "code": "F5",
+     "name": "Nyilvántartás és éves frissítés",
+     "goal": "dokumentált bizonyíték, naprakész tudás",
+     "elements": [
+      "É40",
+      "É42"
+     ],
+     "steps": [
+      "részvételi nyilvántartás",
+      "éves frissítés a szabályozás és az eszközök változásával"
+     ],
+     "outputs": [
+      "részvételi nyilvántartás",
+      "frissítési terv"
+     ],
+     "decision": "éves felülvizsgálat"
+    }
+   ],
+   "deliverables": [
+    "szerepkör × szint képzési mátrix",
+    "képzési terv",
+    "e-learning és workshopok",
+    "vezetői briefing",
+    "részvételi nyilvántartás",
+    "AI-nagykövet hálózat",
+    "éves frissítési rend"
+   ],
+   "prev": [],
+   "next": [],
+   "modules": [
+    "M-F1",
+    "M-F2",
+    "M-F3"
+   ],
+   "journey": [
+    "0",
+    "H"
+   ]
+  }
+ ],
+ "spine": {
+  "intro": "A felmérés, a stratégia, a szállítói lehetőségfeltárás, az üzleti elemzés, a megvalósíthatósági tanulmány és a projektvezetés ugyanarra a gerincre épül. Az alábbi táblázat azokat az építőelemeket mutatja, amelyek e hat módszertan közül legalább kettőben szerepelnek, a cellában az a fázis áll, ahol az elem megjelenik.",
+  "methods": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT04",
+   "MT05",
+   "MT06"
+  ],
+  "rows": [
+   {
+    "el": "É01",
+    "cells": {
+     "MT01": [
+      "F1"
+     ],
+     "MT02": [
+      "S0"
+     ],
+     "MT03": [
+      "L1"
+     ],
+     "MT06": [
+      "F1"
+     ]
+    }
+   },
+   {
+    "el": "É03",
+    "cells": {
+     "MT01": [
+      "F1"
+     ],
+     "MT02": [
+      "S0"
+     ],
+     "MT03": [
+      "L2"
+     ],
+     "MT05": [
+      "F1"
+     ]
+    }
+   },
+   {
+    "el": "É04",
+    "cells": {
+     "MT01": [
+      "F2"
+     ],
+     "MT02": [
+      "S1"
+     ],
+     "MT03": [
+      "L3"
+     ],
+     "MT04": [
+      "F1"
+     ],
+     "MT05": [
+      "F2"
+     ]
+    }
+   },
+   {
+    "el": "É05",
+    "cells": {
+     "MT01": [
+      "F3"
+     ],
+     "MT02": [
+      "S1"
+     ]
+    }
+   },
+   {
+    "el": "É06",
+    "cells": {
+     "MT01": [
+      "F2"
+     ],
+     "MT02": [
+      "S1"
+     ]
+    }
+   },
+   {
+    "el": "É07",
+    "cells": {
+     "MT01": [
+      "F2"
+     ],
+     "MT02": [
+      "S1"
+     ]
+    }
+   },
+   {
+    "el": "É08",
+    "cells": {
+     "MT02": [
+      "S1"
+     ],
+     "MT04": [
+      "F1"
+     ],
+     "MT05": [
+      "F2"
+     ]
+    }
+   },
+   {
+    "el": "É09",
+    "cells": {
+     "MT02": [
+      "S2"
+     ],
+     "MT03": [
+      "L4"
+     ]
+    }
+   },
+   {
+    "el": "É10",
+    "cells": {
+     "MT02": [
+      "S2"
+     ],
+     "MT03": [
+      "L4"
+     ],
+     "MT06": [
+      "F1"
+     ]
+    }
+   },
+   {
+    "el": "É11",
+    "cells": {
+     "MT01": [
+      "F4"
+     ],
+     "MT02": [
+      "S2"
+     ],
+     "MT03": [
+      "L4"
+     ],
+     "MT04": [
+      "F3"
+     ],
+     "MT06": [
+      "F2"
+     ]
+    }
+   },
+   {
+    "el": "É12",
+    "cells": {
+     "MT02": [
+      "S2"
+     ],
+     "MT03": [
+      "L5"
+     ]
+    }
+   },
+   {
+    "el": "É13",
+    "cells": {
+     "MT02": [
+      "S2"
+     ],
+     "MT03": [
+      "L5"
+     ],
+     "MT05": [
+      "F4"
+     ],
+     "MT06": [
+      "F2"
+     ]
+    }
+   },
+   {
+    "el": "É14",
+    "cells": {
+     "MT02": [
+      "S3"
+     ],
+     "MT03": [
+      "L5"
+     ],
+     "MT05": [
+      "F4"
+     ],
+     "MT06": [
+      "F4"
+     ]
+    }
+   },
+   {
+    "el": "É15",
+    "cells": {
+     "MT02": [
+      "S3"
+     ],
+     "MT05": [
+      "F4"
+     ]
+    }
+   },
+   {
+    "el": "É17",
+    "cells": {
+     "MT01": [
+      "F5"
+     ],
+     "MT02": [
+      "S4"
+     ],
+     "MT03": [
+      "L6"
+     ],
+     "MT05": [
+      "F5"
+     ]
+    }
+   },
+   {
+    "el": "É19",
+    "cells": {
+     "MT02": [
+      "S4"
+     ],
+     "MT04": [
+      "F2"
+     ],
+     "MT05": [
+      "F3"
+     ],
+     "MT06": [
+      "F4"
+     ]
+    }
+   },
+   {
+    "el": "É25",
+    "cells": {
+     "MT02": [
+      "S3"
+     ],
+     "MT06": [
+      "F3"
+     ]
+    }
+   },
+   {
+    "el": "É37",
+    "cells": {
+     "MT04": [
+      "F3",
+      "F4"
+     ],
+     "MT05": [
+      "F3"
+     ]
+    }
+   },
+   {
+    "el": "É39",
+    "cells": {
+     "MT03": [
+      "L6"
+     ],
+     "MT04": [
+      "F5"
+     ],
+     "MT06": [
+      "F1"
+     ]
+    }
+   },
+   {
+    "el": "É42",
+    "cells": {
+     "MT02": [
+      "S5"
+     ],
+     "MT06": [
+      "F6"
+     ]
+    }
+   }
+  ],
+  "chain": [
+   "MT01",
+   "MT02",
+   "MT05",
+   "MT04",
+   "MT06",
+   "MT14"
+  ],
+  "chainText": "A tipikus lánc: readiness (MT01) → stratégia (MT02) → tanulmány (MT05) → üzleti elemzés (MT04) → projektvezetés (MT06) → minőségbiztosítás (MT14). Szoftverszállítónál a stratégia helyén a lehetőségfeltárás (MT03) áll, amely az MT02 logikáját követi dokumentumalapon: az L1 az S0-nak, az L2–L3 az S1-nek, az L4–L5 az S2-nek (költségsávval és előbesorolással), az L6 az S4-nek felel meg.",
+  "productsIntro": "A lánc lényege, hogy egy munkatermék egyszer készül el, és a következő módszertan átveszi, legfeljebb pontosítja:",
+  "products": [
+   {
+    "name": "Érettségi profil",
+    "el": "É05",
+    "born": [
+     {
+      "mt": "MT01",
+      "phase": "F3",
+      "note": ""
+     },
+     {
+      "mt": "MT12",
+      "phase": "F1",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT02",
+      "phase": "S1",
+      "note": "nem kell újramérni"
+     },
+     {
+      "mt": "MT13",
+      "phase": "F1",
+      "note": "az autonómia felső korlátja"
+     }
+    ]
+   },
+   {
+    "name": "AI-használati leltár",
+    "el": "É06",
+    "born": [
+     {
+      "mt": "MT01",
+      "phase": "F2",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT02",
+      "phase": "S1",
+      "note": ""
+     },
+     {
+      "mt": "MT07",
+      "phase": "F1",
+      "note": ""
+     },
+     {
+      "mt": "MT11",
+      "phase": "F1",
+      "note": ""
+     },
+     {
+      "mt": "MT15",
+      "phase": "F1",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Esetkártya",
+    "el": "É09",
+    "born": [
+     {
+      "mt": "MT02",
+      "phase": "S2",
+      "note": ""
+     },
+     {
+      "mt": "MT03",
+      "phase": "L4",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT05",
+      "phase": "F1",
+      "note": "döntési kérdés"
+     },
+     {
+      "mt": "MT11",
+      "phase": "F2",
+      "note": "megvalósítási út esetenként"
+     },
+     {
+      "mt": "MT06",
+      "phase": "F1",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Adatkészségi kártya",
+    "el": "É11",
+    "born": [
+     {
+      "mt": "MT01",
+      "phase": "F4",
+      "note": ""
+     },
+     {
+      "mt": "MT02",
+      "phase": "S2",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT04",
+      "phase": "F3",
+      "note": "adatkövetelmények"
+     },
+     {
+      "mt": "MT06",
+      "phase": "F2",
+      "note": "adatkapu"
+     }
+    ]
+   },
+   {
+    "name": "Megfelelési gyorsszűrés",
+    "el": "É13",
+    "born": [
+     {
+      "mt": "MT02",
+      "phase": "S2",
+      "note": ""
+     },
+     {
+      "mt": "MT03",
+      "phase": "L5",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT08",
+      "phase": "F3",
+      "note": "végleges besorolás"
+     },
+     {
+      "mt": "MT05",
+      "phase": "F4",
+      "note": ""
+     },
+     {
+      "mt": "MT06",
+      "phase": "F2",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Business case",
+    "el": "É14",
+    "born": [
+     {
+      "mt": "MT02",
+      "phase": "S3",
+      "note": ""
+     },
+     {
+      "mt": "MT03",
+      "phase": "L5",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT05",
+      "phase": "F4",
+      "note": "részletes költség-haszon"
+     },
+     {
+      "mt": "MT06",
+      "phase": "F4",
+      "note": "skálázási teszt"
+     },
+     {
+      "mt": "MT11",
+      "phase": "F5",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Ütemterv és kapuk",
+    "el": "É17",
+    "born": [
+     {
+      "mt": "MT02",
+      "phase": "S4",
+      "note": ""
+     },
+     {
+      "mt": "MT05",
+      "phase": "F5",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT06",
+      "phase": "F1",
+      "note": "kaputerv"
+     },
+     {
+      "mt": "MT07",
+      "phase": "F5",
+      "note": "első 90 nap"
+     }
+    ]
+   },
+   {
+    "name": "Követelmények",
+    "el": "É37",
+    "born": [
+     {
+      "mt": "MT05",
+      "phase": "F3",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT04",
+      "phase": "F3–F4",
+      "note": ""
+     },
+     {
+      "mt": "MT14",
+      "phase": "F1",
+      "note": "átvételi küszöbök"
+     }
+    ]
+   },
+   {
+    "name": "PoC-charta és sikerkritériumok",
+    "el": "É18",
+    "born": [
+     {
+      "mt": "MT06",
+      "phase": "F4",
+      "note": ""
+     },
+     {
+      "mt": "MT11",
+      "phase": "F6",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT14",
+      "phase": "F1",
+      "note": ""
+     },
+     {
+      "mt": "MT12",
+      "phase": "F5",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Kiinduló mérés",
+    "el": "É19",
+    "born": [
+     {
+      "mt": "MT04",
+      "phase": "F2",
+      "note": ""
+     },
+     {
+      "mt": "MT06",
+      "phase": "F4",
+      "note": ""
+     },
+     {
+      "mt": "MT12",
+      "phase": "F5",
+      "note": ""
+     }
+    ],
+    "reused": [
+     {
+      "mt": "MT14",
+      "phase": "F6",
+      "note": "élő mérés a kiinduló értékhez képest"
+     },
+     {
+      "mt": "MT02",
+      "phase": "S5",
+      "note": ""
+     },
+     {
+      "mt": "MT07",
+      "phase": "F6",
+      "note": "negyedéves felülvizsgálat"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "az esetkártya, az adatkészségi kártya és a kapu-ellenőrzőlista formátuma minden módszertanban azonos",
+   "a gyorsított változatokban sem hagyható el az értéklogika és értékfelelős, a megoldásminta és autonómia, az adatkészség, az AI Act-előbesorolás és a döntési kapu",
+   "minden módszertan döntési ponttal és rangsorolt következő lépéssel zárul"
+  ]
+ },
+ "families": [
+  {
+   "id": "A",
+   "name": "Indulás, felmérés és AI-stratégia",
+   "role": "belépő, diagnózis, stratégia",
+   "items": [
+    "M-A1",
+    "M-A2",
+    "M-A3",
+    "M-A4"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Döntés-előkészítés és AI-projektek irányítása",
+   "role": "tanulmány, követelmények, PoC, projektvezetés, beszerzés",
+   "items": [
+    "M-B1",
+    "M-B2",
+    "M-B3",
+    "M-B4",
+    "M-B5"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "AI-irányítás és szabályozási megfelelés",
+   "role": "szabályzat, AI Act, adatvédelem, ISO/IEC 42001, irányítás, integrált megfelelés",
+   "items": [
+    "M-C1",
+    "M-C2",
+    "M-C3",
+    "M-C4",
+    "M-C5",
+    "M-C6"
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Platform, adat és szuverenitás",
+   "role": "előfizetés vagy platform, modellkapu, költségkontroll, RAG",
+   "items": [
+    "M-D1",
+    "M-D2",
+    "M-D3",
+    "M-D4"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Ágensek, AI-natív fejlesztés és AI-minőség",
+   "role": "fejlesztőcég-governance, szállítói út, szoftvergyár, ágens-governance, eval, tesztautomatizálás",
+   "items": [
+    "M-E1",
+    "M-E2",
+    "M-E3",
+    "M-E4",
+    "M-E5",
+    "M-E6"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Képzés és képességfejlesztés",
+   "role": "AI-jártasság, módszertani akadémia, technikai képzések",
+   "items": [
+    "M-F1",
+    "M-F2",
+    "M-F3"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Folyamatos szolgáltatások",
+   "role": "folyamatos AI-irányítás, LLMOps",
+   "items": [
+    "M-G1",
+    "M-G2"
+   ]
+  }
+ ],
+ "modulesIntro": "A 30 modul hét családba rendeződik. Minden modul egy vagy több módszertan meghatározott fázisait alkalmazza, ahol a modulnak a módszertani fázisokon túl további építőelemre is szüksége van, azt a „Kiegészítő építőelemek” sor mutatja. Az időtartamok indikatívak.",
+ "modules": [
+  {
+   "id": "M-A1",
+   "name": "AI-indító workshop és gyorsdiagnózis",
+   "family": "A",
+   "promise": "Fél nap alatt kiderül, hol tart a szervezet az AI-használatban, mi a legsürgetőbb kockázat, és mi a jó első lépés.",
+   "problem": "Már használnak AI-t (sokszor magánfiókból, céges adattal), de nincs kép arról, ki mit használ, és nem tudják, hol kezdjék.",
+   "applies": [
+    {
+     "mt": "MT01",
+     "all": false,
+     "phases": [
+      "F3",
+      "F5"
+     ],
+     "note": "gyorsdiagnózis-változat"
+    },
+    {
+     "mt": "MT12",
+     "all": false,
+     "phases": [
+      "F1"
+     ],
+     "note": "fejlesztőcég-változat"
+    }
+   ],
+   "extra": [
+    "É06",
+    "É16",
+    "É20"
+   ],
+   "extraNote": "",
+   "form": "félnapos workshop előzetes rövid kérdőívvel, belépőként is",
+   "duration": "fél nap + 2–3 nap összefoglaló",
+   "journeyText": "0 Belépő",
+   "journey": [
+    "0"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 1,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-A2",
+   "name": "AI-felkészültségi (readiness) felmérés",
+   "family": "A",
+   "promise": "Röntgenkép, nem osztályzat: hat dimenzióban mutatja meg, mire képes ma a szervezet, és mi kell a következő szinthez.",
+   "problem": "AI-ra költenének, de nem tudják, elég érett-e az adat, a technológia, a szabályozás és a csapat, a pilotok elakadnak.",
+   "applies": [
+    {
+     "mt": "MT01",
+     "all": true,
+     "phases": [],
+     "note": "általános, platformérettségi vagy tudásbázis-változat"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "felmérés (interjúk, kérdőív, workshop, jelentés)",
+   "duration": "2–4 hét, KKV-nál 1–2 hét",
+   "journeyText": "1 Felmérés",
+   "journey": [
+    "1"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-A3",
+   "name": "Use-case feltárás és priorizálás (use-case sprint)",
+   "family": "A",
+   "promise": "Néhány hét alatt rangsorolt, értékkel és felelőssel ellátott use-case-lista, amelyből kiválasztható az első hullám.",
+   "problem": "Sok az ötlet, kevés a döntés: nem látszik, melyik AI-eset hoz valódi értéket, van-e hozzá adat, és mi a kockázata.",
+   "applies": [
+    {
+     "mt": "MT02",
+     "all": false,
+     "phases": [
+      "S1",
+      "S2"
+     ],
+     "note": "az S1-ből csak a folyamatfeltárás, 2–3 műhely: feltáró, esetkidolgozó, priorizáló"
+    }
+   ],
+   "extra": [
+    "É19"
+   ],
+   "extraNote": "",
+   "form": "workshopsorozat, KKV-változat kész eszközös esetekre (iroda, ügyfélszolgálat, ajánlatkészítés)",
+   "duration": "2–4 hét",
+   "journeyText": "1 Felmérés → 2 Tervezés",
+   "journey": [
+    "1",
+    "2"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-A4",
+   "name": "AI-stratégia (teljes, gyorsított, közszféra-változat)",
+   "family": "A",
+   "promise": "Jóváhagyott, értékre épülő AI-stratégia: ambíció és charta, priorizált portfólió, keretek, költség és ütemterv, minden lépésnél döntési ponttal.",
+   "problem": "Az AI-kezdeményezések szétszórtak, nincs közös cél, értékmérés, keret és felelős, így a vezetés nem tud megalapozottan dönteni.",
+   "applies": [
+    {
+     "mt": "MT02",
+     "all": true,
+     "phases": [],
+     "note": "teljes, gyorsított vagy közszféra-változat"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "tanácsadási projekt (stratégiakísérés)",
+   "duration": "teljes 6–7 hónap, gyorsított 6–8 hét",
+   "journeyText": "2 Tervezés",
+   "journey": [
+    "2"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-B1",
+   "name": "Megvalósíthatósági tanulmány és business case (forrásalapú elemzés változattal)",
+   "family": "B",
+   "promise": "Döntésre kész tanulmány: helyzet, gyökérokok, alternatívák, költség-haszon és egyértelmű javaslat, forrásokkal alátámasztva.",
+   "problem": "Egy AI-beruházás előtt a vezetés, a pályázat vagy a beszerzés megalapozott, ellenőrizhető indoklást kér, de a belső csapatnak nincs rá ideje és módszere.",
+   "applies": [
+    {
+     "mt": "MT05",
+     "all": true,
+     "phases": [],
+     "note": "forrásalapú elemzés, gyors vagy teljes tanulmány"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "tanulmány a megrendelő sablonjában",
+   "duration": "forrásalapú elemzés 1–2 hét, gyors 2–4 hét, teljes 6–10 hét",
+   "journeyText": "2 Tervezés/tanulmány",
+   "journey": [
+    "2"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-B2",
+   "name": "AI-projekt üzleti elemzése és követelményei",
+   "family": "B",
+   "promise": "Az AI-projekt pontosan leírt igényekkel, mérhető célokkal és átvételi kritériumokkal indul, így a szállító azt építi, amire szükség van.",
+   "problem": "Az AI-projektek követelményei homályosak (az adat-, minőségi és emberi felügyeleti követelmény hiányzik), ezért az átvételnél vita lesz.",
+   "applies": [
+    {
+     "mt": "MT04",
+     "all": true,
+     "phases": [],
+     "note": ""
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "tanácsadási projekt vagy beágyazott üzleti elemző",
+   "duration": "fázisonként 2–6 hét",
+   "journeyText": "2 Tervezés → 4 Bevezetés",
+   "journey": [
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-B3",
+   "name": "PoC-tervezés és -értékelés (PoC-kapu)",
+   "family": "B",
+   "promise": "Kis kockázatú bizonyítás valós adaton, előre rögzített sikerkritériumokkal és egyértelmű go/no-go döntéssel.",
+   "problem": "A pilotok „pilot-temetőben” végzik: nincs előre rögzítve, mit kell bizonyítani, így a folytatásról sincs döntés.",
+   "applies": [
+    {
+     "mt": "MT06",
+     "all": false,
+     "phases": [
+      "F4",
+      "F5"
+     ],
+     "note": "PoC-kapu változat"
+    }
+   ],
+   "extra": [
+    "É11",
+    "É13"
+   ],
+   "extraNote": "",
+   "form": "PoC fix hatókörrel, a fejlesztést az ügyfél csapata vagy fejlesztőpartner végzi",
+   "duration": "tervezés 1–2 hét, a PoC jellemzően 4–8 hét",
+   "journeyText": "3 Pilot/PoC",
+   "journey": [
+    "3"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-B4",
+   "name": "AI-projektvezetés és életciklus-kísérés",
+   "family": "B",
+   "promise": "Az AI-projekt az ötlettől az éles üzemig kézben marad: fáziskapuk, adatdöntések, modellátvétel és monitorozás egységes módszerrel.",
+   "problem": "Az AI-projektet hagyományos IT-projektként vezetik, az adatkockázat, a kísérletezés és az üzembe állítás utáni minőségromlás kezeletlen.",
+   "applies": [
+    {
+     "mt": "MT06",
+     "all": true,
+     "phases": [],
+     "note": "indító workshop, állapotfelmérés vagy projektkísérés"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "workshop / állapotfelmérés / projektkísérés",
+   "duration": "workshop 1 nap, állapotfelmérés 1–2 hét, kísérés a projekt idejére",
+   "journeyText": "3 Pilot/PoC → 4 Bevezetés",
+   "journey": [
+    "3",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-B5",
+   "name": "AI-beszerzés és megrendelői átvétel",
+   "family": "B",
+   "promise": "A megrendelő gyártófüggetlenül, kilépési úttal és mérhető átvételi feltételekkel szerzi be az AI-megoldást.",
+   "problem": "A beszerző nem tudja, mit kérjen, hogyan hasonlítsa össze az ajánlatokat, és hogyan vegye át az AI-rendszert úgy, hogy ne kerüljön függésbe.",
+   "applies": [
+    {
+     "mt": "MT11",
+     "all": false,
+     "phases": [
+      "F3",
+      "F4",
+      "F5"
+     ],
+     "note": "beszerzési stratégia, szuverenitási feltételek, szerződéses minimum"
+    },
+    {
+     "mt": "MT14",
+     "all": false,
+     "phases": [
+      "F1",
+      "F2",
+      "F5"
+     ],
+     "note": "átvételi küszöbök, tesztkészlet, UAT"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "beszerzés-előkészítés + átvétel-kísérés, közszféra-változat közbeszerzési utakkal, „buy European” és nyílt forráskódú szempontokkal",
+   "duration": "előkészítés 3–6 hét, majd az átvétel idejére",
+   "journeyText": "2 Tervezés → 4 Bevezetés (átvétel)",
+   "journey": [
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 1,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-C1",
+   "name": "AI-szabályzat és governance-alapcsomag („Start”)",
+   "family": "C",
+   "promise": "Két-három hét alatt rendezett AI-használat: rövid szabályzat, jóváhagyott eszközök, leltár, felelős és alapképzés, tiltás helyett hivatalos út.",
+   "problem": "A munkatársak magánfiókból, céges adattal használnak AI-t, nincs szabály, eszközlista és felelős, a jártasság támogatása dokumentálatlan.",
+   "applies": [
+    {
+     "mt": "MT07",
+     "all": false,
+     "phases": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "note": "„Start” alapcsomag"
+    }
+   ],
+   "extra": [
+    "É16",
+    "É30",
+    "É40"
+   ],
+   "extraNote": "",
+   "form": "dokumentumcsomag + 1–2 workshop, KKV-nál sablonalapú, nagyvállalatnál AI-szabályzat és elfogadható használati szabályzat",
+   "duration": "2–3 hét",
+   "journeyText": "0 Belépő → 1 Felmérés",
+   "journey": [
+    "0",
+    "1"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-C2",
+   "name": "AI Act megfelelési program",
+   "family": "C",
+   "promise": "Az MI-leltártól a besoroláson és a dokumentáción át a folyamatos megfelelésig, szerepre és kockázati szintre szabva, a magyar végrehajtási réteggel együtt.",
+   "problem": "Nem tudják, mely rendszereik tartoznak az AI Act alá, milyen szerepben, és mit kell az alkalmazási határidőkig dokumentálni.",
+   "applies": [
+    {
+     "mt": "MT08",
+     "all": true,
+     "phases": [],
+     "note": "gyorsdiagnózis, alkalmazói csomag vagy szolgáltatói dosszié"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "gyorsdiagnózis → projekt → éves keretszerződés",
+   "duration": "gyorsdiagnózis 2–3 hét, teljes program 2–6 hónap",
+   "journeyText": "1 Felmérés → 4 Bevezetés → 5 Működtetés",
+   "journey": [
+    "1",
+    "4",
+    "5"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-C3",
+   "name": "Adatvédelem és AI: GDPR-szerepelemzés és DPIA",
+   "family": "C",
+   "promise": "Tisztázott adatkezelői és adatfeldolgozói szerepek, AI-ra szabott hatásvizsgálat és működő incidensrend, az LLM-szolgáltatót is beleértve.",
+   "problem": "Személyes adat kerül AI-rendszerbe vagy LLM-szolgáltatóhoz, nem tisztázott a jogalap, a szerepek, a harmadik országba továbbítás, és az, hogy kell-e DPIA.",
+   "applies": [
+    {
+     "mt": "MT10",
+     "all": true,
+     "phases": [],
+     "note": "GDPR-gyorsaudit vagy AI-specifikus DPIA"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "tanácsadás + dokumentum",
+   "duration": "gyorsaudit 1–2 hét, DPIA rendszerenként 2–4 hét",
+   "journeyText": "1 Felmérés → 2 Tervezés",
+   "journey": [
+    "1",
+    "2"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-C4",
+   "name": "ISO/IEC 42001 AIMS-felkészítés",
+   "family": "C",
+   "promise": "Tanúsításra felkészített AI-irányítási rendszer, amely összeköthető a meglévő ISO 27001/9001 rendszerrel és az AI Act-megfeleléssel.",
+   "problem": "Ügyfelek, megrendelők vagy a piac bizonyítékot kér a felelős AI-működésről, a szervezet pedig nem tudja, mi kell az AI-irányítási rendszerhez.",
+   "applies": [
+    {
+     "mt": "MT09",
+     "all": true,
+     "phases": [],
+     "note": ""
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "hiányelemzés → bevezetés-kísérés, tanúsító partnerrel",
+   "duration": "hiányelemzés 2–4 hét, bevezetés 4–9 hónap",
+   "journeyText": "2 Tervezés → 4 Bevezetés",
+   "journey": [
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-C5",
+   "name": "AI-irányítási modell és kockázatkezelés",
+   "family": "C",
+   "promise": "Működő AI-irányítás: ki dönt, milyen elvek szerint, milyen leltár és kockázatnyilvántartás mellett, szabályozási kötelezettségtől függetlenül is.",
+   "problem": "Sok AI-kezdeményezés és ágens fut szétszórt felelősséggel, nincs testület, leltár és kockázati rend.",
+   "applies": [
+    {
+     "mt": "MT07",
+     "all": true,
+     "phases": [],
+     "note": "irányítási modell változat"
+    }
+   ],
+   "extra": [
+    "É31"
+   ],
+   "extraNote": "",
+   "form": "tanácsadási projekt",
+   "duration": "4–8 hét",
+   "journeyText": "2 Tervezés → 4 Bevezetés",
+   "journey": [
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-C6",
+   "name": "Szabályozási térkép és integrált megfelelés (NIS2, Data Act, CRA, DORA)",
+   "family": "C",
+   "promise": "Egy térképen látszik, mely szabályok vonatkoznak a szervezetre és milyen szerepben, és hol teljesíthetők a kötelezettségek közös kontrollokkal.",
+   "problem": "Az AI Act mellett a NIS2, a Data Act, a CRA, a DORA és a szerződések is kötelezettséget rónak a szervezetre, sokszor beszállítóként, az átfedések nem látszanak.",
+   "applies": [
+    {
+     "mt": "MT10",
+     "all": false,
+     "phases": [
+      "F1",
+      "F4",
+      "F5"
+     ],
+     "note": "integrált szabályozási térkép"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "felmérés + vezetői briefing",
+   "duration": "2–4 hét",
+   "journeyText": "1 Felmérés",
+   "journey": [
+    "1"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-D1",
+   "name": "„Előfizetés vagy platform?” döntéstámogatás és szuverenitási elemzés",
+   "family": "D",
+   "promise": "Nem eszközönként, hanem felhasználási esetenként és adatkategóriánként dönt: mi mehet vállalati előfizetésre, mi piaci termékre, mi saját platformra, kilépési úttal.",
+   "problem": "Licencajánlatok és platformígéretek között kell dönteni, nem világos, hova megy az adat, melyik ország joga vonatkozik rá, és ki dönti el, melyik modell marad elérhető.",
+   "applies": [
+    {
+     "mt": "MT11",
+     "all": false,
+     "phases": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ],
+     "note": "hétlépéses döntési útvonal (a hetedik lépés a platformdöntés)"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "döntési workshop + rövid elemzés",
+   "duration": "1–3 hét",
+   "journeyText": "2 Tervezés",
+   "journey": [
+    "2"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-D2",
+   "name": "Vállalati AI-platform és modellkapu-architektúra",
+   "family": "D",
+   "promise": "Egy kapu minden AI-hívónak, a szervezet saját szabályai szerint (napló, jogosultság, keret), cserélhető szolgáltatóval és modellel, az érzékeny adat helyben marad.",
+   "problem": "Szétszórt fiókok és kulcsok, egyetlen szolgáltatótól való függés, láthatatlan költség, korlátlan hozzáférésű kódoló ügynökök.",
+   "applies": [
+    {
+     "mt": "MT11",
+     "all": false,
+     "phases": [
+      "F3",
+      "F5",
+      "F7"
+     ],
+     "note": "platform- és modellkapu-tervezés"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "tervezés → bevezetés-kísérés, a kivitelezés fejlesztőpartnerrel",
+   "duration": "tervezés 2–4 hét, bevezetés projektben",
+   "journeyText": "2 Tervezés → 4 Bevezetés",
+   "journey": [
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-D3",
+   "name": "AI-költség- és licencaudit (FinOps for AI)",
+   "family": "D",
+   "promise": "Látható, felhasználónként és használati esetenként mért AI-költség, ésszerű díjmodell és havi riport egy felelőssel.",
+   "problem": "Drága, székalapú licencek, amelyeket a munkatársak többsége alig használ, és nem követett tokenköltség, nincs összevetés a haszonnal.",
+   "applies": [
+    {
+     "mt": "MT11",
+     "all": false,
+     "phases": [
+      "F1",
+      "F5",
+      "F7"
+     ],
+     "note": "költség- és licencaudit, az F7-ből a költségkontroll"
+    }
+   ],
+   "extra": [
+    "É19"
+   ],
+   "extraNote": "",
+   "form": "audit (felmérés) → havi riport",
+   "duration": "2–3 hét, utána havi ciklus",
+   "journeyText": "1 Felmérés → 5 Működtetés",
+   "journey": [
+    "1",
+    "5"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-D4",
+   "name": "RAG és tudásmenedzsment: tudásbázis-felmérés és RAG-PoC",
+   "family": "D",
+   "promise": "A belső tudás (szabályzatok, ügyiratok, pályázati anyagok) AI-val kereshető, mért pontossággal és jogosultságtisztelő módon, az érzékeny adat nem hagyja el a szervezetet.",
+   "problem": "A szakértői tudás dokumentumokban szétszórva, a RAG-kísérletek pontatlanok, mert nem készült elő az adat, és senki nem méri a minőséget.",
+   "applies": [
+    {
+     "mt": "MT01",
+     "all": false,
+     "phases": [
+      "F2",
+      "F4"
+     ],
+     "note": "tudásbázis-változat"
+    },
+    {
+     "mt": "MT06",
+     "all": false,
+     "phases": [
+      "F4",
+      "F5"
+     ],
+     "note": "RAG-PoC"
+    },
+    {
+     "mt": "MT04",
+     "all": false,
+     "phases": [
+      "F3"
+     ],
+     "note": "követelmények a bevezetéshez"
+    }
+   ],
+   "extra": [
+    "É09",
+    "É10",
+    "É16"
+   ],
+   "extraNote": "",
+   "form": "felmérés → PoC → bevezetés-kísérés, szegmensváltozatok: közszféra, felsőoktatás, KKV, kivitelezés fejlesztőpartnerrel",
+   "duration": "felmérés 2–3 hét, PoC 4–8 hét",
+   "journeyText": "1 Felmérés → 3 Pilot/PoC → 4 Bevezetés",
+   "journey": [
+    "1",
+    "3",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-E1",
+   "name": "AI-támogatott fejlesztés fejlesztőcégeknek: governance-csomag",
+   "family": "E",
+   "promise": "AI-támogatott fejlesztés szuverenitással: több modellre épülő eszközstratégia, rövid szabályok, ügynökjogosultságok, költségkontroll és mérés, nem egyetlen eszköz bevezetése.",
+   "problem": "A fejlesztők már AI-eszközöket használnak (néha ügyfélkóddal, magánfiókból), de nincs stratégia, szabály és költségkontroll, és nem tudják, valóban gyorsult-e a fejlesztés.",
+   "applies": [
+    {
+     "mt": "MT12",
+     "all": false,
+     "phases": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ],
+     "note": "governance-csomag"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "félnapos indító workshop → néhány hetes felmérés → teljes kísérés (pilot és bevezetés)",
+   "duration": "felmérés 2–4 hét, pilot 1–3 hónap",
+   "journeyText": "0 Belépő → 1 Felmérés → 3 Pilot → 4 Bevezetés",
+   "journey": [
+    "0",
+    "1",
+    "3",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 1,
+    "kozszfera": 0,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-E2",
+   "name": "AI a termékben: lehetőségfeltárás és szolgáltatói út szoftverszállítóknak",
+   "family": "E",
+   "promise": "A szállító a saját rendszere dokumentációjából 2–6 hét alatt megalapozott, átlátható AI-bővítési javaslatot tesz az ügyfelének, és tudja, mit vállal szolgáltatóként.",
+   "problem": "Az ügyfél azt kéri: „tegyetek javaslatot AI-ra a rendszerben”, a szállítónál megvan a dokumentáció, de nincs módszertan, és nem látja a szolgáltatói kötelezettségeit.",
+   "applies": [
+    {
+     "mt": "MT03",
+     "all": true,
+     "phases": [],
+     "note": "gyors vagy teljes változat"
+    }
+   ],
+   "extra": [
+    "É29"
+   ],
+   "extraNote": "",
+   "form": "tanulmány (javaslat), majd projektben folytatható",
+   "duration": "gyors kb. 2 hét, teljes 3–6 hét",
+   "journeyText": "1 Felmérés → 2 Tervezés",
+   "journey": [
+    "1",
+    "2"
+   ],
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 1,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-E3",
+   "name": "Szoftvergyár és háttérügynökök: AI-natív fejlesztési életciklus",
+   "family": "E",
+   "promise": "Lépcsőzetes út az interaktív kódoló ügynöktől a háttérügynökön át a saját szoftvergyárig: előbb a tesztek és a keret, utána a gyár.",
+   "problem": "A fejlesztőcég vagy a belső IT nagyobb volument futtatna ügynökökkel, de gyenge a gépi kapu (tesztek), pontatlan a feladatleírás, és nincs elszigetelt, kvótázott környezet.",
+   "applies": [
+    {
+     "mt": "MT12",
+     "all": false,
+     "phases": [
+      "F1",
+      "F5",
+      "F7"
+     ],
+     "note": "szoftvergyár-lépcső"
+    }
+   ],
+   "extra": [
+    "É31"
+   ],
+   "extraNote": "",
+   "form": "tanácsadás + pilot",
+   "duration": "felmérés 2–3 hét, pilot 4–8 hét",
+   "journeyText": "2 Tervezés → 3 Pilot",
+   "journey": [
+    "2",
+    "3"
+   ],
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-E4",
+   "name": "Ágens-felkészültség és ágens-governance",
+   "family": "E",
+   "promise": "Csak ott ágens, ahol indokolt, és ott is meghatározott autonómiával, emberi gazdával, jogosultságokkal, naplóval és vészleállítással.",
+   "problem": "Ágensprojektek indulnak üzleti indoklás és kontroll nélkül, nincs ágensleltár, nem tisztázott, mit tehet az ágens önállóan.",
+   "applies": [
+    {
+     "mt": "MT13",
+     "all": true,
+     "phases": [],
+     "note": ""
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "workshop → felmérés és keretkialakítás",
+   "duration": "workshop 1 nap, keretkialakítás 3–6 hét",
+   "journeyText": "1 Felmérés → 2 Tervezés → 4 Bevezetés",
+   "journey": [
+    "1",
+    "2",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-E5",
+   "name": "AI-értékelés, minőségbiztosítás és red teaming",
+   "family": "E",
+   "promise": "Mérés, nem hit: tesztkészlettel, offline és élő méréssel igazolt AI-minőség és ellenőrzött ellenállás a támadásokkal szemben, élesítés előtt és után.",
+   "problem": "Az AI-rendszer „jónak tűnik”, de nincs mérőszám a pontosságra, a hallucinációra és a regresszióra, a biztonsági kockázatok teszteletlenek.",
+   "applies": [
+    {
+     "mt": "MT14",
+     "all": false,
+     "phases": [
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+     ],
+     "note": "független minőségbiztosítás vagy eval a CI/CD-ben"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "QA-projekt vagy beépített fázis",
+   "duration": "3–6 hét",
+   "journeyText": "3 PoC → 4 Bevezetés → 5 Működtetés",
+   "journey": [
+    "3",
+    "4",
+    "5"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-E6",
+   "name": "AI-ágenses tesztautomatizálás és megrendelői átvétel",
+   "family": "E",
+   "promise": "A kulcsfelhasználó emberi nyelven írja a teszttervet, az AI-ágens megírja a teszteket, és a csapat meg tudja ítélni, megbízható-e a teszt.",
+   "problem": "Kevés a tesztelő és alacsony a regressziós lefedettség, a vakon elfogadott, AI által generált tesztek hamis biztonságot adnak.",
+   "applies": [
+    {
+     "mt": "MT14",
+     "all": false,
+     "phases": [
+      "F4",
+      "F5"
+     ],
+     "note": "tesztautomatizálási pilot és UAT-workshop"
+    },
+    {
+     "mt": "MT04",
+     "all": false,
+     "phases": [
+      "F4"
+     ],
+     "note": "átvételi kritériumok"
+    }
+   ],
+   "extra": [
+    "É35"
+   ],
+   "extraNote": "",
+   "form": "workshop / pilot / képzés",
+   "duration": "workshop 1 nap, pilot 3–6 hét",
+   "journeyText": "3 Pilot → 4 Bevezetés",
+   "journey": [
+    "3",
+    "4"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-F1",
+   "name": "AI-jártassági program (AI Act 4. cikk) vezetői szinttel",
+   "family": "F",
+   "promise": "Szerepre szabott, gyakorlati AI-jártasság dokumentált nyilvántartással, a munkatársaktól a vezetőkig és az AI-nagykövetekig.",
+   "problem": "A munkatársak képzés nélkül használják az AI-t, a jártasság támogatását nem tudják igazolni, az ingyenes alapkurzus pedig nem elég gyakorlati.",
+   "applies": [
+    {
+     "mt": "MT15",
+     "all": true,
+     "phases": [],
+     "note": "jártassági program"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "e-learning + élő workshop, belépőként rövid vezetői briefing vagy egy jártassági modul",
+   "duration": "program 2–6 hét, vezetői workshop fél–egy nap",
+   "journeyText": "H Horizontális (belépőként is)",
+   "journey": [
+    "H"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-F2",
+   "name": "Módszertani és szakmai akadémia (licenc + blended)",
+   "family": "F",
+   "promise": "A belső csapat maga is képes legyen AI-stratégiát, üzleti elemzést, AI-projektet és megfelelést vinni, magyar videós tananyaggal, sablonokkal és mentorálással.",
+   "problem": "A belső elemzők, projektvezetők és megfelelési szakemberek nem ismerik az AI-specifikus módszereket, a tanácsadó távozása után nem marad tudás.",
+   "applies": [
+    {
+     "mt": "MT15",
+     "all": false,
+     "phases": [
+      "F2",
+      "F3",
+      "F5"
+     ],
+     "note": "módszertani akadémia, tartalma az MT02, MT04–MT10 és MT14 módszertan"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "e-learning licenc + blended workshop + mentorálás",
+   "duration": "e-learning folyamatos, workshop és mentorálás igény szerint",
+   "journeyText": "H Horizontális",
+   "journey": [
+    "H"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  },
+  {
+   "id": "M-F3",
+   "name": "Technikai és ágensképzések",
+   "family": "F",
+   "promise": "Fejlesztők, IT-sok és üzleti szereplők gyakorlati tudása ágensekről, kódoló ügynökökről, helyi modellekről és AI-támogatott tesztelésről.",
+   "problem": "A fejlesztői és IT-csapatok eszközszinten használják az AI-t, de hiányzik az ágensarchitektúra, a biztonság, az értékelés és a specifikációalapú munka tudása, az üzleti elemzők nem értik a fejlesztést.",
+   "applies": [
+    {
+     "mt": "MT15",
+     "all": false,
+     "phases": [
+      "F2",
+      "F3"
+     ],
+     "note": "technikai útvonalak"
+    },
+    {
+     "mt": "MT13",
+     "all": false,
+     "phases": [
+      "F3"
+     ],
+     "note": "ágenskontrollok a gyakorlatban"
+    },
+    {
+     "mt": "MT14",
+     "all": false,
+     "phases": [
+      "F2",
+      "F4"
+     ],
+     "note": "eval és AI-támogatott tesztelés"
+    }
+   ],
+   "extra": [],
+   "extraNote": "nincs, a módszertani fázisok lefedik",
+   "form": "előadás, workshop (az ügyfél saját kódbázisán is), e-learning",
+   "duration": "1 óra – 1 nap, e-learning",
+   "journeyText": "H Horizontális",
+   "journey": [
+    "H"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-G1",
+   "name": "Folyamatos AI-irányítás és megfelelés („részidős AI-felelős”)",
+   "family": "G",
+   "promise": "Negyedévente karbantartott AI-portfólió, leltár, eszközlista, kockázatok és megfelelés, külső, részidős AI-felelőssel.",
+   "problem": "A stratégia és a szabályzat elkészült, de nincs, aki karbantartsa: az eszközlista negyedévente változik, a szabályozás mozog, a pilotok elakadnak.",
+   "applies": [
+    {
+     "mt": "MT07",
+     "all": false,
+     "phases": [
+      "F1",
+      "F4",
+      "F6"
+     ],
+     "note": "folyamatos irányítás"
+    },
+    {
+     "mt": "MT02",
+     "all": false,
+     "phases": [
+      "S5"
+     ],
+     "note": "portfólió-felülvizsgálat"
+    },
+    {
+     "mt": "MT08",
+     "all": false,
+     "phases": [
+      "F7"
+     ],
+     "note": "folyamatos megfelelés"
+    }
+   ],
+   "extra": [
+    "É19",
+    "É21",
+    "É34",
+    "É40"
+   ],
+   "extraNote": "",
+   "form": "folyamatos szolgáltatás (havidíj vagy éves keretszerződés), KKV-nál részidős AI-felelős, nagyvállalatnál a belső irányító testület támogatása",
+   "duration": "negyedéves ciklus",
+   "journeyText": "5 Működtetés",
+   "journey": [
+    "5"
+   ],
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   }
+  },
+  {
+   "id": "M-G2",
+   "name": "AI-rendszer minőség- és költségfelügyelet (LLMOps)",
+   "family": "G",
+   "promise": "Az élő AI-rendszer nem avul el: mért minőség, követett költség, frissített tudásbázis és kezelt incidensek.",
+   "problem": "Élesítés után romlik a válaszminőség, elavul a tudásbázis és nő a költség, és ezt senki nem veszi észre, amíg a felhasználó nem panaszkodik.",
+   "applies": [
+    {
+     "mt": "MT14",
+     "all": false,
+     "phases": [
+      "F6"
+     ],
+     "note": "élő minőségmonitorozás"
+    },
+    {
+     "mt": "MT06",
+     "all": false,
+     "phases": [
+      "F6"
+     ],
+     "note": "üzemeltetés és visszacsatolás"
+    }
+   ],
+   "extra": [
+    "É30",
+    "É34"
+   ],
+   "extraNote": "",
+   "form": "folyamatos szolgáltatás fejlesztő- vagy üzemeltetőpartnerrel, a tanácsadó a mérést, a felülvizsgálatot és a riportot adja",
+   "duration": "havi riport, negyedéves felülvizsgálat",
+   "journeyText": "5 Működtetés",
+   "journey": [
+    "5"
+   ],
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   }
+  }
+ ],
+ "matrices": {
+  "note": "A mátrixok a módszertanok fázistábláiból és a modulok „Alkalmazott módszertan” sorából készülnek, így egyeznek az építőelemek „Használja” soraival.",
+  "reuseNote": "Leggyakrabban újrahasznosított építőelemek: É19 Kiinduló mérés (7 módszertan), É25 Kockázatnyilvántartás (7 módszertan), É42 Gördülő felülvizsgálat (7 módszertan), É06 AI-használati leltár (6 módszertan), É22 MI-nyilvántartás (6 módszertan), É04 Érintett-interjú és műhely (5 módszertan), É11 Adatkészség (5 módszertan), É13 Megfelelési gyorsszűrés (5 módszertan).",
+  "elementMethod": {
+   "É01": [
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT06"
+   ],
+   "É02": [
+    "MT02"
+   ],
+   "É03": [
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT05"
+   ],
+   "É04": [
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT04",
+    "MT05"
+   ],
+   "É38": [
+    "MT05"
+   ],
+   "É05": [
+    "MT01",
+    "MT02",
+    "MT12"
+   ],
+   "É06": [
+    "MT01",
+    "MT02",
+    "MT07",
+    "MT11",
+    "MT12",
+    "MT15"
+   ],
+   "É07": [
+    "MT01",
+    "MT02"
+   ],
+   "É08": [
+    "MT02",
+    "MT04",
+    "MT05"
+   ],
+   "É11": [
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT04",
+    "MT06"
+   ],
+   "É09": [
+    "MT02",
+    "MT03",
+    "MT11"
+   ],
+   "É10": [
+    "MT02",
+    "MT03",
+    "MT06",
+    "MT13"
+   ],
+   "É12": [
+    "MT02",
+    "MT03"
+   ],
+   "É14": [
+    "MT02",
+    "MT03",
+    "MT05",
+    "MT06",
+    "MT11"
+   ],
+   "É19": [
+    "MT02",
+    "MT04",
+    "MT05",
+    "MT06",
+    "MT09",
+    "MT12",
+    "MT14"
+   ],
+   "É15": [
+    "MT02",
+    "MT05",
+    "MT11"
+   ],
+   "É17": [
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT05"
+   ],
+   "É18": [
+    "MT06",
+    "MT11",
+    "MT12",
+    "MT14"
+   ],
+   "É37": [
+    "MT04",
+    "MT05",
+    "MT14"
+   ],
+   "É39": [
+    "MT03",
+    "MT04",
+    "MT06"
+   ],
+   "É20": [
+    "MT07",
+    "MT12",
+    "MT15"
+   ],
+   "É21": [
+    "MT07",
+    "MT12"
+   ],
+   "É22": [
+    "MT02",
+    "MT07",
+    "MT08",
+    "MT09",
+    "MT10",
+    "MT13"
+   ],
+   "É24": [
+    "MT02",
+    "MT07",
+    "MT08",
+    "MT09",
+    "MT13"
+   ],
+   "É13": [
+    "MT02",
+    "MT03",
+    "MT05",
+    "MT06",
+    "MT11"
+   ],
+   "É23": [
+    "MT03",
+    "MT08"
+   ],
+   "É25": [
+    "MT02",
+    "MT06",
+    "MT07",
+    "MT08",
+    "MT09",
+    "MT10",
+    "MT13"
+   ],
+   "É26": [
+    "MT08",
+    "MT09",
+    "MT10"
+   ],
+   "É27": [
+    "MT03",
+    "MT08",
+    "MT10",
+    "MT11",
+    "MT12"
+   ],
+   "É28": [
+    "MT10",
+    "MT11",
+    "MT12"
+   ],
+   "É29": [
+    "MT08",
+    "MT09"
+   ],
+   "É30": [
+    "MT07",
+    "MT08",
+    "MT10",
+    "MT13"
+   ],
+   "É16": [
+    "MT02",
+    "MT10",
+    "MT11",
+    "MT12"
+   ],
+   "É32": [
+    "MT11",
+    "MT12"
+   ],
+   "É33": [
+    "MT11"
+   ],
+   "É34": [
+    "MT11",
+    "MT12"
+   ],
+   "É31": [
+    "MT11",
+    "MT12",
+    "MT13"
+   ],
+   "É35": [
+    "MT06",
+    "MT12",
+    "MT13",
+    "MT14"
+   ],
+   "É36": [
+    "MT11",
+    "MT13",
+    "MT14"
+   ],
+   "É43": [
+    "MT04",
+    "MT14"
+   ],
+   "É44": [
+    "MT12",
+    "MT14"
+   ],
+   "É40": [
+    "MT02",
+    "MT08",
+    "MT12",
+    "MT15"
+   ],
+   "É41": [
+    "MT02",
+    "MT07",
+    "MT12",
+    "MT15"
+   ],
+   "É42": [
+    "MT02",
+    "MT06",
+    "MT07",
+    "MT08",
+    "MT09",
+    "MT14",
+    "MT15"
+   ]
+  },
+  "moduleMethod": {
+   "M-A1": [
+    "MT01",
+    "MT12"
+   ],
+   "M-A2": [
+    "MT01"
+   ],
+   "M-A3": [
+    "MT02"
+   ],
+   "M-A4": [
+    "MT02"
+   ],
+   "M-B1": [
+    "MT05"
+   ],
+   "M-B2": [
+    "MT04"
+   ],
+   "M-B3": [
+    "MT06"
+   ],
+   "M-B4": [
+    "MT06"
+   ],
+   "M-B5": [
+    "MT11",
+    "MT14"
+   ],
+   "M-C1": [
+    "MT07"
+   ],
+   "M-C2": [
+    "MT08"
+   ],
+   "M-C3": [
+    "MT10"
+   ],
+   "M-C4": [
+    "MT09"
+   ],
+   "M-C5": [
+    "MT07"
+   ],
+   "M-C6": [
+    "MT10"
+   ],
+   "M-D1": [
+    "MT11"
+   ],
+   "M-D2": [
+    "MT11"
+   ],
+   "M-D3": [
+    "MT11"
+   ],
+   "M-D4": [
+    "MT01",
+    "MT04",
+    "MT06"
+   ],
+   "M-E1": [
+    "MT12"
+   ],
+   "M-E2": [
+    "MT03"
+   ],
+   "M-E3": [
+    "MT12"
+   ],
+   "M-E4": [
+    "MT13"
+   ],
+   "M-E5": [
+    "MT14"
+   ],
+   "M-E6": [
+    "MT04",
+    "MT14"
+   ],
+   "M-F1": [
+    "MT15"
+   ],
+   "M-F2": [
+    "MT15"
+   ],
+   "M-F3": [
+    "MT13",
+    "MT14",
+    "MT15"
+   ],
+   "M-G1": [
+    "MT02",
+    "MT07",
+    "MT08"
+   ],
+   "M-G2": [
+    "MT06",
+    "MT14"
+   ]
+  }
+ },
+ "routes": {
+  "intro": "Az útvonalak kiindulópontok, nem kötelező sorrendek: minden lépés végén a döntési pont mondja meg, mi következik. A képességfejlesztés (MT15) mindegyik útvonalat végigkíséri.",
+  "list": [
+   {
+    "id": "kkv",
+    "name": "KKV",
+    "segment": "kkv",
+    "desc": "Sablonalapú, rövid, gyors eredményre törekvő út, támogatással kombinálható.",
+    "steps": [
+     {
+      "n": 1,
+      "method": "MT01 gyorsdiagnózis (F3, F5)",
+      "modules": [
+       "M-A1"
+      ],
+      "moduleText": "M-A1",
+      "gives": "hol tartunk, mi a legsürgetőbb kockázat"
+     },
+     {
+      "n": 2,
+      "method": "MT07 „Start” (F1–F3) és MT15 jártassági minimum",
+      "modules": [
+       "M-C1",
+       "M-F1"
+      ],
+      "moduleText": "M-C1, M-F1",
+      "gives": "rövid szabályzat, jóváhagyott eszközök, felelős, alapképzés"
+     },
+     {
+      "n": 3,
+      "method": "MT02 S1–S2 vagy gyorsított MT02",
+      "modules": [
+       "M-A3",
+       "M-A4"
+      ],
+      "moduleText": "M-A3 vagy M-A4",
+      "gives": "rangsorolt esetlista vagy rövid stratégia (6–8 hét)"
+     },
+     {
+      "n": 4,
+      "method": "MT06 PoC-kapu (F4–F5)",
+      "modules": [
+       "M-B3"
+      ],
+      "moduleText": "M-B3",
+      "gives": "kis PoC kész eszközzel, előre rögzített kapuval"
+     },
+     {
+      "n": 5,
+      "method": "MT11 rövid licenc- vagy platformdöntés (F1–F5)",
+      "modules": [
+       "M-D1"
+      ],
+      "moduleText": "M-D1",
+      "gives": "melyik eset melyik úton, mennyiért"
+     },
+     {
+      "n": 6,
+      "method": "MT07 gördülő felülvizsgálat (F6)",
+      "modules": [
+       "M-G1"
+      ],
+      "moduleText": "M-G1",
+      "gives": "részidős AI-felelős, negyedéves ciklus"
+     }
+    ],
+    "notes": [
+     "Személyes adatnál a szabályzat mellé: MT10 GDPR-gyorsaudit (M-C3)."
+    ]
+   },
+   {
+    "id": "nagyvallalat",
+    "name": "Nagyvállalat",
+    "segment": "nagyvallalat",
+    "desc": "Testre szabott, kiválósági központ felé mutató út.",
+    "steps": [
+     {
+      "n": 1,
+      "method": "MT01 teljes felmérés vagy MT08 gyorsdiagnózis (F1–F4)",
+      "modules": [
+       "M-A2",
+       "M-C2"
+      ],
+      "moduleText": "M-A2 vagy M-C2",
+      "gives": "érettségi profil, illetve AI Act-kitettség"
+     },
+     {
+      "n": 2,
+      "method": "MT02 teljes stratégia",
+      "modules": [
+       "M-A4"
+      ],
+      "moduleText": "M-A4",
+      "gives": "jóváhagyott portfólió, keretek, ütemterv"
+     },
+     {
+      "n": 3,
+      "method": "MT05 tanulmány a stratégiai fogadásokra",
+      "modules": [
+       "M-B1"
+      ],
+      "moduleText": "M-B1",
+      "gives": "döntésre kész alternatívaelemzés és business case"
+     },
+     {
+      "n": 4,
+      "method": "MT04 üzleti elemzés",
+      "modules": [
+       "M-B2"
+      ],
+      "moduleText": "M-B2",
+      "gives": "követelmények és átvételi kritériumok"
+     },
+     {
+      "n": 5,
+      "method": "MT06 PoC-kapuk és projektkísérés",
+      "modules": [
+       "M-B3",
+       "M-B4"
+      ],
+      "moduleText": "M-B3, M-B4",
+      "gives": "kapukkal vezetett AI-projektek"
+     },
+     {
+      "n": 6,
+      "method": "MT11 platform, modellkapu és költségkontroll",
+      "modules": [
+       "M-D1",
+       "M-D2",
+       "M-D3"
+      ],
+      "moduleText": "M-D1, M-D2, M-D3",
+      "gives": "egy kapu, saját szabályok, látható költség"
+     },
+     {
+      "n": 7,
+      "method": "MT13 és MT14",
+      "modules": [
+       "M-E4",
+       "M-E5"
+      ],
+      "moduleText": "M-E4, M-E5",
+      "gives": "ágens-governance, eval és biztonsági teszt"
+     },
+     {
+      "n": 8,
+      "method": "MT07 irányítási modell és MT09",
+      "modules": [
+       "M-C5",
+       "M-C4"
+      ],
+      "moduleText": "M-C5, M-C4",
+      "gives": "AI-irányító testület, ISO/IEC 42001"
+     },
+     {
+      "n": 9,
+      "method": "MT07/F6, MT14/F6, MT06/F6",
+      "modules": [
+       "M-G1",
+       "M-G2"
+      ],
+      "moduleText": "M-G1, M-G2",
+      "gives": "folyamatos irányítás és minőségfelügyelet"
+     }
+    ],
+    "notes": [
+     "Végig: MT15 jártassági program szerepkör-mátrixszal (M-F1) és módszertani akadémia a belső csapatnak (M-F2)."
+    ]
+   },
+   {
+    "id": "kozszfera",
+    "name": "Közszféra",
+    "segment": "kozszfera",
+    "desc": "Beszerezhető, dokumentált, hosszú ciklusú út.",
+    "steps": [
+     {
+      "n": 1,
+      "method": "MT15 vezetői és MI-felelősi képzés, MT01 gyorsdiagnózis",
+      "modules": [
+       "M-F1",
+       "M-A1"
+      ],
+      "moduleText": "M-F1, M-A1",
+      "gives": "közös nyelv és kiinduló kép"
+     },
+     {
+      "n": 2,
+      "method": "MT01 felmérés (közszféra- vagy tudásbázis-változat)",
+      "modules": [
+       "M-A2"
+      ],
+      "moduleText": "M-A2",
+      "gives": "érettség, adatvagyon, dokumentum-alkalmasság"
+     },
+     {
+      "n": 3,
+      "method": "MT02 közszféra-változat vagy MT05 tanulmány pályázathoz, beszerzéshez",
+      "modules": [
+       "M-A4",
+       "M-B1"
+      ],
+      "moduleText": "M-A4 vagy M-B1",
+      "gives": "közérték-alapú portfólió vagy döntési javaslat"
+     },
+     {
+      "n": 4,
+      "method": "MT11/F3–F5 és MT14/F1–F2 beszerzés-előkészítés",
+      "modules": [
+       "M-B5"
+      ],
+      "moduleText": "M-B5",
+      "gives": "gyártósemleges specifikáció, szuverenitási feltételek, kilépés"
+     },
+     {
+      "n": 5,
+      "method": "MT06 PoC-kapu",
+      "modules": [
+       "M-B3"
+      ],
+      "moduleText": "M-B3",
+      "gives": "bizonyítás valós adaton"
+     },
+     {
+      "n": 6,
+      "method": "MT08 alkalmazói csomag és MT10 DPIA",
+      "modules": [
+       "M-C2",
+       "M-C3"
+      ],
+      "moduleText": "M-C2, M-C3",
+      "gives": "FRIA, átláthatóság, DPIA"
+     },
+     {
+      "n": 7,
+      "method": "MT01, MT06 és MT04 a tudásbázisra",
+      "modules": [
+       "M-D4"
+      ],
+      "moduleText": "M-D4",
+      "gives": "RAG-felmérés, RAG-PoC, bevezetési követelmények (kivitelezés partnerrel)"
+     },
+     {
+      "n": 8,
+      "method": "MT14 átvételi eval és élő monitorozás",
+      "modules": [
+       "M-E5",
+       "M-G2"
+      ],
+      "moduleText": "M-E5, M-G2",
+      "gives": "mért átvétel és működés"
+     }
+    ],
+    "notes": [
+     "Jogokat érintő döntést támogató esetnél legfeljebb A2 autonómia, korai előbesorolás az AI Act III. melléklete szerint."
+    ]
+   },
+   {
+    "id": "fejlesztoceg-a",
+    "name": "Fejlesztőcég – A irány: AI-jal fejlesztenek",
+    "segment": "fejlesztoceg",
+    "desc": "SDLC-központú út.",
+    "steps": [
+     {
+      "n": 1,
+      "method": "MT12/F1 indító workshop",
+      "modules": [
+       "M-A1"
+      ],
+      "moduleText": "M-A1 (fejlesztői változat)",
+      "gives": "önértékelés, adatbesorolás, első lépés"
+     },
+     {
+      "n": 2,
+      "method": "MT12/F2–F6 governance-csomag",
+      "modules": [
+       "M-E1"
+      ],
+      "moduleText": "M-E1",
+      "gives": "eszközstratégia, szabály, ügynökkeret, költségkontroll, pilot mérési kapuval"
+     },
+     {
+      "n": 3,
+      "method": "MT11/F7 közös modellkapu",
+      "modules": [
+       "M-D2"
+      ],
+      "moduleText": "M-D2",
+      "gives": "egy belépési pont, napló, költségkeret"
+     },
+     {
+      "n": 4,
+      "method": "MT14/F4–F5 ágenses tesztautomatizálás",
+      "modules": [
+       "M-E6"
+      ],
+      "moduleText": "M-E6",
+      "gives": "megbízható gépi kapu"
+     },
+     {
+      "n": 5,
+      "method": "MT12/F7 szoftvergyár-lépcső",
+      "modules": [
+       "M-E3"
+      ],
+      "moduleText": "M-E3",
+      "gives": "háttérügynök, majd gyár, ha a feltételek teljesülnek"
+     },
+     {
+      "n": 6,
+      "method": "MT07/F6 folyamatos irányítás",
+      "modules": [
+       "M-G1"
+      ],
+      "moduleText": "M-G1",
+      "gives": "negyedéves eszköz- és szabályfrissítés"
+     }
+    ],
+    "notes": [
+     "Végig: MT15 technikai és ágensképzések (M-F3)."
+    ]
+   },
+   {
+    "id": "fejlesztoceg-b",
+    "name": "Fejlesztőcég – B irány: AI kerül a termékbe",
+    "segment": "fejlesztoceg",
+    "desc": "Szolgáltatói út.",
+    "steps": [
+     {
+      "n": 1,
+      "method": "MT03 lehetőségfeltárás a saját rendszerből",
+      "modules": [
+       "M-E2"
+      ],
+      "moduleText": "M-E2",
+      "gives": "AI-bővítési javaslat az ügyfélnek"
+     },
+     {
+      "n": 2,
+      "method": "MT06 PoC-kapu",
+      "modules": [
+       "M-B3"
+      ],
+      "moduleText": "M-B3",
+      "gives": "bizonyítás az ügyfél adatán"
+     },
+     {
+      "n": 3,
+      "method": "MT08 szolgáltatói dosszié és MT10/F1 szabályozási térkép",
+      "modules": [
+       "M-C2",
+       "M-C6"
+      ],
+      "moduleText": "M-C2, M-C6",
+      "gives": "szolgáltatói kötelezettségek, NIS2, CRA, szerződés"
+     },
+     {
+      "n": 4,
+      "method": "MT09 ISO/IEC 42001",
+      "modules": [
+       "M-C4"
+      ],
+      "moduleText": "M-C4",
+      "gives": "bizonyíték a felelős működésről, versenyelőnyként"
+     },
+     {
+      "n": 5,
+      "method": "MT14 eval a CI/CD-ben",
+      "modules": [
+       "M-E5"
+      ],
+      "moduleText": "M-E5",
+      "gives": "mért minőség minden kiadásnál"
+     }
+    ],
+    "notes": [
+     "Az A és a B irány közös alapja: szuverenitás, adatbesorolás, szabályozási szerepek (MT12/F2–F3)."
+    ]
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "term": "AI Act",
+   "text": "Az Európai Unió mesterséges intelligenciáról szóló rendelete, szerep (szolgáltató, alkalmazó) és kockázati szint szerint ír elő kötelezettségeket."
+  },
+  {
+   "term": "AI-jártasság",
+   "text": "Az AI Act 4. cikke szerinti elvárás: aki AI-t használ vagy üzemeltet, rendelkezzen a szerepéhez illő tudással, a szervezet ezt képzéssel és nyilvántartással támogatja."
+  },
+  {
+   "term": "AIMS",
+   "text": "AI-irányítási rendszer (AI Management System) az ISO/IEC 42001 szabvány szerint: politika, szerepek, kockázatkezelés, kontrollok, audit."
+  },
+  {
+   "term": "Alkalmazhatósági nyilatkozat",
+   "text": "Az AIMS dokumentuma arról, mely kontrollokat alkalmazza a szervezet és miért."
+  },
+  {
+   "term": "AS-IS / TO-BE",
+   "text": "A jelenlegi és a tervezett (cél)állapot leírása, folyamatokra vagy egész működésre."
+  },
+  {
+   "term": "Autonómiaszint (A0–A4)",
+   "text": "Mennyit tehet az AI önállóan: A0 nincs AI-cselekvés, A1 javasol, A2 jóváhagyással végrehajt, A3 önállóan végrehajt emberi felügyelettel, A4 keretek között teljesen önálló."
+  },
+  {
+   "term": "Ágens (AI-ágens)",
+   "text": "Olyan AI-rendszer, amely nem csak válaszol, hanem eszközöket használva lépéseket is végrehajt (keres, ír, futtat, rendszert módosít) egy cél érdekében."
+  },
+  {
+   "term": "Ágensleltár",
+   "text": "Az ágensek nyilvántartása: emberi gazda, jogosultságok, naplózás, vészleállítás."
+  },
+  {
+   "term": "Árnyék-AI",
+   "text": "Engedély és felügyelet nélküli AI-használat, például magánfiókból, céges adattal."
+  },
+  {
+   "term": "Business case",
+   "text": "Számszerű üzleti indoklás: költség (TCO), haszon, megtérülés, kockázatok és feltételezések."
+  },
+  {
+   "term": "CoE (kiválósági központ)",
+   "text": "Központi szakértői egység, amely módszert, platformot és támogatást ad a szervezet AI-kezdeményezéseinek."
+  },
+  {
+   "term": "DPIA",
+   "text": "Adatvédelmi hatásvizsgálat a GDPR szerint, magas kockázatú adatkezelés előtt."
+  },
+  {
+   "term": "Ember a hurokban",
+   "text": "Az a működési elv, hogy a kritikus döntéseknél egy ember jóváhagy, felügyel vagy beavatkozhat."
+  },
+  {
+   "term": "Esetkártya",
+   "text": "Egy felhasználási eset egy lapon: probléma, értéklogika, megoldásminta, autonómia, adatkészség, kockázat, értékfelelős."
+  },
+  {
+   "term": "Eval",
+   "text": "Az AI-rendszer minőségének mérése tesztkészlettel és értékelési szempontokkal, élesítés előtt és után."
+  },
+  {
+   "term": "Értéklogika, értékfelelős",
+   "text": "Kiinduló érték → célérték → haszon → továbblépési feltétel, az értékfelelős az az üzleti vezető, aki az eredményért felel."
+  },
+  {
+   "term": "Fáziskapu, go/no-go kapu",
+   "text": "Előre rögzített döntési pont, ahol a projekt a feltételek alapján továbbmegy, módosul vagy leáll."
+  },
+  {
+   "term": "FinOps (for AI)",
+   "text": "Az AI-költségek mérése, elosztása és optimalizálása: használatmérés, díjmodell, keret, riport, felelős."
+  },
+  {
+   "term": "FRIA",
+   "text": "Alapjogi hatásvizsgálat az AI Act 27. cikke szerint, bizonyos alkalmazóknak nagy kockázatú rendszer használata előtt."
+  },
+  {
+   "term": "Guardrail",
+   "text": "Védőkorlát a modell bemenetén vagy kimenetén (például személyes adat maszkolása, tiltott tartalom szűrése)."
+  },
+  {
+   "term": "Háttérügynök",
+   "text": "Kódoló ügynök, amely egy jól leírt feladatból önállóan dolgozik, és a végén emberi átnézésre kész változtatást ad."
+  },
+  {
+   "term": "ICE-pontozás",
+   "text": "Gyors priorizálás három szempont szorzatával: hatás (Impact), bizonyosság (Confidence), egyszerűség (Ease)."
+  },
+  {
+   "term": "Kezelt függőség",
+   "text": "A szuverenitás gyakorlati értelme: a szolgáltatói függés három kockázatát (ár, elérhetőség, adat) több modellel, egy belépési ponttal és kilépési tervvel kezeljük."
+  },
+  {
+   "term": "Kódoló ügynök (coding agent)",
+   "text": "Ágens, amely kódot ír, futtat és javít a fejlesztő környezetében."
+  },
+  {
+   "term": "LLM",
+   "text": "Nagy nyelvi modell, szöveget értelmez és állít elő."
+  },
+  {
+   "term": "LLM-bíró",
+   "text": "Olyan mérési módszer, amelyben egy nyelvi modell értékeli egy másik rendszer válaszait előre megadott szempontok szerint."
+  },
+  {
+   "term": "LLMOps",
+   "text": "Az élő, nyelvi modellre épülő rendszer üzemeltetése: minőség- és költségmonitorozás, frissítés, incidenskezelés."
+  },
+  {
+   "term": "MCP",
+   "text": "Nyílt protokoll, amelyen az AI-alkalmazások és ágensek külső eszközökhöz és adatforrásokhoz kapcsolódnak."
+  },
+  {
+   "term": "MI-nyilvántartás",
+   "text": "A szervezet AI-rendszereinek leltára: cél, szolgáltató, adat, szerep, kockázati szint, felelős."
+  },
+  {
+   "term": "Modellkapu (AI-gateway)",
+   "text": "Egy belépési pont minden AI-hívónak: kulcsok, útválasztás adatérzékenység szerint, guardrailek, napló, költségkeret, cserélhető modellek."
+  },
+  {
+   "term": "MoSCoW",
+   "text": "Igények rangsorolása: Must (kötelező), Should (fontos), Could (jó, ha van), Won't (most nem)."
+  },
+  {
+   "term": "NPV",
+   "text": "Nettó jelenérték: a jövőbeli pénzáramok mai értéken, a beruházás megtérülésének mérőszáma."
+  },
+  {
+   "term": "PoC, pilot",
+   "text": "PoC: kis kísérlet arra, hogy a megoldás egyáltalán működik-e valós adaton. Pilot: korlátozott éles használat valódi felhasználókkal."
+  },
+  {
+   "term": "Prompt injection",
+   "text": "Támadás, amelyben a modellnek adott tartalom (például egy dokumentum vagy weboldal) rejtett utasítással téríti el a rendszert."
+  },
+  {
+   "term": "RACI",
+   "text": "Felelősségi mátrix: ki végzi (Responsible), ki felel érte (Accountable), kit kell bevonni (Consulted), kit kell tájékoztatni (Informed)."
+  },
+  {
+   "term": "RAG",
+   "text": "Keresésre épülő válaszadás: a modell a szervezet saját dokumentumaiból keresi ki a releváns részeket, és azokra támaszkodva válaszol."
+  },
+  {
+   "term": "Red teaming",
+   "text": "Szervezett támadó szemléletű tesztelés: a rendszer gyenge pontjainak szándékos keresése élesítés előtt."
+  },
+  {
+   "term": "Sandbox",
+   "text": "Elszigetelt futtatókörnyezet, amelyben az ágens csak a kijelölt erőforrásokhoz fér hozzá."
+  },
+  {
+   "term": "SDLC, AI-natív SDLC",
+   "text": "Szoftverfejlesztési életciklus (követelmény, tervezés, kód, teszt, kiadás, üzemeltetés), AI-natív, ha ügynökök végzik a munka jelentős részét emberi felügyelettel."
+  },
+  {
+   "term": "Szoftvergyár",
+   "text": "Előre leírt lépéssor, amelyen ügynöki és gépi lépések váltakoznak, eldobható környezetben, párhuzamosan, a kimenetet gépi kapu és ember ellenőrzi."
+  },
+  {
+   "term": "Szuverenitási mátrix",
+   "text": "Adatkategória × megvalósítási út táblázat GO / feltételes / NO-GO értékekkel."
+  },
+  {
+   "term": "TCO",
+   "text": "Teljes birtoklási költség: a licencen túl az integráció, az adat-előkészítés, az üzemeltetés, az irányítás, az emberi felügyelet és a képzés költsége."
+  },
+  {
+   "term": "Tesztkészlet (arany készlet)",
+   "text": "Előre összeállított, szakértő által ellenőrzött kérdés–válasz vagy bemenet–kimenet párok a minőség méréséhez."
+  },
+  {
+   "term": "UAT",
+   "text": "Felhasználói elfogadási teszt: a megrendelő kulcsfelhasználói ellenőrzik, hogy a rendszer megfelel-e az átvételi kritériumoknak."
+  }
+ ]
+}
