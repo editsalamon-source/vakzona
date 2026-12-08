@@ -248,7 +248,8 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .diagramScroll { position: relative; overflow-x: auto; margin: 0 -8px; padding: 0 8px; }
 .diagram { display: block; width: 100%; min-width: 760px; height: auto; }
 .rowLabels text { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; fill: var(--faint); }
-.groupLabels text { font-size: 10px; font-weight: 600; fill: var(--muted); text-anchor: middle; }
+.groupLabels text { font-size: 10px; font-weight: 600; fill: #475569; text-anchor: middle; }
+.groupLine { fill: none; stroke: #cbd5e1; stroke-width: 1; }
 .edge { fill: none; stroke: #e2e8f0; stroke-width: .8; }
 .edgeOn { fill: none; stroke: var(--accent); stroke-width: 1.6; }
 .node { cursor: pointer; outline: none; }
@@ -270,6 +271,8 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .nodeSel rect { fill: var(--accent); stroke: var(--accent-dark); stroke-width: 2.5; transform: scale(1.18); }
 .nodeSel text { fill: #fff; }
 .nodeDim rect { fill: #f8fafc; stroke: #e2e8f0; }
+.nodeLabels text { font-size: 11px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none; }
+.nodeLabels .nodeLabelSel { fill: var(--accent-dark); font-weight: 700; }
 .nodeDim text { fill: #cbd5e1; }
 
 .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
