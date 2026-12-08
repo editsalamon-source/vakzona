@@ -41,6 +41,63 @@ function ViewSwitch({ view, onChange }) {
   );
 }
 
+// Blokkok az áttekinthetőségért: elöl a módszertanok (MTnn) az azonosítójuk sorrendjében,
+// majd a zero to hero ismertetők, a többi MI-, IT- és üzleti tanfolyam, végül a tudományos tanfolyamok.
+const mtNumber = (c) => Number(/^MT(\d+)/.exec(c.title)?.[1]);
+const BLOCKS = [
+  {
+    id: "modszertanok",
+    title: "Módszertanok",
+    lead: "A módszertani keretrendszer tanfolyamai az azonosítójuk sorrendjében, a felméréstől a stratégián és a projektvezetésen át a megfelelésig.",
+    match: (c) => !Number.isNaN(mtNumber(c)),
+    sort: (a, b) => mtNumber(a) - mtNumber(b),
+  },
+  {
+    id: "zero-to-hero",
+    title: "Zero to hero",
+    lead: "Egy-egy szabályozás vagy ajánlás lényege egyetlen rövid videóban, szabadon hozzáférhetően.",
+    match: (c) => /zero to hero/i.test(c.title),
+  },
+  {
+    id: "mi-it-uzlet",
+    title: "MI, technológia és üzlet",
+    lead: "Önálló tanfolyamok az MI működéséről és történetéről, az ágensekről, az adatvédelemről, a fejlesztésről és a tesztelésről.",
+    match: (c) => c.category?.slug !== "tudomany",
+  },
+  {
+    id: "tudomany",
+    title: "Tudomány",
+    lead: "Ismeretterjesztő tanfolyamok tudományos témákban.",
+    match: () => true,
+  },
+];
+
+// a tanfolyamokat blokkokba osztja (mindegyik az első illeszkedő blokkba kerül), az üres blokk kimarad
+function groupBlocks(list) {
+  const rest = [...list];
+  return BLOCKS.map((b) => {
+    const items = rest.filter(b.match);
+    items.forEach((c) => rest.splice(rest.indexOf(c), 1));
+    return { ...b, items: b.sort ? items.sort(b.sort) : items };
+  }).filter((b) => b.items.length);
+}
+
+function CourseList({ items, view }) {
+  return view === "kartyak" ? (
+    <div className={CSS.cards}>
+      {items.map((c) => (
+        <CourseCard key={c.slug} course={c} />
+      ))}
+    </div>
+  ) : (
+    <div className={CSS.tiles}>
+      {items.map((c) => (
+        <CourseTile key={c.slug} course={c} />
+      ))}
+    </div>
+  );
+}
+
 function Academy({ category = null }) {
   const [view, setViewState] = useState(readView);
   const setView = (v) => {
@@ -51,6 +108,7 @@ function Academy({ category = null }) {
   const inCategory = category ? courses.filter((c) => c.category?.slug === category.slug) : courses;
   const { selected, shown } = useTagFilter(inCategory);
   const lead = category ? categories.find((k) => k.slug === category.slug)?.lead : AKADEMIA.description;
+  const blocks = groupBlocks(shown);
   const lessons = inCategory.reduce((n, c) => n + c.lessons.length, 0);
   const seconds = inCategory.reduce((n, c) => n + c.seconds, 0);
 
@@ -77,21 +135,31 @@ function Academy({ category = null }) {
       {shown.length > 0 ? (
         <>
           <div className={CSS.viewBar}>
-            <span className="meta">{shown.length} tanfolyam</span>
+            {blocks.length > 1 ? (
+              <nav className={CSS.blockNav} aria-label="Blokkok">
+                {blocks.map((b) => (
+                  <a key={b.id} href={`#${b.id}`}>{b.title} <span>{b.items.length}</span></a>
+                ))}
+              </nav>
+            ) : (
+              <span className="meta">{shown.length} tanfolyam</span>
+            )}
             <ViewSwitch view={view} onChange={setView} />
           </div>
-          {view === "kartyak" ? (
-            <div className={CSS.cards}>
-              {shown.map((c) => (
-                <CourseCard key={c.slug} course={c} />
-              ))}
-            </div>
+          {blocks.length > 1 ? (
+            blocks.map((b) => (
+              <section key={b.id} id={b.id} className={CSS.block} aria-labelledby={`blokk-${b.id}`}>
+                <header className={CSS.blockHead}>
+                  <h2 id={`blokk-${b.id}`} className={CSS.blockTitle}>
+                    {b.title} <span className={CSS.blockCount}>{b.items.length}</span>
+                  </h2>
+                  <p className={CSS.blockLead}>{b.lead}</p>
+                </header>
+                <CourseList items={b.items} view={view} />
+              </section>
+            ))
           ) : (
-            <div className={CSS.tiles}>
-              {shown.map((c) => (
-                <CourseTile key={c.slug} course={c} />
-              ))}
-            </div>
+            <CourseList items={blocks[0].items} view={view} />
           )}
         </>
       ) : (
