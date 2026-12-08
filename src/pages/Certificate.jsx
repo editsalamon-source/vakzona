@@ -32,7 +32,7 @@ const Sheet = forwardRef(function Sheet({ course, name, date }, ref) {
         {course.logo && (
           <div className={CSS.courseLogo}>
             <img src={course.logo} alt="" />
-            {course.logoText && <span>{course.logoText}</span>}
+            {course.logoText && <span lang="hu">{course.logoText}</span>}
           </div>
         )}
       </div>

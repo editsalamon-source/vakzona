@@ -21,6 +21,7 @@
 }
 .input:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: #fff; }
 .form :global(.btn:disabled) { opacity: .5; cursor: default; transform: none; box-shadow: none; background: var(--ink); }
+.form :global(.btnGhost:disabled) { background: transparent; }
 .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
 .input[readonly] { background: #fff; border-style: dashed; color: var(--ink); cursor: default; }
 .input[readonly]:focus { outline: none; }
@@ -100,15 +101,17 @@
 .courseLogo {
   position: relative;
   display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 16px 18px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 18px 20px;
   border: 1px solid rgba(255, 255, 255, .14);
   border-radius: 18px;
   background: rgba(255, 255, 255, .04);
 }
-.courseLogo img { width: 58px; height: 58px; flex: none; }
-.courseLogo span { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.courseLogo img { width: 52px; height: 52px; flex: none; }
+/* a logó alatt teljes szélességben, hogy a hosszú szó (pl. „projektmenedzsment”) is kiférjen */
+.courseLogo span { max-width: 100%; font-size: 20px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
 
 .content { position: relative; display: flex; flex-direction: column; padding: 64px 72px 48px; }
 .content::after {
