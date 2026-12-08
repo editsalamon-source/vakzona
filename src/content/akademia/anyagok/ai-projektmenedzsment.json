@@ -1,0 +1,74 @@
+{
+  "11": [
+    {
+      "felirat": "MT06-S01 AI-projekt alapító okirat: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S01 AI-projekt alapító okirat: kitöltött példa (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S02 Fáziskapu-ellenőrzőlista: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "MT06-S02 Fáziskapu-ellenőrzőlista: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "MT06-S03 Kapujegyzőkönyv: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S03 Kapujegyzőkönyv: kitöltött példa (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S04 AI-kockázatnapló: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "MT06-S04 AI-kockázatnapló: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "MT06-S05 Változásnapló: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "MT06-S05 Változásnapló: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "19": [
+    {
+      "felirat": "MT06-S06 PoC-charta és sikerkritérium-lap: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S06 PoC-charta és sikerkritérium-lap: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "24": [
+    {
+      "felirat": "MT06-S07 Modellátvételi és üzembe állítási átadólap: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "MT06-S07 Modellátvételi és üzembe állítási átadólap: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "01": [
+    {
+      "felirat": "Sablonkészlet: mind a 7 sablon egy csomagban (ZIP, Word és Excel)",
+      "tipus": "ZIP"
+    },
+    {
+      "felirat": "Mind a 7 kitöltött példa egy csomagban (ZIP)",
+      "tipus": "ZIP"
+    }
+  ]
+}
