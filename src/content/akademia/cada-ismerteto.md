@@ -1,6 +1,6 @@
 ---
-cím: A CADA tíz percben
-alcím: Az EU felhőszolgáltatásokról és MI-fejlesztésről szóló rendeletjavaslata (COM(2026) 502), közérthetően
+cím: CADA – zero to hero
+alcím: Az EU felhőszolgáltatásokról és MI-fejlesztésről szóló rendeletjavaslata (COM(2026) 502) nulláról, tíz percben: mi ez, mit akar, kit érint, és mi következik?
 dátum: 2026-11-15
 kategória: Szabályzat
 címkék: Jog és adatvédelem, Alapok
@@ -10,7 +10,7 @@ bemutató: https://vimeo.com/1247055477
 logó: logo.svg
 logó felirat: CADA: felhő és MI
 modul: Ismertető
-lecke: 01 | A CADA tíz percben | 10:41
+lecke: 01 | CADA nulláról a megértésig | 10:41
 ---
 Mi az a CADA, és miért érdemes tudni róla akkor is, ha nem vagyunk jogászok? Ez a tízperces videó közérthetően bemutatja az Európai Bizottság felhőszolgáltatásokról és mesterséges intelligencia fejlesztéséről szóló rendeletjavaslatát (angolul Cloud and AI Development Act, COM(2026) 502). Fontos: a CADA még javaslat, nem hatályos jog, a szövege az elfogadásig változhat. A videó a 2026. novemberi állapotot tükrözi. A tanfolyam szabadon, belépés és regisztráció nélkül nézhető.
 
