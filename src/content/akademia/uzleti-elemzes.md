@@ -1,5 +1,5 @@
 ---
-cím: MT04 – Üzleti elemzés AI-projektekhez
+cím: Üzleti elemzés a gyakorlatban
 alcím: Az igény felmérésétől a követelményeken át a bevezetésig és az értékelésig, egy végigvitt esettanulmánnyal
 dátum: 2026-11-27
 kategória: Üzlet
