@@ -312,3 +312,26 @@ button.lessonBtn { cursor: pointer; }
   display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; vertical-align: 1px;
   background: var(--accent-soft); color: var(--accent-dark); font-size: .68rem; font-weight: 700; letter-spacing: .04em;
 }
+
+/* a módszertan építőelemei (É-kódok) a tanfolyamban, a Módszertan oldal szürke azonosító-címkéjével (2026-12-09) */
+.blocks { margin-top: 40px; }
+.blocks h3 { margin: 0 0 16px; font-size: 1.15rem; }
+.blockList { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.blockList > li { margin: 0; }
+.block { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: start; }
+.blockChip {
+  justify-self: start;
+  display: inline-flex; align-items: center;
+  padding: 3px 10px; border-radius: 999px;
+  border: 1px solid var(--line); background: #f1f5f9; color: #334155;
+  font-size: .74rem; font-weight: 700; line-height: 1.5; white-space: nowrap;
+}
+.blockName { display: block; font-size: .98rem; line-height: 1.4; color: var(--ink); }
+.blockLessons { list-style: none; margin: 4px 0 0; padding: 0; }
+.blockLessons li { margin: 2px 0; }
+.blockLesson {
+  padding: 0; border: 0; background: none; cursor: pointer; text-align: left;
+  font: inherit; font-size: .9rem; color: #475569;
+}
+.blockLesson:hover { color: var(--accent-dark, #c2410c); text-decoration: underline; }
+.blockNo { font-weight: 700; color: var(--accent-dark, #c2410c); font-variant-numeric: tabular-nums; }

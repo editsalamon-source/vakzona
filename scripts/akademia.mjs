@@ -36,6 +36,18 @@ const out = join(root, "public", "akademia", slug);
 
 const content = JSON.parse(readFileSync(join(src, "tartalom.json"), "utf8"));
 const lessons = content.leckek || {};
+// módszertani tanfolyamnál az építőelemek (É-kódok) és leckéik, csak belépés után látszik (2026-12-09):
+// Akadémia/<url-azonosító>/epitoelemek.json = { modszertan, epitoelemek: [{ id, nev, leckek: [lecke-azonosító] }] }
+const elemFile = join(src, "epitoelemek.json");
+if (existsSync(elemFile)) {
+  const elems = JSON.parse(readFileSync(elemFile, "utf8"));
+  const bad = elems.epitoelemek.flatMap((e) => e.leckek.filter((l) => !lessons[l]).map((l) => `${e.id}→${l}`));
+  if (bad.length) {
+    console.error(`epitoelemek.json: nem létező lecke: ${bad.join(", ")}`);
+    process.exit(1);
+  }
+  content.epitoelemek = elems.epitoelemek;
+}
 
 // a nyilvános leírás (src/content/akademia/<url-azonosító>.md) leckéi és a védett tartalom egyezzen
 const ids = [...readFileSync(md, "utf8").matchAll(/^lecke:\s*([^|\r\n]+)/gim)].map((m) => m[1].trim());
@@ -68,15 +80,30 @@ if (free) {
   process.exit(0);
 }
 
-const salt = crypto.getRandomValues(new Uint8Array(16));
+// Ha már van titkosított tartalom, a sóját használjuk újra (2026-12-09): így a jelszóból ugyanaz a kulcs lesz,
+// a Supabase `kulcsok` táblájában lévő kulcs érvényes marad, nem kell új SQL. Előbb ellenőrizzük, hogy a jelszó
+// megnyitja-e a régi fájlt. Új jelszóhoz (és így új sóhoz, új kulcs-SQL-lel): --uj-jelszo.
+const oldFile = join(out, "tartalom.enc");
+const newPassword = process.argv.includes("--uj-jelszo");
+const reuse = !newPassword && existsSync(oldFile);
+const old = reuse ? readFileSync(oldFile) : null;
+const salt = reuse ? new Uint8Array(old.subarray(4, 20)) : crypto.getRandomValues(new Uint8Array(16));
 const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password.trim()), "PBKDF2", false, ["deriveKey"]);
 const key = await crypto.subtle.deriveKey(
   { name: "PBKDF2", salt, iterations: 250000, hash: "SHA-256" },
   base,
   { name: "AES-GCM", length: 256 },
   false,
-  ["encrypt"]
+  ["encrypt", "decrypt"]
 );
+if (reuse) {
+  try {
+    await crypto.subtle.decrypt({ name: "AES-GCM", iv: old.subarray(20, 32) }, key, old.subarray(32));
+  } catch {
+    console.error(`A jelszó nem nyitja meg a meglévő public/akademia/${slug}/tartalom.enc fájlt. Ha új jelszót akarsz, futtasd --uj-jelszo kapcsolóval (utána a kulcs SQL-je is kell).`);
+    process.exit(1);
+  }
+}
 
 async function seal(data, file) {
   const iv = crypto.getRandomValues(new Uint8Array(12));

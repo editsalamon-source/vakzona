@@ -436,6 +436,36 @@ function CourseLanding({ course, access, account = {} }) {
 
 const marked = new Marked();
 
+// A módszertan építőelemei (É-kódok) és hogy melyik leckében vannak; csak belépés után (a védett tartalomból).
+function BuildingBlocks({ items, lessons, onPick }) {
+  if (!items?.length) return null;
+  const byId = Object.fromEntries(lessons.map((l) => [l.id, l]));
+  return (
+    <div className={CSS.blocks}>
+      <h3>A módszertan építőelemei a tanfolyamban</h3>
+      <ul className={CSS.blockList}>
+        {items.map((e) => (
+          <li key={e.id} className={CSS.block}>
+            <span className={CSS.blockChip}>{e.id}</span>
+            <div>
+              <strong className={CSS.blockName}>{e.nev}</strong>
+              <ul className={CSS.blockLessons}>
+                {e.leckek.filter((id) => byId[id]).map((id) => (
+                  <li key={id}>
+                    <button type="button" className={CSS.blockLesson} onClick={() => onPick(id)}>
+                      <span className={CSS.blockNo}>{id.replace(/-plusz/g, "+")}</span> {byId[id].title}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function Downloads({ items, access }) {
   const [state, setState] = useState({});
   if (!items?.length) return null;
@@ -612,6 +642,7 @@ function Classroom({ course, access }) {
           <section className={`${ArticleCSS.body} ${CSS.about}`}>
             <h2 className={CSS.sectionTitle}>A tanfolyamról</h2>
             <div dangerouslySetInnerHTML={{ __html: course.introHtml + course.html }} />
+            <BuildingBlocks items={access.content.epitoelemek} lessons={course.lessons} onPick={pick} />
           </section>
           <CourseNotice compact />
         </div>
