@@ -4,7 +4,9 @@ import { Marked } from "marked";
 import { getCourse, AKADEMIA, formatLength } from "../data/akademia";
 import { useCourseContent } from "../utils/tanfolyam";
 import { useProgress } from "../utils/haladas";
-import { FIOK, useAccount, useIsAdmin } from "../utils/fiok";
+import { FIOK, contentKey, useAccess, useAccount, useIsAdmin } from "../utils/fiok";
+import { fetchSealed, importKey, open as openSealed, toB64 } from "../utils/titkositas";
+import { MODSZERTAN_ID } from "../data/modszertanNezetek";
 import Arrow from "../components/Arrow";
 import { KAPCSOLAT_EMAIL } from "../data/kapcsolat";
 import VideoPlayer from "../components/VideoPlayer";
@@ -436,10 +438,36 @@ function CourseLanding({ course, access, account = {} }) {
 
 const marked = new Marked();
 
-// A módszertan építőelemei (É-kódok) és hogy melyik leckében vannak; csak belépés után (a védett tartalomból).
-function BuildingBlocks({ items, lessons, onPick }) {
+// A módszertan építőelemei (É-kódok) és hogy melyik leckében vannak. Csak a módszertani („MTnn – …”) tanfolyamoknál,
+// és csak annak, akinek a Módszertan oldalhoz is van hozzáférése: a lista a Módszertan kulcsával van titkosítva
+// (public/akademia/<url-azonosító>/epitoelemek.enc, scripts/epitoelemek.mjs), a kulcsot a Supabase csak neki adja ki.
+function useBuildingBlocks(course) {
+  const methodical = /^MT\d\d\s/.test(course.title);
+  const allowed = useAccess(MODSZERTAN_ID);
+  const [items, setItems] = useState(null);
+  useEffect(() => {
+    setItems(null);
+    if (!methodical || !allowed) return;
+    let live = true;
+    (async () => {
+      const granted = await contentKey(MODSZERTAN_ID);
+      if (!granted) return;
+      const sealed = await fetchSealed(`/akademia/${course.slug}/epitoelemek.enc`);
+      if (granted.so !== toB64(sealed.salt)) return;
+      const buf = await openSealed(await importKey(granted.kulcs), sealed);
+      if (buf && live) setItems(JSON.parse(new TextDecoder().decode(buf)));
+    })().catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [methodical, allowed, course.slug]);
+  return items;
+}
+
+function BuildingBlocks({ course, onPick }) {
+  const items = useBuildingBlocks(course);
   if (!items?.length) return null;
-  const byId = Object.fromEntries(lessons.map((l) => [l.id, l]));
+  const byId = Object.fromEntries(course.lessons.map((l) => [l.id, l]));
   return (
     <div className={CSS.blocks}>
       <h3>A módszertan építőelemei a tanfolyamban</h3>
@@ -642,7 +670,7 @@ function Classroom({ course, access }) {
           <section className={`${ArticleCSS.body} ${CSS.about}`}>
             <h2 className={CSS.sectionTitle}>A tanfolyamról</h2>
             <div dangerouslySetInnerHTML={{ __html: course.introHtml + course.html }} />
-            <BuildingBlocks items={access.content.epitoelemek} lessons={course.lessons} onPick={pick} />
+            <BuildingBlocks course={course} onPick={pick} />
           </section>
           <CourseNotice compact />
         </div>

@@ -36,18 +36,9 @@ const out = join(root, "public", "akademia", slug);
 
 const content = JSON.parse(readFileSync(join(src, "tartalom.json"), "utf8"));
 const lessons = content.leckek || {};
-// módszertani tanfolyamnál az építőelemek (É-kódok) és leckéik, csak belépés után látszik (2026-12-09):
-// Akadémia/<url-azonosító>/epitoelemek.json = { modszertan, epitoelemek: [{ id, nev, leckek: [lecke-azonosító] }] }
-const elemFile = join(src, "epitoelemek.json");
-if (existsSync(elemFile)) {
-  const elems = JSON.parse(readFileSync(elemFile, "utf8"));
-  const bad = elems.epitoelemek.flatMap((e) => e.leckek.filter((l) => !lessons[l]).map((l) => `${e.id}→${l}`));
-  if (bad.length) {
-    console.error(`epitoelemek.json: nem létező lecke: ${bad.join(", ")}`);
-    process.exit(1);
-  }
-  content.epitoelemek = elems.epitoelemek;
-}
+// a módszertani tanfolyamok építőelem-listája NEM kerül ide, hanem külön, a Módszertan oldal kulcsával
+// titkosítva (scripts/epitoelemek.mjs), hogy csak Módszertan-jogosultsággal lehessen megnyitni (2026-12-09)
+delete content.epitoelemek;
 
 // a nyilvános leírás (src/content/akademia/<url-azonosító>.md) leckéi és a védett tartalom egyezzen
 const ids = [...readFileSync(md, "utf8").matchAll(/^lecke:\s*([^|\r\n]+)/gim)].map((m) => m[1].trim());
