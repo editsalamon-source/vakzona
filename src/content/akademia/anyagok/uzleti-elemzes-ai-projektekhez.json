@@ -1,0 +1,310 @@
+{
+  "0.1": [
+    {
+      "felirat": "Az MT04 módszertan részletes leírása (PDF, 47 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Sablonkészlet: mind a 25 sablon egy csomagban (ZIP, Word és Excel)",
+      "tipus": "ZIP"
+    },
+    {
+      "felirat": "Mind a 25 kitöltött példa egy csomagban, Kővölgy esetére (ZIP)",
+      "tipus": "ZIP"
+    }
+  ],
+  "1.4": [
+    {
+      "felirat": "AI-25 Szerep- és felelősségi térkép (RACI AI-szerepekkel): sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-25 Szerep- és felelősségi térkép (RACI AI-szerepekkel): kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "2.3": [
+    {
+      "felirat": "AI-20 Problémameghatározás ideális kimenettel: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-20 Problémameghatározás ideális kimenettel: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "2.4": [
+    {
+      "felirat": "AI-01 AI-alkalmassági szűrő: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-01 AI-alkalmassági szűrő: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "2.5": [
+    {
+      "felirat": "AI-02 AI-problémakeret-vászon: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-02 AI-problémakeret-vászon: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "3.3": [
+    {
+      "felirat": "AI-03 Mérőszám-lánc: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-03 Mérőszám-lánc: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "3.4": [
+    {
+      "felirat": "AI-04 Alapvonal-jegyzőkönyv: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-04 Alapvonal-jegyzőkönyv: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "3.5": [
+    {
+      "felirat": "AI-05 Hibatípus-költség mátrix: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-05 Hibatípus-költség mátrix: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "4.3a": [
+    {
+      "felirat": "AI-06 Adatkövetelmény-specifikáció: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-06 Adatkövetelmény-specifikáció: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "4.3b": [
+    {
+      "felirat": "AI-06 Adatkövetelmény-specifikáció: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-06 Adatkövetelmény-specifikáció: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "4.4": [
+    {
+      "felirat": "AI-08 Címkézési útmutató és egyetértés-mérő lap: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-08 Címkézési útmutató és egyetértés-mérő lap: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "4.5": [
+    {
+      "felirat": "AI-07 Adatlap: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-07 Adatlap: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "5.1": [
+    {
+      "felirat": "AI-21 AI-követelményspecifikáció (teljes szerkezet): sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-21 AI-követelményspecifikáció (teljes szerkezet): kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "5.2": [
+    {
+      "felirat": "AI-22 User story és használati eset valószínűségi elfogadási kritériummal: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-22 User story és használati eset valószínűségi elfogadási kritériummal: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "5.3": [
+    {
+      "felirat": "AI-09 AI-NFR ellenőrzőlista: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-09 AI-NFR ellenőrzőlista: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-21 AI-követelményspecifikáció (teljes szerkezet): sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-21 AI-követelményspecifikáció (teljes szerkezet): kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "5.4": [
+    {
+      "felirat": "AI-05 Hibatípus-költség mátrix: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-05 Hibatípus-költség mátrix: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "5.5": [
+    {
+      "felirat": "AI-10 Emberi felügyeleti és eszkalációs terv: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-10 Emberi felügyeleti és eszkalációs terv: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "5.6": [
+    {
+      "felirat": "AI-11 Átláthatósági és tájékoztatási követelmények: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-11 Átláthatósági és tájékoztatási követelmények: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "6.4": [
+    {
+      "felirat": "AI-12 Metrika- és küszöbmátrix: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-12 Metrika- és küszöbmátrix: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "7.1": [
+    {
+      "felirat": "AI-14 AI-UAT terv és go-no-go ellenőrzőlista: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-14 AI-UAT terv és go-no-go ellenőrzőlista: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "7.2": [
+    {
+      "felirat": "AI-13 Eval-terv és tesztkészlet-specifikáció: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-13 Eval-terv és tesztkészlet-specifikáció: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "7.5": [
+    {
+      "felirat": "AI-14 AI-UAT terv és go-no-go ellenőrzőlista: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-14 AI-UAT terv és go-no-go ellenőrzőlista: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-19 Rendszerkártya átvételi melléklet: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-19 Rendszerkártya átvételi melléklet: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "8.2": [
+    {
+      "felirat": "AI-16 Ágens eszköz- és jogosultsági lap: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-16 Ágens eszköz- és jogosultsági lap: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "8.3": [
+    {
+      "felirat": "AI-15 Ágens-viselkedési specifikáció: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-15 Ágens-viselkedési specifikáció: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "9.1": [
+    {
+      "felirat": "AI-25 Szerep- és felelősségi térkép (RACI AI-szerepekkel): sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-25 Szerep- és felelősségi térkép (RACI AI-szerepekkel): kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "9.2": [
+    {
+      "felirat": "AI-18 AI-változáskérelem és hatáselemzés: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-18 AI-változáskérelem és hatáselemzés: kitöltött példa (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-23 Nyomonkövethetőségi mátrix AI-oszlopokkal: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-23 Nyomonkövethetőségi mátrix AI-oszlopokkal: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "9.3": [
+    {
+      "felirat": "AI-17 Működési követelmények és újraértékelési triggerek: sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "AI-17 Működési követelmények és újraértékelési triggerek: kitöltött példa (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "9.4": [
+    {
+      "felirat": "AI-24 Utóértékelés AI-rendszeren: sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "AI-24 Utóértékelés AI-rendszeren: kitöltött példa (Word)",
+      "tipus": "Word"
+    }
+  ]
+}

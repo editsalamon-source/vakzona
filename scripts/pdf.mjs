@@ -113,7 +113,10 @@ const doc = {
   highlight: meta["kiemelés"] || "",
   highlightText: meta["kiemelés szöveg"] || "",
   stats: meta.stats || [],
-  url: `${SITE}/elemzesek/${slug}`,
+  // nem elemzésből készülő PDF-nél (pl. tanfolyami anyag) a fejlécben `url:` (út a vakzona.com után) és `kolofon:` adható
+  url: meta["url"] ? `${SITE}${meta["url"]}` : `${SITE}/elemzesek/${slug}`,
+  kind: meta["típus"] || "Elemzés", // a borító és a hátlap felirata (pl. „Módszertani leírás”)
+  colophon: meta["kolofon"] || `Ez a dokumentum a ${SITE} oldalon megjelent elemzés letölthető változata. A forrásokra mutató linkek a PDF-ben is kattinthatók.`,
 };
 
 // ---------- a törzs szétbontása: összefoglaló, bevezető, fejezetek ----------
@@ -171,6 +174,12 @@ chapters.forEach((c) => {
   // az „Alapok” nyitó fejezet számozatlan, így a szövegbeli „N. fejezet” hivatkozások stimmelnek
   c.unnumbered = /^(Alapok|(Részletes )?összefoglaló)/i.test(c.title);
   c.label = c.appendix ? "Melléklet" : c.unnumbered ? "—" : String(++n).padStart(2, "0");
+  // `fejezetszám: saját` a fejlécben: a „## 1A. Cím” alakú címsor saját számát használja (a szövegbeli hivatkozásokhoz)
+  const own = meta["fejezetszám"] === "saját" && !c.appendix && c.title.match(/^(\d+[A-Z]?)\.\s+(.+)$/);
+  if (own) {
+    c.label = own[1].padStart(2, "0");
+    c.title = own[2];
+  }
   c.html = renderTokens(c.tokens);
 });
 
@@ -255,10 +264,10 @@ const cover = `
   <div class="coverArt">${constellation({ size: 1040, count: 190, seed: 29 })}</div>
   <header class="coverTop">
     <a class="brand" href="https://${SITE}">${logo(30, "#fff")}<span>Vakzóna</span></a>
-    <span class="pill">Elemzés${doc.topic ? ` <i></i> ${esc(doc.topic)}` : ""}</span>
+    <span class="pill">${esc(doc.kind)}${doc.topic ? ` <i></i> ${esc(doc.topic)}` : ""}</span>
   </header>
   <div class="coverMain">
-    <p class="eyebrow">Elemzés · ${esc(doc.date)}</p>
+    <p class="eyebrow">${esc(doc.kind)} · ${esc(doc.date)}</p>
     <h1>${esc(doc.title)}</h1>
     ${doc.subtitle ? `<p class="coverLead">${esc(doc.subtitle)}</p>` : ""}
   </div>
@@ -308,7 +317,7 @@ const tocPage = (pages = {}) => `
       <p><strong>Kiadja:</strong> Vakzóna · <a href="https://${SITE}">${SITE}</a></p>
       <p><strong>Online változat:</strong> <a href="https://${doc.url}">${esc(doc.url)}</a></p>
       <p><strong>Verzió:</strong> ${esc(doc.version)} · <strong>Dátum:</strong> ${esc(doc.date)}</p>
-      <p class="colophonNote">Ez a dokumentum a ${SITE} oldalon megjelent elemzés letölthető változata. A forrásokra mutató linkek a PDF-ben is kattinthatók.</p>
+      <p class="colophonNote">${esc(doc.colophon)}</p>
     </div>
   </div>
 </section>`;
@@ -348,7 +357,7 @@ const back = `
     <a class="backSite" href="https://${SITE}">${SITE}</a>
   </div>
   <dl class="metaStrip backStrip">
-    <div><dt>Elemzés</dt><dd>${esc(doc.title)}</dd></div>
+    <div><dt>${esc(doc.kind)}</dt><dd>${esc(doc.title)}</dd></div>
     <div><dt>Verzió</dt><dd>${esc(doc.version)}</dd></div>
     <div><dt>Dátum</dt><dd>${esc(doc.date)}</dd></div>
     <div class="wide"><dt>Online</dt><dd><a href="https://${doc.url}">${esc(doc.url)}</a></dd></div>
@@ -363,7 +372,7 @@ const running = `
   --run-meta: ${cssString(`v${doc.version} · ${doc.date}`)};
 }
 @page body {
-  @top-left { content: ${cssString("VAKZÓNA  ·  ELEMZÉS")}; }
+  @top-left { content: ${cssString(`VAKZÓNA  ·  ${doc.kind.toUpperCase()}`)}; }
   @top-right { content: ${cssString(doc.title.length > 70 ? doc.title.slice(0, 68) + "…" : doc.title)}; }
   @bottom-left { content: ${cssString(doc.url)}; }
   @bottom-center { content: ${cssString(`v${doc.version}  ·  ${doc.date}`)}; }

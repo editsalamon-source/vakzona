@@ -1019,7 +1019,38 @@ function Erintettek() {
   );
 }
 
+// Küszöb (MT04 – Üzleti elemzés AI-projektekhez): két pontszám-eloszlás (jó és hibás eset) egymásba lóg,
+// a narancs függőleges vonal az átvételi küszöb, mögötte narancs a tévesen átengedett rész (a hiba költsége).
+function Kuszob() {
+  const x0 = 40, x1 = 360, base = 236, h = 150;
+  const bell = (mu, sd, a, b) => {
+    const pts = [];
+    for (let x = a; x <= b; x += 4) pts.push([x, base - h * Math.exp(-((x - mu) ** 2) / (2 * sd * sd))]);
+    return pts;
+  };
+  const path = (pts) => pts.map(([x, y], i) => `${i ? "L" : "M"}${x} ${y.toFixed(1)}`).join(" ");
+  const t = 224;
+  const bad = bell(150, 42, x0, x1);
+  const good = bell(270, 40, x0, x1);
+  const tail = bell(150, 42, t, x1);
+  return (
+    <>
+      <line x1={x0} y1={base} x2={x1} y2={base} strokeWidth="1.5" />
+      {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+        <line key={i} x1={x0 + i * 40} y1={base} x2={x0 + i * 40} y2={base + 7} strokeWidth="1.2" opacity="0.5" />
+      ))}
+      <path d={path(bad)} strokeWidth="1.8" strokeDasharray="5 4" opacity="0.7" />
+      <path d={path(good)} strokeWidth="2.2" fill="currentColor" fillOpacity="0.05" />
+      <path d={`${path(tail)} L${x1} ${base} L${t} ${base} Z`} fill={A} fillOpacity="0.28" stroke="none" />
+      <line x1={t} y1="58" x2={t} y2={base + 14} stroke={A} strokeWidth="3" />
+      <circle cx={t} cy="58" r="7" fill={A} stroke="none" />
+      <path d={`M${t + 14} 70 h34 M${t + 40} 63 l8 7 l-8 7`} stroke={A} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  kuszob: Kuszob,
   jovahagyas: Jovahagyas,
   erintettek: Erintettek,
   szelzsak: Szelzsak,
