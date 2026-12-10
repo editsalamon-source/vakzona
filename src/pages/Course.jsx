@@ -13,6 +13,7 @@ import VideoPlayer from "../components/VideoPlayer";
 import FreeBadge from "../components/FreeBadge";
 import GrowingBadge from "../components/GrowingBadge";
 import CourseNotice from "../components/CourseNotice";
+import BuildingBlockMap from "../components/BuildingBlockMap";
 import { ONLINE_FIZETES, ar, forint } from "../data/fizetes";
 import { useCart, addToCart, megveheto } from "../utils/kosar";
 import CartCSS from "../css/Cart.module.css";
@@ -464,34 +465,11 @@ function useBuildingBlocks(course) {
   return items;
 }
 
-function BuildingBlocks({ course, onPick }) {
-  const items = useBuildingBlocks(course);
-  if (!items?.length) return null;
-  const byId = Object.fromEntries(course.lessons.map((l) => [l.id, l]));
-  return (
-    <div className={CSS.blocks}>
-      <h3>A módszertan építőelemei a tanfolyamban</h3>
-      <ul className={CSS.blockList}>
-        {items.map((e) => (
-          <li key={e.id} className={CSS.block}>
-            <span className={CSS.blockChip}>{e.id}</span>
-            <div>
-              <strong className={CSS.blockName}>{e.nev}</strong>
-              <ul className={CSS.blockLessons}>
-                {e.leckek.filter((id) => byId[id]).map((id) => (
-                  <li key={id}>
-                    <button type="button" className={CSS.blockLesson} onClick={() => onPick(id)}>
-                      <span className={CSS.blockNo}>{id.replace(/-plusz/g, "+")}</span> {byId[id].title}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
+function BuildingBlocks({ course, current, onPick }) {
+  const data = useBuildingBlocks(course);
+  // a régi (2026-12-10 előtti) fájl csak a lista volt, ahhoz nincs ábra
+  if (!data || Array.isArray(data) || !data.epitoelemek?.length) return null;
+  return <BuildingBlockMap data={data} course={course} current={current} onPick={onPick} />;
 }
 
 function Downloads({ items, access }) {
@@ -670,8 +648,8 @@ function Classroom({ course, access }) {
           <section className={`${ArticleCSS.body} ${CSS.about}`}>
             <h2 className={CSS.sectionTitle}>A tanfolyamról</h2>
             <div dangerouslySetInnerHTML={{ __html: course.introHtml + course.html }} />
-            <BuildingBlocks course={course} onPick={pick} />
           </section>
+          <BuildingBlocks course={course} current={currentId} onPick={pick} />
           <CourseNotice compact />
         </div>
 
