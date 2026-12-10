@@ -3,14 +3,14 @@ import lazyPage from "../utils/lazyPage";
 import { FIOK, contentKey, useAccount } from "../utils/fiok";
 import { fetchSealed, importKey, open, toB64 } from "../utils/titkositas";
 import { setContent } from "../components/modszertan/tartalom";
-import NotFound from "./NotFound";
 
 // A Módszertan oldal kapuja: csak az látja, akinek az adminoldalon megadták az "oldal/modszertan" hozzáférést.
 // A tartalom titkosítva van a public/modszertan/tartalom.enc-ben (scripts/modszertan.mjs), a kulcsot a Supabase
-// csak hozzáféréssel adja ki (kulcsok tábla, RLS). Mindenki más a 404-es oldalt látja, mintha az oldal nem létezne.
-// A nézetek kódja csak a visszafejtés után töltődik be.
+// csak hozzáféréssel adja ki (kulcsok tábla, RLS). Mindenki más a nyilvános részt látja (2026-12-11):
+// src/components/modszertan/MethodologyPublic.jsx. A nézetek kódja csak a visszafejtés után töltődik be.
 const ID = "oldal/modszertan";
 const App = lazyPage(() => import("../components/modszertan/MethodologyApp"));
+const Public = lazyPage(() => import("../components/modszertan/MethodologyPublic"));
 let openedFor = null; // melyik felhasználónak fejtettük már vissza (aloldalak között nem kérjük újra)
 
 async function unlock() {
@@ -46,11 +46,10 @@ function Methodology() {
     };
   }, [ready, user?.id]);
 
-  if (state === "none") return <NotFound />;
   if (state === "wait") return <div style={{ minHeight: "100vh" }} />;
   return (
     <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
-      <App />
+      {state === "ok" ? <App /> : <Public />}
     </Suspense>
   );
 }

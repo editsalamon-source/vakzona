@@ -36,8 +36,8 @@ function entryFor(pathname) {
       noindex: Boolean(certificate),
     };
   }
-  // a védett Módszertan (/modszertan…) szándékosan nincs itt: kívülről 404-nek látszik (noindex), a címet a
-  // jogosultaknak az oldal maga állítja be (src/components/modszertan/MethodologyApp.jsx)
+  // a Módszertan aloldalai (/modszertan/…) szándékosan nincsenek itt (noindex, csak hozzáféréssel nyílnak), a címet
+  // az oldal maga állítja be (src/components/modszertan/MethodologyApp.jsx), a nyilvános /modszertan a seo.js-ben van
   return null;
 }
 

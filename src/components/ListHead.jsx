@@ -10,6 +10,7 @@ import CSS from "../css/ListHead.module.css";
 // és egy nagy szám (hány elemzés, tanfolyam). Belépő animáció nincs, hogy váltáskor semmi ne mozduljon.
 //
 // links: [{ to, label, count, current }]
+// links üres: nincs szűrősor (a Módszertan nyilvános lapja)
 // visual: saját ábra a kategóriaábra vagy a logó helyett. Cím nélkül csak a szűrősor jelenik meg (részletlapok).
 function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null, visual = null }) {
   // keskeny képernyőn a görgethető szűrősorban az aktuális elem látszódjon (az oldal nem mozdul)
@@ -22,6 +23,7 @@ function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null,
   }, [current]);
   return (
     <>
+      {links.length > 0 && (
       <nav className={CSS.sections} aria-label={label}>
         <div className={CSS.track} ref={trackRef}>
           {links.map((l) => (
@@ -32,6 +34,7 @@ function ListHead({ label, links, eyebrow, title, lead, art = null, stat = null,
           ))}
         </div>
       </nav>
+      )}
 
       {title && (
       <header className={CSS.band}>

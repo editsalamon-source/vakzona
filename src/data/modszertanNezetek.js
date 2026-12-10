@@ -1,7 +1,7 @@
 // A Módszertan menüpont (AI tanácsadói módszertani keretrendszer) nézetei. Ebből épül a menü panelje, a lábléc,
 // a SEO, maga a tartalom titkosítva a public/modszertan/tartalom.enc-ben (scripts/modszertan.mjs).
-// Az oldal védett: csak az látja (menü, lábléc, maga az oldal), akinek az adminoldalon megadták ezt a hozzáférést.
-// Ezért keresőbe sem kerül (noindex, a sitemapben nincs).
+// A nézetek védettek: csak az látja őket, akinek az adminoldalon megadták ezt a hozzáférést. 2026-12-11-től a
+// /modszertan nyilvános része (ábra, szintek, bevezető, alapelvcímek, hozzáférés panel) mindenkinek látszik, és keresőbe is kerül.
 export const MODSZERTAN_ID = "oldal/modszertan";
 
 export const MODSZERTAN = {

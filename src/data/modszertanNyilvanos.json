@@ -1,0 +1,1518 @@
+{
+ "subtitle": "Építőelemek, módszertanok és szolgáltatásmodulok egy átlátható, bővíthető rendszerben",
+ "intro": [
+  "Az AI ma már szinte minden szervezetben jelen van, de többnyire szétszórtan: a munkatársak saját fiókból, saját ötlet alapján használják, a pilotok egy része elakad, és kevés helyen tudják kimutatni, mit hozott. A használat széles, a mérhető érték szűk. A vezetés ezért egyre gyakrabban kérdezi: mire költsünk, mit hagyjunk el, és hogyan tartsuk kézben?",
+  "Közben a környezet gyorsan változik. Az EU AI Act végrehajtása 2026 augusztusa óta hatósági felügyelet alatt áll, a nagy kockázatú rendszerekre vonatkozó kötelezettségek 2027 decemberétől alkalmazandók, Magyarországon pedig kijelölt hatóságokkal megvan a végrehajtási jogi keret. Mellette a GDPR, a NIS2, a Data Act és a szerződések is új kérdéseket vetnek fel, sokszor beszállítói szerepben. Az ágensek megjelenésével a kérdés már nem csak az, mit mond a modell, hanem az is, mit tehet meg önállóan. A szoftverfejlesztés maga is átalakul: kódoló ügynökök, háttérügynökök, AI-natív fejlesztési életciklus. Az adat, a költség és a szuverenitás (hol van az adat, melyik jog vonatkozik rá, ki dönt a modell elérhetőségéről) pedig minden szegmensben napirenden van.",
+  "Ezekre a kérdésekre nem egy-egy önálló „termék” a válasz, hanem következetes módszer. Ugyanaz az esetkártya, adatkészségi vizsgálat, priorizálás, business case vagy PoC-kapu kell a felmérésben, a stratégiában, a tanulmányban és a projektben is. Ha ezek minden munkában máshogy készülnek, az ügyfél minden lépésnél elölről kezdi, és a munkatermékek nem illeszkednek egymáshoz.",
+  "Ez a keretrendszer ezért három szintre bontja a tanácsadói munkát. Az **építőelemek** újrahasznosítható módszertani egységek. A **módszertanok** ezekből épülnek fel, fázisokra és döntési pontokra bontva. A **szolgáltatásmodulok** pedig azt mutatják meg, hogy egy konkrét ügyfélhelyzetben melyik módszertan mely fázisait alkalmazzuk, milyen formában és időtartamban. A rendszer átlátható (minden modulról látszik, mire épül), és bővíthető (új elem vagy módszertan azonosítóval illeszthető be)."
+ ],
+ "principles": [
+  {
+   "n": 1,
+   "title": "Értékből indulunk, nem a technológiából"
+  },
+  {
+   "n": 2,
+   "title": "Esetenként és adatkategóriánként döntünk"
+  },
+  {
+   "n": 3,
+   "title": "Döntési kapuk"
+  },
+  {
+   "n": 4,
+   "title": "Újratervezés, nem gépesítés"
+  },
+  {
+   "n": 5,
+   "title": "Arányosság"
+  },
+  {
+   "n": 6,
+   "title": "Gyártófüggetlenség és kezelt függőség"
+  },
+  {
+   "n": 7,
+   "title": "Magyar és uniós jogi réteg együtt"
+  },
+  {
+   "n": 8,
+   "title": "Ember a hurokban"
+  },
+  {
+   "n": 9,
+   "title": "Mérés, nem hit"
+  },
+  {
+   "n": 10,
+   "title": "Rövid, betartható szabály, hivatalos út a tiltás helyett"
+  },
+  {
+   "n": 11,
+   "title": "Ügyféladat-védelem a munkában is"
+  },
+  {
+   "n": 12,
+   "title": "Átláthatóság és függetlenség"
+  }
+ ],
+ "levels": [
+  {
+   "name": "Építőelem",
+   "what": "Újrahasznosítható módszertani egység: cél, fő lépések, sablon jellegű munkatermékek, időigény. Önmagában nem szolgáltatás.",
+   "count": "44 (9 csoportban)",
+   "example": "É09 Use-case workshop és esetkártya"
+  },
+  {
+   "name": "Módszertan",
+   "what": "Végigvihető eljárás fázisokkal és döntési pontokkal, fázisonként megadja, mely építőelemeket használja.",
+   "count": "15",
+   "example": "MT02 AI-stratégia (hat szakasz, tizennégy lépés)"
+  },
+  {
+   "name": "Szolgáltatásmodul",
+   "what": "Ügyfélhelyzetre szabott ajánlat: egy vagy több módszertan meghatározott fázisai, kiegészítő építőelemekkel, belépési formával és időtartammal.",
+   "count": "30 (7 családban)",
+   "example": "M-A3 Use-case sprint = MT02 S1 (folyamatfeltárás) + S2"
+  }
+ ],
+ "groups": [
+  {
+   "id": "A",
+   "name": "Indítás és feltárás",
+   "items": [
+    "É01",
+    "É02",
+    "É03",
+    "É04",
+    "É38"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Felmérés és diagnózis",
+   "items": [
+    "É05",
+    "É06",
+    "É07",
+    "É08",
+    "É11"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Lehetőség és érték",
+   "items": [
+    "É09",
+    "É10",
+    "É12",
+    "É14",
+    "É19"
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Döntés és tervezés",
+   "items": [
+    "É15",
+    "É17",
+    "É18",
+    "É37",
+    "É39"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Irányítás és szabályozás",
+   "items": [
+    "É20",
+    "É21",
+    "É22",
+    "É24"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Kockázat és megfelelés",
+   "items": [
+    "É13",
+    "É23",
+    "É25",
+    "É26",
+    "É27",
+    "É28",
+    "É29",
+    "É30"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Technológia és platform",
+   "items": [
+    "É16",
+    "É32",
+    "É33",
+    "É34"
+   ]
+  },
+  {
+   "id": "H",
+   "name": "Minőség és biztonság",
+   "items": [
+    "É31",
+    "É35",
+    "É36",
+    "É43",
+    "É44"
+   ]
+  },
+  {
+   "id": "I",
+   "name": "Emberek és működés",
+   "items": [
+    "É40",
+    "É41",
+    "É42"
+   ]
+  }
+ ],
+ "families": [
+  {
+   "id": "A",
+   "name": "Indulás, felmérés és AI-stratégia",
+   "items": [
+    "M-A1",
+    "M-A2",
+    "M-A3",
+    "M-A4"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Döntés-előkészítés és AI-projektek irányítása",
+   "items": [
+    "M-B1",
+    "M-B2",
+    "M-B3",
+    "M-B4",
+    "M-B5"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "AI-irányítás és szabályozási megfelelés",
+   "items": [
+    "M-C1",
+    "M-C2",
+    "M-C3",
+    "M-C4",
+    "M-C5",
+    "M-C6"
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Platform, adat és szuverenitás",
+   "items": [
+    "M-D1",
+    "M-D2",
+    "M-D3",
+    "M-D4"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Ágensek, AI-natív fejlesztés és AI-minőség",
+   "items": [
+    "M-E1",
+    "M-E2",
+    "M-E3",
+    "M-E4",
+    "M-E5",
+    "M-E6"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Képzés és képességfejlesztés",
+   "items": [
+    "M-F1",
+    "M-F2",
+    "M-F3"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Folyamatos szolgáltatások",
+   "items": [
+    "M-G1",
+    "M-G2"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "id": "É01",
+   "name": "Projektindítás, érintetti térkép és döntési jogok",
+   "short": "Projektindítás és döntési jogok",
+   "group": "A"
+  },
+  {
+   "id": "É02",
+   "name": "Vezetői interjúk és ambíció-műhely (AI-charta, értéklogika)",
+   "short": "Vezetői ambíció és AI-charta",
+   "group": "A"
+  },
+  {
+   "id": "É03",
+   "name": "Dokumentumbekérés és dokumentumalapú feltárás (álnevesítéssel)",
+   "short": "Dokumentumalapú feltárás",
+   "group": "A"
+  },
+  {
+   "id": "É04",
+   "name": "Érintett-interjú és feltáró műhelymunka",
+   "short": "Érintett-interjú és műhely",
+   "group": "A"
+  },
+  {
+   "id": "É38",
+   "name": "Forrásalapú kutatás és ellenőrizhető tanulmány-összeállítás",
+   "short": "Forrásalapú kutatás",
+   "group": "A"
+  },
+  {
+   "id": "É05",
+   "name": "AI-érettségfelmérés (6 dimenzió × 5 szint)",
+   "short": "AI-érettségfelmérés",
+   "group": "B"
+  },
+  {
+   "id": "É06",
+   "name": "AI-használati leltár és árnyék-AI felderítés",
+   "short": "AI-használati leltár",
+   "group": "B"
+  },
+  {
+   "id": "É07",
+   "name": "Technológiai környezet- és adatvagyon-térkép",
+   "short": "Technológia- és adatvagyon-térkép",
+   "group": "B"
+  },
+  {
+   "id": "É08",
+   "name": "Folyamatfeltárás és célfolyamat-újratervezés (AS-IS / TO-BE)",
+   "short": "Folyamatfeltárás és újratervezés",
+   "group": "B"
+  },
+  {
+   "id": "É11",
+   "name": "Esetvezérelt adatkészség-vizsgálat",
+   "short": "Adatkészség",
+   "group": "B"
+  },
+  {
+   "id": "É09",
+   "name": "Use-case workshop és esetkártya (értéklogikával)",
+   "short": "Esetkártya",
+   "group": "C"
+  },
+  {
+   "id": "É10",
+   "name": "Megoldásminta, ágens-indokoltság és autonómiaszint",
+   "short": "Megoldásminta és autonómia",
+   "group": "C"
+  },
+  {
+   "id": "É12",
+   "name": "Priorizálás és portfóliódöntés",
+   "short": "Priorizálás",
+   "group": "C"
+  },
+  {
+   "id": "É14",
+   "name": "Business case: TCO, egységköltség, skálázási teszt, értékmodell",
+   "short": "Business case és TCO",
+   "group": "C"
+  },
+  {
+   "id": "É19",
+   "name": "Kiinduló mérés és értékmérési terv",
+   "short": "Kiinduló mérés",
+   "group": "C"
+  },
+  {
+   "id": "É15",
+   "name": "Alternatívák és megvalósítási út",
+   "short": "Megvalósítási út",
+   "group": "D"
+  },
+  {
+   "id": "É17",
+   "name": "Ütemterv, döntési kapuk és első 90 nap",
+   "short": "Ütemterv és első 90 nap",
+   "group": "D"
+  },
+  {
+   "id": "É18",
+   "name": "PoC-charta, sikerkritériumok és go/no-go kapu",
+   "short": "PoC-charta és go/no-go",
+   "group": "D"
+  },
+  {
+   "id": "É37",
+   "name": "AI-projekt követelményspecifikáció és átvételi kritériumok",
+   "short": "Követelmények és átvétel",
+   "group": "D"
+  },
+  {
+   "id": "É39",
+   "name": "AI-projekt-életciklus és fáziskapuk",
+   "short": "Életciklus és fáziskapuk",
+   "group": "D"
+  },
+  {
+   "id": "É20",
+   "name": "Rövid AI-használati szabályzat és eszközmelléklet",
+   "short": "Rövid AI-szabályzat",
+   "group": "E"
+  },
+  {
+   "id": "É21",
+   "name": "Eszközjóváhagyási folyamat",
+   "short": "Eszközjóváhagyás",
+   "group": "E"
+  },
+  {
+   "id": "É22",
+   "name": "AI-rendszer- és ágensleltár (MI-nyilvántartás)",
+   "short": "MI-nyilvántartás",
+   "group": "E"
+  },
+  {
+   "id": "É24",
+   "name": "AI-irányítási modell és felelősségi rend",
+   "short": "Irányítási modell",
+   "group": "E"
+  },
+  {
+   "id": "É13",
+   "name": "Kockázati és megfelelési gyorsszűrés",
+   "short": "Megfelelési gyorsszűrés",
+   "group": "F"
+  },
+  {
+   "id": "É23",
+   "name": "AI Act szerep- és kockázati besorolás",
+   "short": "AI Act-besorolás",
+   "group": "F"
+  },
+  {
+   "id": "É25",
+   "name": "AI-kockázatnyilvántartás és kockázatkezelési terv",
+   "short": "Kockázatnyilvántartás",
+   "group": "F"
+  },
+  {
+   "id": "É26",
+   "name": "Hatásvizsgálatok: DPIA és FRIA összehangolva",
+   "short": "DPIA és FRIA",
+   "group": "F"
+  },
+  {
+   "id": "É27",
+   "name": "Szabályozási térkép és szerepelemzés",
+   "short": "Szabályozási térkép",
+   "group": "F"
+  },
+  {
+   "id": "É28",
+   "name": "Szerződéses minimum, AI-záradék és kilépési terv",
+   "short": "Szerződéses minimum és kilépés",
+   "group": "F"
+  },
+  {
+   "id": "É29",
+   "name": "Megfelelési dosszié (alkalmazói / szolgáltatói)",
+   "short": "Megfelelési dosszié",
+   "group": "F"
+  },
+  {
+   "id": "É30",
+   "name": "AI-incidenskezelési terv (AI Act – GDPR – NIS2)",
+   "short": "Incidensrend",
+   "group": "F"
+  },
+  {
+   "id": "É16",
+   "name": "Adatbesorolás és szuverenitási mátrix",
+   "short": "Adatbesorolás és szuverenitás",
+   "group": "G"
+  },
+  {
+   "id": "É32",
+   "name": "Közös modellkapu (AI-gateway) célarchitektúrája",
+   "short": "Modellkapu",
+   "group": "G"
+  },
+  {
+   "id": "É33",
+   "name": "Modellválasztás és -összevetés méréssel",
+   "short": "Modellválasztás",
+   "group": "G"
+  },
+  {
+   "id": "É34",
+   "name": "AI-költségkontroll és használatmérés (FinOps)",
+   "short": "Költségkontroll (FinOps)",
+   "group": "G"
+  },
+  {
+   "id": "É31",
+   "name": "Ágens-kontrollok és ügynökkeret (agent harness)",
+   "short": "Ágenskontrollok",
+   "group": "H"
+  },
+  {
+   "id": "É35",
+   "name": "Eval-keretrendszer és tesztkészlet",
+   "short": "Eval és tesztkészlet",
+   "group": "H"
+  },
+  {
+   "id": "É36",
+   "name": "AI-fenyegetésmodell és biztonsági tesztelés (red teaming)",
+   "short": "Fenyegetésmodell és red teaming",
+   "group": "H"
+  },
+  {
+   "id": "É43",
+   "name": "Felhasználói elfogadási teszt és AI-generált tesztek ellenőrzése",
+   "short": "UAT és AI-generált tesztek",
+   "group": "H"
+  },
+  {
+   "id": "É44",
+   "name": "Ágens által végrehajtható specifikáció és review-pontok",
+   "short": "Ágensnek írt specifikáció",
+   "group": "H"
+  },
+  {
+   "id": "É40",
+   "name": "Szerepkör-alapú AI-jártassági mátrix és képzési nyilvántartás",
+   "short": "Jártassági mátrix",
+   "group": "I"
+  },
+  {
+   "id": "É41",
+   "name": "Működési modell, változáskezelés és AI-nagykövetek",
+   "short": "Működési modell és változáskezelés",
+   "group": "I"
+  },
+  {
+   "id": "É42",
+   "name": "Gördülő felülvizsgálat és kivezetés",
+   "short": "Gördülő felülvizsgálat",
+   "group": "I"
+  }
+ ],
+ "methods": [
+  {
+   "id": "MT01",
+   "name": "AI readiness felmérés",
+   "short": "Readiness-felmérés"
+  },
+  {
+   "id": "MT02",
+   "name": "AI-stratégia",
+   "short": "AI-stratégia"
+  },
+  {
+   "id": "MT03",
+   "name": "AI-lehetőségfeltárás szoftverszállítóknak (AI a termékben)",
+   "short": "Szállítói lehetőségfeltárás"
+  },
+  {
+   "id": "MT04",
+   "name": "Üzleti elemzés AI-projektekhez",
+   "short": "Üzleti elemzés"
+  },
+  {
+   "id": "MT05",
+   "name": "Megvalósíthatósági tanulmány és business case",
+   "short": "Megvalósíthatósági tanulmány"
+  },
+  {
+   "id": "MT06",
+   "name": "AI-projektvezetés (életciklus és fáziskapuk)",
+   "short": "AI-projektvezetés"
+  },
+  {
+   "id": "MT07",
+   "name": "AI-irányítás és kockázatkezelés",
+   "short": "AI-irányítás"
+  },
+  {
+   "id": "MT08",
+   "name": "AI Act megfelelés",
+   "short": "AI Act megfelelés"
+  },
+  {
+   "id": "MT09",
+   "name": "ISO/IEC 42001 AI-irányítási rendszer",
+   "short": "ISO/IEC 42001 AIMS"
+  },
+  {
+   "id": "MT10",
+   "name": "Adatvédelem és integrált megfelelés (GDPR/DPIA, NIS2, Data Act)",
+   "short": "Adatvédelem és integrált megfelelés"
+  },
+  {
+   "id": "MT11",
+   "name": "Platform- és szuverenitási döntés",
+   "short": "Platform- és szuverenitási döntés"
+  },
+  {
+   "id": "MT12",
+   "name": "AI-támogatott fejlesztés és szoftvergyár (AI-natív SDLC)",
+   "short": "AI-natív SDLC"
+  },
+  {
+   "id": "MT13",
+   "name": "Ágens-tervezés és ágens-governance",
+   "short": "Ágens-governance"
+  },
+  {
+   "id": "MT14",
+   "name": "AI-minőségbiztosítás (eval, red teaming, tesztelés)",
+   "short": "AI-minőségbiztosítás"
+  },
+  {
+   "id": "MT15",
+   "name": "AI-jártasság és képességfejlesztés",
+   "short": "AI-jártasság"
+  }
+ ],
+ "modules": [
+  {
+   "id": "M-A1",
+   "name": "AI-indító workshop és gyorsdiagnózis",
+   "family": "A",
+   "methods": [
+    "MT01",
+    "MT12"
+   ],
+   "elements": [
+    "É05",
+    "É17",
+    "É06",
+    "É16",
+    "É20"
+   ]
+  },
+  {
+   "id": "M-A2",
+   "name": "AI readiness felmérés",
+   "family": "A",
+   "methods": [
+    "MT01"
+   ],
+   "elements": [
+    "É01",
+    "É03",
+    "É04",
+    "É06",
+    "É07",
+    "É05",
+    "É11",
+    "É17"
+   ]
+  },
+  {
+   "id": "M-A3",
+   "name": "Use-case feltárás és priorizálás (use-case sprint)",
+   "family": "A",
+   "methods": [
+    "MT02"
+   ],
+   "elements": [
+    "É04",
+    "É05",
+    "É06",
+    "É07",
+    "É08",
+    "É09",
+    "É10",
+    "É11",
+    "É12",
+    "É13",
+    "É19"
+   ]
+  },
+  {
+   "id": "M-A4",
+   "name": "AI-stratégia (teljes, gyorsított, közszféra-változat)",
+   "family": "A",
+   "methods": [
+    "MT02"
+   ],
+   "elements": [
+    "É01",
+    "É02",
+    "É03",
+    "É04",
+    "É05",
+    "É06",
+    "É07",
+    "É08",
+    "É09",
+    "É10",
+    "É11",
+    "É12",
+    "É13",
+    "É14",
+    "É15",
+    "É16",
+    "É22",
+    "É24",
+    "É25",
+    "É40",
+    "É41",
+    "É17",
+    "É19",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-B1",
+   "name": "Megvalósíthatósági tanulmány és business case (forrásalapú elemzés változattal)",
+   "family": "B",
+   "methods": [
+    "MT05"
+   ],
+   "elements": [
+    "É03",
+    "É38",
+    "É04",
+    "É08",
+    "É19",
+    "É37",
+    "É13",
+    "É14",
+    "É15",
+    "É17"
+   ]
+  },
+  {
+   "id": "M-B2",
+   "name": "AI-projekt üzleti elemzése és követelményei",
+   "family": "B",
+   "methods": [
+    "MT04"
+   ],
+   "elements": [
+    "É04",
+    "É08",
+    "É19",
+    "É11",
+    "É37",
+    "É43",
+    "É39"
+   ]
+  },
+  {
+   "id": "M-B3",
+   "name": "PoC-tervezés és -értékelés (PoC-kapu)",
+   "family": "B",
+   "methods": [
+    "MT06"
+   ],
+   "elements": [
+    "É14",
+    "É18",
+    "É19",
+    "É35",
+    "É11",
+    "É13"
+   ]
+  },
+  {
+   "id": "M-B4",
+   "name": "AI-projektvezetés és életciklus-kísérés",
+   "family": "B",
+   "methods": [
+    "MT06"
+   ],
+   "elements": [
+    "É01",
+    "É10",
+    "É39",
+    "É11",
+    "É13",
+    "É25",
+    "É14",
+    "É18",
+    "É19",
+    "É35",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-B5",
+   "name": "AI-beszerzés és megrendelői átvétel",
+   "family": "B",
+   "methods": [
+    "MT11",
+    "MT14"
+   ],
+   "elements": [
+    "É16",
+    "É13",
+    "É27",
+    "É28",
+    "É14",
+    "É15",
+    "É33",
+    "É18",
+    "É37",
+    "É35",
+    "É43"
+   ]
+  },
+  {
+   "id": "M-C1",
+   "name": "AI-szabályzat és governance-alapcsomag („Start”)",
+   "family": "C",
+   "methods": [
+    "MT07"
+   ],
+   "elements": [
+    "É06",
+    "É22",
+    "É24",
+    "É20",
+    "É21",
+    "É16",
+    "É30",
+    "É40"
+   ]
+  },
+  {
+   "id": "M-C2",
+   "name": "AI Act megfelelési program",
+   "family": "C",
+   "methods": [
+    "MT08"
+   ],
+   "elements": [
+    "É24",
+    "É22",
+    "É27",
+    "É23",
+    "É25",
+    "É26",
+    "É29",
+    "É40",
+    "É30",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-C3",
+   "name": "Adatvédelem és AI: GDPR-szerepelemzés és DPIA",
+   "family": "C",
+   "methods": [
+    "MT10"
+   ],
+   "elements": [
+    "É27",
+    "É16",
+    "É22",
+    "É26",
+    "É28",
+    "É25",
+    "É30"
+   ]
+  },
+  {
+   "id": "M-C4",
+   "name": "ISO/IEC 42001 AIMS-felkészítés",
+   "family": "C",
+   "methods": [
+    "MT09"
+   ],
+   "elements": [
+    "É22",
+    "É24",
+    "É25",
+    "É26",
+    "É19",
+    "É29",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-C5",
+   "name": "AI-irányítási modell és kockázatkezelés",
+   "family": "C",
+   "methods": [
+    "MT07"
+   ],
+   "elements": [
+    "É06",
+    "É22",
+    "É24",
+    "É20",
+    "É21",
+    "É25",
+    "É30",
+    "É41",
+    "É42",
+    "É31"
+   ]
+  },
+  {
+   "id": "M-C6",
+   "name": "Szabályozási térkép és integrált megfelelés (NIS2, Data Act, CRA, DORA)",
+   "family": "C",
+   "methods": [
+    "MT10"
+   ],
+   "elements": [
+    "É27",
+    "É28",
+    "É25",
+    "É30"
+   ]
+  },
+  {
+   "id": "M-D1",
+   "name": "„Előfizetés vagy platform?” döntéstámogatás és szuverenitási elemzés",
+   "family": "D",
+   "methods": [
+    "MT11"
+   ],
+   "elements": [
+    "É06",
+    "É09",
+    "É16",
+    "É13",
+    "É27",
+    "É28",
+    "É14",
+    "É15",
+    "É33",
+    "É18"
+   ]
+  },
+  {
+   "id": "M-D2",
+   "name": "Vállalati AI-platform és modellkapu-architektúra",
+   "family": "D",
+   "methods": [
+    "MT11"
+   ],
+   "elements": [
+    "É16",
+    "É14",
+    "É15",
+    "É33",
+    "É31",
+    "É32",
+    "É34",
+    "É36"
+   ]
+  },
+  {
+   "id": "M-D3",
+   "name": "AI-költség- és licencaudit (FinOps for AI)",
+   "family": "D",
+   "methods": [
+    "MT11"
+   ],
+   "elements": [
+    "É06",
+    "É14",
+    "É15",
+    "É33",
+    "É31",
+    "É32",
+    "É34",
+    "É36",
+    "É19"
+   ]
+  },
+  {
+   "id": "M-D4",
+   "name": "RAG és tudásmenedzsment: tudásbázis-felmérés és RAG-PoC",
+   "family": "D",
+   "methods": [
+    "MT01",
+    "MT06",
+    "MT04"
+   ],
+   "elements": [
+    "É04",
+    "É06",
+    "É07",
+    "É11",
+    "É14",
+    "É18",
+    "É19",
+    "É35",
+    "É37",
+    "É09",
+    "É10",
+    "É16"
+   ]
+  },
+  {
+   "id": "M-E1",
+   "name": "AI-támogatott fejlesztés fejlesztőcégeknek: governance-csomag",
+   "family": "E",
+   "methods": [
+    "MT12"
+   ],
+   "elements": [
+    "É05",
+    "É06",
+    "É27",
+    "É16",
+    "É28",
+    "É20",
+    "É21",
+    "É31",
+    "É18",
+    "É19",
+    "É34",
+    "É40",
+    "É41",
+    "É44"
+   ]
+  },
+  {
+   "id": "M-E2",
+   "name": "AI a termékben: lehetőségfeltárás és szolgáltatói út szoftverszállítóknak",
+   "family": "E",
+   "methods": [
+    "MT03"
+   ],
+   "elements": [
+    "É01",
+    "É03",
+    "É04",
+    "É09",
+    "É10",
+    "É11",
+    "É12",
+    "É13",
+    "É14",
+    "É23",
+    "É27",
+    "É17",
+    "É39",
+    "É29"
+   ]
+  },
+  {
+   "id": "M-E3",
+   "name": "Szoftvergyár és háttérügynökök: AI-natív fejlesztési életciklus",
+   "family": "E",
+   "methods": [
+    "MT12"
+   ],
+   "elements": [
+    "É05",
+    "É18",
+    "É19",
+    "É34",
+    "É32",
+    "É35",
+    "É44",
+    "É31"
+   ]
+  },
+  {
+   "id": "M-E4",
+   "name": "Ágens-felkészültség és ágens-governance",
+   "family": "E",
+   "methods": [
+    "MT13"
+   ],
+   "elements": [
+    "É10",
+    "É22",
+    "É24",
+    "É31",
+    "É25",
+    "É36",
+    "É35",
+    "É30"
+   ]
+  },
+  {
+   "id": "M-E5",
+   "name": "AI-értékelés, minőségbiztosítás és red teaming",
+   "family": "E",
+   "methods": [
+    "MT14"
+   ],
+   "elements": [
+    "É18",
+    "É37",
+    "É35",
+    "É36",
+    "É43",
+    "É19",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-E6",
+   "name": "AI-ágenses tesztautomatizálás és megrendelői átvétel",
+   "family": "E",
+   "methods": [
+    "MT14",
+    "MT04"
+   ],
+   "elements": [
+    "É43",
+    "É44",
+    "É37",
+    "É35"
+   ]
+  },
+  {
+   "id": "M-F1",
+   "name": "AI-jártassági program (AI Act 4. cikk) vezetői szinttel",
+   "family": "F",
+   "methods": [
+    "MT15"
+   ],
+   "elements": [
+    "É06",
+    "É40",
+    "É20",
+    "É41",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-F2",
+   "name": "Módszertani és szakmai akadémia (licenc + blended)",
+   "family": "F",
+   "methods": [
+    "MT15"
+   ],
+   "elements": [
+    "É40",
+    "É20",
+    "É42"
+   ]
+  },
+  {
+   "id": "M-F3",
+   "name": "Technikai és ágensképzések",
+   "family": "F",
+   "methods": [
+    "MT15",
+    "MT13",
+    "MT14"
+   ],
+   "elements": [
+    "É40",
+    "É20",
+    "É31",
+    "É35",
+    "É43",
+    "É44"
+   ]
+  },
+  {
+   "id": "M-G1",
+   "name": "Folyamatos AI-irányítás és megfelelés („részidős AI-felelős”)",
+   "family": "G",
+   "methods": [
+    "MT07",
+    "MT02",
+    "MT08"
+   ],
+   "elements": [
+    "É06",
+    "É22",
+    "É25",
+    "É30",
+    "É42",
+    "É19",
+    "É21",
+    "É34",
+    "É40"
+   ]
+  },
+  {
+   "id": "M-G2",
+   "name": "AI-rendszer minőség- és költségfelügyelet (LLMOps)",
+   "family": "G",
+   "methods": [
+    "MT14",
+    "MT06"
+   ],
+   "elements": [
+    "É19",
+    "É35",
+    "É42",
+    "É30",
+    "É34"
+   ]
+  }
+ ],
+ "elementMethod": {
+  "É01": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT06"
+  ],
+  "É02": [
+   "MT02"
+  ],
+  "É03": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT05"
+  ],
+  "É04": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT04",
+   "MT05"
+  ],
+  "É38": [
+   "MT05"
+  ],
+  "É05": [
+   "MT01",
+   "MT02",
+   "MT12"
+  ],
+  "É06": [
+   "MT01",
+   "MT02",
+   "MT07",
+   "MT11",
+   "MT12",
+   "MT15"
+  ],
+  "É07": [
+   "MT01",
+   "MT02"
+  ],
+  "É08": [
+   "MT02",
+   "MT04",
+   "MT05"
+  ],
+  "É11": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT04",
+   "MT06"
+  ],
+  "É09": [
+   "MT02",
+   "MT03",
+   "MT11"
+  ],
+  "É10": [
+   "MT02",
+   "MT03",
+   "MT06",
+   "MT13"
+  ],
+  "É12": [
+   "MT02",
+   "MT03"
+  ],
+  "É14": [
+   "MT02",
+   "MT03",
+   "MT05",
+   "MT06",
+   "MT11"
+  ],
+  "É19": [
+   "MT02",
+   "MT04",
+   "MT05",
+   "MT06",
+   "MT09",
+   "MT12",
+   "MT14"
+  ],
+  "É15": [
+   "MT02",
+   "MT05",
+   "MT11"
+  ],
+  "É17": [
+   "MT01",
+   "MT02",
+   "MT03",
+   "MT05"
+  ],
+  "É18": [
+   "MT06",
+   "MT11",
+   "MT12",
+   "MT14"
+  ],
+  "É37": [
+   "MT04",
+   "MT05",
+   "MT14"
+  ],
+  "É39": [
+   "MT03",
+   "MT04",
+   "MT06"
+  ],
+  "É20": [
+   "MT07",
+   "MT12",
+   "MT15"
+  ],
+  "É21": [
+   "MT07",
+   "MT12"
+  ],
+  "É22": [
+   "MT02",
+   "MT07",
+   "MT08",
+   "MT09",
+   "MT10",
+   "MT13"
+  ],
+  "É24": [
+   "MT02",
+   "MT07",
+   "MT08",
+   "MT09",
+   "MT13"
+  ],
+  "É13": [
+   "MT02",
+   "MT03",
+   "MT05",
+   "MT06",
+   "MT11"
+  ],
+  "É23": [
+   "MT03",
+   "MT08"
+  ],
+  "É25": [
+   "MT02",
+   "MT06",
+   "MT07",
+   "MT08",
+   "MT09",
+   "MT10",
+   "MT13"
+  ],
+  "É26": [
+   "MT08",
+   "MT09",
+   "MT10"
+  ],
+  "É27": [
+   "MT03",
+   "MT08",
+   "MT10",
+   "MT11",
+   "MT12"
+  ],
+  "É28": [
+   "MT10",
+   "MT11",
+   "MT12"
+  ],
+  "É29": [
+   "MT08",
+   "MT09"
+  ],
+  "É30": [
+   "MT07",
+   "MT08",
+   "MT10",
+   "MT13"
+  ],
+  "É16": [
+   "MT02",
+   "MT10",
+   "MT11",
+   "MT12"
+  ],
+  "É32": [
+   "MT11",
+   "MT12"
+  ],
+  "É33": [
+   "MT11"
+  ],
+  "É34": [
+   "MT11",
+   "MT12"
+  ],
+  "É31": [
+   "MT11",
+   "MT12",
+   "MT13"
+  ],
+  "É35": [
+   "MT06",
+   "MT12",
+   "MT13",
+   "MT14"
+  ],
+  "É36": [
+   "MT11",
+   "MT13",
+   "MT14"
+  ],
+  "É43": [
+   "MT04",
+   "MT14"
+  ],
+  "É44": [
+   "MT12",
+   "MT14"
+  ],
+  "É40": [
+   "MT02",
+   "MT08",
+   "MT12",
+   "MT15"
+  ],
+  "É41": [
+   "MT02",
+   "MT07",
+   "MT12",
+   "MT15"
+  ],
+  "É42": [
+   "MT02",
+   "MT06",
+   "MT07",
+   "MT08",
+   "MT09",
+   "MT14",
+   "MT15"
+  ]
+ },
+ "moduleMethod": {
+  "M-A1": [
+   "MT01",
+   "MT12"
+  ],
+  "M-A2": [
+   "MT01"
+  ],
+  "M-A3": [
+   "MT02"
+  ],
+  "M-A4": [
+   "MT02"
+  ],
+  "M-B1": [
+   "MT05"
+  ],
+  "M-B2": [
+   "MT04"
+  ],
+  "M-B3": [
+   "MT06"
+  ],
+  "M-B4": [
+   "MT06"
+  ],
+  "M-B5": [
+   "MT11",
+   "MT14"
+  ],
+  "M-C1": [
+   "MT07"
+  ],
+  "M-C2": [
+   "MT08"
+  ],
+  "M-C3": [
+   "MT10"
+  ],
+  "M-C4": [
+   "MT09"
+  ],
+  "M-C5": [
+   "MT07"
+  ],
+  "M-C6": [
+   "MT10"
+  ],
+  "M-D1": [
+   "MT11"
+  ],
+  "M-D2": [
+   "MT11"
+  ],
+  "M-D3": [
+   "MT11"
+  ],
+  "M-D4": [
+   "MT01",
+   "MT04",
+   "MT06"
+  ],
+  "M-E1": [
+   "MT12"
+  ],
+  "M-E2": [
+   "MT03"
+  ],
+  "M-E3": [
+   "MT12"
+  ],
+  "M-E4": [
+   "MT13"
+  ],
+  "M-E5": [
+   "MT14"
+  ],
+  "M-E6": [
+   "MT04",
+   "MT14"
+  ],
+  "M-F1": [
+   "MT15"
+  ],
+  "M-F2": [
+   "MT15"
+  ],
+  "M-F3": [
+   "MT13",
+   "MT14",
+   "MT15"
+  ],
+  "M-G1": [
+   "MT02",
+   "MT07",
+   "MT08"
+  ],
+  "M-G2": [
+   "MT06",
+   "MT14"
+  ]
+ }
+}

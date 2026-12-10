@@ -495,6 +495,34 @@ const key = await crypto.subtle.importKey("raw", Buffer.from(stored.kulcs, "base
 const iv = crypto.getRandomValues(new Uint8Array(12));
 const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(json)));
 writeFileSync(OUT_ENC, Buffer.concat([Buffer.from("VZP1"), Buffer.from(stored.so, "base64"), iv, sealed]));
+// Nyilvános kivonat (2026-12-11, a felhasználó döntése): a /modszertan hozzáférés nélkül is mutatja a háromszintű
+// ábrát (azonosítók, rövid nevek, csoportok, kapcsolatok), a három szint kártyáit, a bevezetőt és az alapelvek címeit.
+// Leírás, lépés, munkatermék, útvonal, fogalomtár nem kerül bele. Verziózott: src/data/modszertanNyilvanos.json.
+const phaseEls = (mtId, codes) =>
+  methods.find((m) => m.id === mtId).phases.filter((p) => !codes || codes.includes(p.code)).flatMap((p) => p.elements);
+const pub = {
+  subtitle: meta.subtitle,
+  intro,
+  principles: principles.map((p) => ({ n: p.n, title: p.title.replace(/\.$/, "") })),
+  levels,
+  groups: groups.map((g) => ({ id: g.id, name: g.name, items: g.items })),
+  families: families.map((f) => ({ id: f.id, name: f.name, items: f.items })),
+  elements: elements.map((e) => ({ id: e.id, name: e.name, short: e.short, group: e.group })),
+  methods: methods.map((m) => ({ id: m.id, name: m.name, short: m.short })),
+  modules: modules.map((m) => ({
+    id: m.id,
+    name: m.name,
+    family: m.family,
+    methods: [...new Set(m.applies.map((a) => a.mt))],
+    elements: [...new Set([...m.applies.flatMap((a) => phaseEls(a.mt, a.all ? null : a.phases)), ...m.extra])],
+  })),
+  elementMethod: elementMatrix,
+  moduleMethod: moduleMatrix,
+};
+const pubJson = JSON.stringify(pub, null, 1);
+if (/tigra/i.test(pubJson)) throw new Error("Cégnév a nyilvános kivonatban.");
+writeFileSync(join(ROOT, "src", "data", "modszertanNyilvanos.json"), pubJson + "\n");
+
 if (fresh) console.log("Új kulcs készült: a Modszertan/kulcs.sql-t le kell futtatni a Supabase SQL Editorában.");
 console.log(
   `modszertan.json: ${elements.length} építőelem, ${methods.length} módszertan, ${modules.length} modul, ${routes.length} útvonal, ${glossary.length} fogalom`,

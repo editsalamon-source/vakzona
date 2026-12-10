@@ -14,6 +14,7 @@ const pages = [
   ...KATEGORIAK.map((k) => ({ path: `/${k.slug}`, freq: "weekly", priority: "0.8" })),
   { path: "/akademia", freq: "weekly", priority: "0.8" },
   ...AKADEMIA.kategoriak.map((slug) => ({ path: `/akademia/${slug}`, freq: "weekly", priority: "0.7" })),
+  { path: "/modszertan", freq: "monthly", priority: "0.6" },
   { path: "/advent", freq: "yearly", priority: "0.4" },
   { path: "/rolunk", freq: "yearly", priority: "0.5" },
 ];

@@ -1,8 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { FIZETES, ONLINE_FIZETES, ar, forint, tartalomId } from "../data/fizetes";
-import { getCourse } from "../data/akademia";
-import { useCart, removeFromCart, removeManyFromCart, clearCart } from "../utils/kosar";
+import { useCart, removeFromCart, removeManyFromCart, clearCart, tetel } from "../utils/kosar";
 import { FIOK, useAccount, accesses, startCheckout, sendPurchaseIntent } from "../utils/fiok";
 import { KAPCSOLAT_EMAIL } from "../data/kapcsolat";
 import Arrow from "../components/Arrow";
@@ -24,7 +23,7 @@ const FOLYAMATBAN = "vz_fizetes_folyamatban";
 const ERRORS = {
   nincs_belepve: "A fizetéshez be kell jelentkeznie.",
   ures: "A kosár üres.",
-  megvan: "A kosár minden tanfolyamához van már hozzáférése.",
+  megvan: "A kosár minden tételéhez van már hozzáférése.",
   beleegyezes: "A fizetéshez kérjük, jelölje be a négyzetet.",
   kikapcsolva: "A fizetés jelenleg nem érhető el.",
   tul_sok: "Ma már több vásárlási szándékot is elküldött. Kérjük, várja meg, amíg jelentkezünk, vagy írjon az info@vakzona.com címre.",
@@ -34,16 +33,16 @@ const ERRORS = {
 const errorCode = (e) => (e?.code && ERRORS[e.code] ? e.code : Object.keys(ERRORS).find((k) => e?.message === k));
 
 function Item({ slug, owned }) {
-  const course = getCourse(slug);
+  const course = tetel(slug);
   return (
     <li className={`${CSS.item} ${owned ? CSS.owned : ""}`}>
       <div className={CSS.itemText}>
-        <Link to={`/akademia/${slug}`} className={CSS.itemTitle}>{course?.title || slug}</Link>
-        {course?.subtitle && <span className="meta">{course.subtitle}</span>}
+        <Link to={course.to} className={CSS.itemTitle}>{course.title}</Link>
+        {course.subtitle && <span className="meta">{course.subtitle}</span>}
         {owned && <span className={CSS.ownedNote}>Ehhez már van hozzáférése, ezért kimarad.</span>}
       </div>
       <span className={CSS.price}>{forint(ar(slug))}</span>
-      <button type="button" className={CSS.remove} onClick={() => removeFromCart(slug)} aria-label={`${course?.title || slug} eltávolítása a kosárból`}>
+      <button type="button" className={CSS.remove} onClick={() => removeFromCart(slug)} aria-label={`${course.title} eltávolítása a kosárból`}>
         Eltávolítás
       </button>
     </li>
@@ -99,7 +98,7 @@ function Success({ user }) {
         <ul className={CSS.doneList}>
           {slugs.map((s) => (
             <li key={s}>
-              <Link to={`/akademia/${s}`}>{getCourse(s)?.title || s}</Link>
+              <Link to={tetel(s).to}>{tetel(s).title}</Link>
               <span className="meta">{state.done.includes(s) ? "megnyitva" : "folyamatban"}</span>
             </li>
           ))}
@@ -135,7 +134,7 @@ function Cart() {
   async function sendIntent() {
     setState({ busy: true, error: "" });
     try {
-      await sendPurchaseIntent(payable.map((s) => ({ slug: s, cim: getCourse(s)?.title || s, ar: ar(s) })));
+      await sendPurchaseIntent(payable.map((s) => ({ slug: s, cim: tetel(s).title, ar: ar(s) })));
       setSent({ tetelek: payable, osszeg: total });
       removeManyFromCart(payable);
       setState({ busy: false, error: "" });
@@ -166,13 +165,13 @@ function Cart() {
         <h2 className={CSS.subTitle}>Köszönjük, megkaptuk!</h2>
         <p className={AccountCSS.notice}>
           Vásárlási szándékát elküldtük, a visszaigazolást a <strong>{user?.email}</strong> címre is megküldtük.
-          Hamarosan e-mailben jelentkezünk a fizetés részleteivel. A tanfolyamok a fizetés után ebben a fiókban
+          Hamarosan e-mailben jelentkezünk a fizetés részleteivel. A megvásárolt tartalmak a fizetés után ebben a fiókban
           nyílnak meg.
         </p>
         <ul className={CSS.doneList}>
           {sent.tetelek.map((s) => (
             <li key={s}>
-              <Link to={`/akademia/${s}`}>{getCourse(s)?.title || s}</Link>
+              <Link to={tetel(s).to}>{tetel(s).title}</Link>
               <span className="meta">{forint(ar(s))}</span>
             </li>
           ))}
@@ -216,7 +215,7 @@ function Cart() {
           {!user ? (
             <>
               <p className={AccountCSS.notice}>
-                A megvásárolt tanfolyamok a Vakzóna-fiókjához kerülnek, ezért {ONLINE_FIZETES ? "a fizetéshez" : "a vásárláshoz"} be
+                A megvásárolt tartalmak a Vakzóna-fiókjához kerülnek, ezért {ONLINE_FIZETES ? "a fizetéshez" : "a vásárláshoz"} be
                 kell jelentkeznie. A kosár tartalma megmarad.
               </p>
               <div className={AccountCSS.row}>
@@ -233,7 +232,7 @@ function Cart() {
                 Az elküldés nem jár fizetési kötelezettséggel.
               </p>
               <p className={AccountCSS.notice}>
-                Bejelentkezve: <strong>{user.email}</strong>. A tanfolyamok ehhez a fiókhoz kerülnek, és erre a címre
+                Bejelentkezve: <strong>{user.email}</strong>. A megvásárolt tartalmak ehhez a fiókhoz kerülnek, és erre a címre
                 válaszolunk.
               </p>
               {state.error && <p className={FormCSS.error}>{state.error}</p>}

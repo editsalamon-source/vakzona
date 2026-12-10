@@ -608,7 +608,7 @@ as $$
 $$;
 
 -- p_tetelek: [{ "slug": "ai-act", "cim": "AI Act megfelelés", "ar": 6950 }]; csak zárt tanfolyam lehet benne
--- (amelynek kulcsa a kulcsok táblában van). Hibakódok az üzenetben: 'nincs_belepve', 'ures', 'tul_sok'.
+-- (amelynek kulcsa a kulcsok táblában van), vagy 2026-12-11-től a "modszertan" (az oldal/modszertan hozzáférés). Hibakódok az üzenetben: 'nincs_belepve', 'ures', 'tul_sok'.
 create or replace function public.vasarlasi_szandek(p_tetelek jsonb)
 returns void
 language plpgsql
@@ -630,7 +630,7 @@ begin
     raise exception 'nincs_belepve' using errcode = '42501';
   end if;
 
-  -- csak létező zárt tanfolyam, legfeljebb 20 tétel, mindegyik egyszer; a cím hossza és az ár tartománya korlátozott
+  -- csak létező zárt tanfolyam (vagy a Módszertan), legfeljebb 20 tétel, mindegyik egyszer; a cím hossza és az ár tartománya korlátozott
   select coalesce(jsonb_agg(jsonb_build_object('slug', slug, 'cim', cim, 'ar', ar) order by slug), '[]'::jsonb),
          coalesce(sum(ar), 0)
     into v_tetelek, v_osszeg
@@ -641,7 +641,9 @@ begin
         least(greatest(coalesce(nullif(t->>'ar', '')::numeric, 0), 0), 1000000)::integer as ar
       from jsonb_array_elements(case when jsonb_typeof(p_tetelek) = 'array' then p_tetelek else '[]'::jsonb end) t
       where t->>'slug' ~ '^[a-z0-9-]{1,80}$'
-        and exists (select 1 from public.kulcsok k where k.tartalom = 'akademia/' || (t->>'slug'))
+        and exists (select 1 from public.kulcsok k
+                    where k.tartalom = case when t->>'slug' = 'modszertan' then 'oldal/modszertan'
+                                            else 'akademia/' || (t->>'slug') end)
       limit 20
     ) x;
   if jsonb_array_length(v_tetelek) = 0 then
@@ -703,15 +705,15 @@ begin
         'to', jsonb_build_array(jsonb_build_object('email', v_email)),
         'replyTo', jsonb_build_object('email', 'info@vakzona.com'),
         'subject', 'Megkaptuk vásárlási szándékát – Vakzóna',
-        'htmlContent', '<p>Köszönjük, megkaptuk vásárlási szándékát az alábbi tanfolyamokra:</p>'
+        'htmlContent', '<p>Köszönjük, megkaptuk vásárlási szándékát az alábbi tételekre:</p>'
           || v_html
           || '<p>Az online fizetés még kidolgozás alatt van, ezért hamarosan e-mailben jelentkezünk a fizetés részleteivel. '
-          || 'A tanfolyamok a fizetés után a Vakzóna-fiókjában nyílnak meg. Ez a levél nem számla, és nem jár fizetési kötelezettséggel.</p>'
+          || 'A megvásárolt tartalmak a fizetés után a Vakzóna-fiókjában nyílnak meg. Ez a levél nem számla, és nem jár fizetési kötelezettséggel.</p>'
           || '<p>Ha kérdése van, írjon az <a href="mailto:info@vakzona.com">info@vakzona.com</a> címre.</p>'
           || '<p>Vakzóna<br><a href="https://vakzona.com">vakzona.com</a></p>',
-        'textContent', E'Köszönjük, megkaptuk vásárlási szándékát az alábbi tanfolyamokra:\n\n' || v_szoveg
+        'textContent', E'Köszönjük, megkaptuk vásárlási szándékát az alábbi tételekre:\n\n' || v_szoveg
           || E'\n\nAz online fizetés még kidolgozás alatt van, ezért hamarosan e-mailben jelentkezünk a fizetés részleteivel. '
-          || E'A tanfolyamok a fizetés után a Vakzóna-fiókjában nyílnak meg. Ez a levél nem számla, és nem jár fizetési kötelezettséggel.'
+          || E'A megvásárolt tartalmak a fizetés után a Vakzóna-fiókjában nyílnak meg. Ez a levél nem számla, és nem jár fizetési kötelezettséggel.'
           || E'\n\nHa kérdése van, írjon az info@vakzona.com címre.\n\nVakzóna\nhttps://vakzona.com'
       )
     );

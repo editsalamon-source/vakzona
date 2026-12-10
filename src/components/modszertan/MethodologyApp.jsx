@@ -9,6 +9,7 @@ import { MethodDetail, MethodList } from "./Modszertanok";
 import { ElementDetail, ElementList } from "./Epitoelemek";
 import { ModuleDetail, ModuleList } from "./Modulok";
 import Kapcsolatok from "./Kapcsolatok";
+import { LevelsArt } from "./Diagram";
 import { NEZETEK } from "../../data/modszertanNezetek";
 import PageCSS from "../../css/Page.module.css";
 import CSS from "../../css/Modszertan.module.css";
@@ -58,27 +59,6 @@ const HEAD = {
     stat: { value: data.routes.list.length, label: "útvonal", note: `${data.spine.products.length} munkatermék` },
   },
 };
-
-// a fejsáv saját ábrája: három szint, a középső narancs
-function LevelsArt() {
-  const row = (y, n, r, cls) =>
-    Array.from({ length: n }, (_, i) => <circle key={`${y}${i}`} cx={30 + (i * 300) / (n - 1)} cy={y} r={r} className={cls} />);
-  return (
-    <svg className={CSS.headArt} viewBox="0 0 360 240" aria-hidden="true">
-      <g className={CSS.headLines}>
-        {[0, 1, 2, 3, 4, 5].map((i) => (
-          <path key={i} d={`M${30 + i * 60} 190 C${30 + i * 60} 150 ${60 + i * 50} 150 ${60 + i * 50} 120`} />
-        ))}
-        {[0, 1, 2, 3, 4, 5].map((i) => (
-          <path key={`b${i}`} d={`M${60 + i * 50} 120 C${60 + i * 50} 90 ${30 + i * 55} 90 ${30 + i * 55} 50`} />
-        ))}
-      </g>
-      {row(50, 7, 9, CSS.headMod)}
-      {row(120, 6, 12, CSS.headMt)}
-      {row(190, 11, 6, CSS.headEl)}
-    </svg>
-  );
-}
 
 // A módszertan nézetei; csak a visszafejtés után töltődik be (src/pages/Methodology.jsx a kapu).
 function MethodologyApp() {

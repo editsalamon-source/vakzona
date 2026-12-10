@@ -69,8 +69,8 @@ for (const page of pages) {
 // Visszavont útvonalak: egy korábbi deployban volt saját <út>.html-jük. Ha a mostaniban nincs, a Cloudflare Pages
 // még napokig a régit adja (s-maxage egy hét), az pedig már nem létező /assets/index-….js-re hivatkozik, így
 // a közvetlen betöltés üres lapot ad. Ezért a sima index.html másolata kerül a helyükre, SEO-adat nélkül.
-// A /modszertan 2026-12-08-án nyilvános volt, azóta védett (noindex, nincs a seo.js-ben).
-const retired = ["/modszertan"];
+// (A /modszertan 2026-12-08–10 között ilyen volt, 2026-12-11-től újra a seo.js-ből készül.)
+const retired = [];
 for (const path of retired) {
   const parts = path.split("/").filter(Boolean);
   const file = join(dist, ...parts.slice(0, -1), `${parts.at(-1)}.html`);

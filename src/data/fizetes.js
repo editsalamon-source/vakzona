@@ -24,7 +24,13 @@ export const ARAK = {
   "uzleti-elemzes-ai-projektekhez": 6990, // MT04 – Üzleti elemzés AI-projektekhez (a felhasználó döntése, 2026-12-09)
   "ai-minosegbiztositas": 6990, // MT14 – AI-minőségbiztosítás (a felhasználó döntése, 2026-12-10)
   "meteorologia-pilotaknak": 9950, // Meteorológia érthetően – repülésmeteorológiával (a felhasználó döntése, 2026-12-02)
+  modszertan: 14950, // a Módszertan teljes hozzáférése (MODSZERTAN_TETEL, a felhasználó döntése, 2026-12-11)
 };
+
+// A Módszertan oldal (/modszertan) teljes hozzáférése is kosárba tehető (2026-12-11), ez a kosártétel azonosítója.
+// Csak akkor vehető meg, ha az ára az ARAK-ban szerepel (árat kitalálni nem szabad). Az online (Stripe) fizetés
+// egyelőre csak tanfolyamot ismer (functions/api/fizetes-inditas.js), a vásárlási szándék a Módszertant is.
+export const MODSZERTAN_TETEL = "modszertan";
 
 export const ar = (slug) => (Object.prototype.hasOwnProperty.call(ARAK, slug) ? ARAK[slug] : EGYSEGAR);
 
@@ -35,6 +41,6 @@ export const tetelNev = (cim) => `${cim} – online videótanfolyam`;
 export const VISSZATERITESKOR_VISSZAVON = true;
 
 // a tartalomazonosító a hozzaferes táblában (ugyanaz, mint az adminoldal pipáinál)
-export const tartalomId = (slug) => `akademia/${slug}`;
+export const tartalomId = (slug) => (slug === MODSZERTAN_TETEL ? "oldal/modszertan" : `akademia/${slug}`);
 
 export const forint = (n) => `${new Intl.NumberFormat("hu-HU").format(n)} Ft`;

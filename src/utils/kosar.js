@@ -1,15 +1,25 @@
 import { useSyncExternalStore } from "react";
-import { FIZETES } from "../data/fizetes";
+import { ARAK, FIZETES, MODSZERTAN_TETEL } from "../data/fizetes";
 import { getCourse } from "../data/akademia";
 
 // Kosár: a kiválasztott tanfolyamok url-azonosítói a látogató böngészőjében (localStorage). Árat nem tárol,
 // azt mindig a src/data/fizetes.js adja, a fizetésnél pedig a szerver (functions/api/fizetes-inditas.js) számolja újra.
 
 // megvásárolható = minden létező, nem szabad hozzáférésű tanfolyam (bekapcsolt kosárnál)
+// + a Módszertan teljes hozzáférése, ha van ára
 export const megveheto = (slug) => {
+  if (slug === MODSZERTAN_TETEL) return FIZETES && Object.prototype.hasOwnProperty.call(ARAK, slug);
   const c = FIZETES && getCourse(slug);
   return Boolean(c && !c.free);
 };
+// a tétel neve, rövid leírása és oldala a kosárban
+export function tetel(slug) {
+  if (slug === MODSZERTAN_TETEL)
+    return { title: "AI tanácsadói módszertan", subtitle: "Teljes hozzáférés a Módszertan oldalhoz", to: "/modszertan" };
+  const c = getCourse(slug);
+  return { title: c?.title || slug, subtitle: c?.subtitle, to: `/akademia/${slug}` };
+}
+
 const STORAGE = "vz_kosar";
 const listeners = new Set();
 

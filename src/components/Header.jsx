@@ -120,7 +120,7 @@ function AccountLink() {
 // Kosár ikon (csak bekapcsolt fizetésnél, src/data/fizetes.js), a tételek számával
 function CartLink() {
   const items = useCart();
-  const label = items.length ? `Kosár: ${items.length} tanfolyam` : "Kosár";
+  const label = items.length ? `Kosár: ${items.length} tétel` : "Kosár";
   return (
     <NavLink to="/kosar" className={active(HeaderCSS.account)} aria-label={label} title={label}>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -159,7 +159,8 @@ function AdminLink() {
 function Header() {
   const latest = analyses[0];
   const { season } = useAdvent();
-  // a Módszertan csak annak látszik, akinek az adminoldalon megadták a hozzáférést
+  // a Módszertan menüpontja mindenkinek látszik (2026-12-11-től van nyilvános része), a nézetek panelje
+  // csak annak, akinek az adminoldalon megadták a hozzáférést
   const methodAccess = useAccess(MODSZERTAN_ID);
 
   return (
@@ -182,14 +183,12 @@ function Header() {
             </NavLink>
             <AcademyPanel />
           </div>
-          {methodAccess && (
-            <div className={HeaderCSS.drop}>
-              <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
-                {MODSZERTAN.menu}
-              </NavLink>
-              <MethodPanel />
-            </div>
-          )}
+          <div className={HeaderCSS.drop}>
+            <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
+              {MODSZERTAN.menu}
+            </NavLink>
+            {methodAccess && <MethodPanel />}
+          </div>
           {season && (
             <NavLink to="/advent" className={active(HeaderCSS.advent)} aria-label="Advent: adventi naptár" title="Adventi naptár">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"

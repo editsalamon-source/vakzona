@@ -669,6 +669,27 @@ section > .sectionHead:first-child h2 { margin-top: 64px; }
 .glossItem dd { margin: 4px 0 0; color: #475569; font-size: .9rem; line-height: 1.5; }
 
 /* ---------- mozgáscsökkentés ---------- */
+/* nyilvános lap (MethodologyPublic.jsx): kattintás nélküli szintkártyák, alapelvcímek, hozzáférés panel */
+.levelCardStatic:hover { transform: none; border-color: var(--line); }
+.level1.levelCardStatic:hover { border-color: #fed7aa; }
+.level2.levelCardStatic:hover { border-color: var(--ink); }
+.principleTitles li { padding: 16px 20px; }
+.principleTitles strong { margin-bottom: 0; }
+.pubNotice { margin: 24px 0 0; padding: 14px 20px; border-radius: 1.25rem; background: #fff7ed; border: 1px solid #fed7aa; color: #7c2d12; }
+.pubNotice a { color: var(--accent-dark); font-weight: 600; }
+.access {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); gap: 28px; align-items: start;
+  margin: 72px 0 24px; padding: 32px; border-radius: 1.75rem; background: var(--ink); color: #cbd5e1;
+  scroll-margin-top: 110px;
+}
+.access h2 { color: #fff; font-size: clamp(1.5rem, 3vw, 2.1rem); margin: 10px 0 12px; }
+.access .eyebrow { color: #fdba74; }
+.accessText > p { margin: 0 0 12px; }
+.accessList { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; line-height: 1.5; }
+.accessList strong { color: #fff; }
+.accessBox { padding: 24px; border-radius: 1.25rem; background: #fff; color: var(--ink); }
+@media (max-width: 900px) { .access { grid-template-columns: 1fr; padding: 24px; } }
+
 @media (prefers-reduced-motion: reduce) {
   .chip, .card, .tip, .drawer, .drawerOpen, .drawerLayer, .drawerLayerOpen, .levelCard, .pagerPrev, .pagerNext, .stepCode, .tlDot, .node rect, .routeSteps button, .heat td[data-on] a { transition: none !important; }
   .phasePanel { animation: none; }
