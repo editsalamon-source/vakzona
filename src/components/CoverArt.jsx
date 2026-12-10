@@ -1049,7 +1049,38 @@ function Kuszob() {
   );
 }
 
+// Céltábla (MT14 – AI-minőségbiztosítás): balra válaszlista pipákkal (mérés), az utolsó sor narancs X (a talált hiba),
+// jobbra céltábla célkereszttel, a közepébe szaggatott narancs nyíl fut (red teaming).
+function Celtabla() {
+  const cx = 282, cy = 150;
+  return (
+    <>
+      <rect x="40" y="52" width="176" height="196" rx="12" fill={BG} strokeWidth="1.5" />
+      {[84, 128, 172, 216].map((y, i) => (
+        <g key={y}>
+          <rect x="58" y={y - 12} width="102" height="24" rx="12" fill="currentColor" fillOpacity="0.04" strokeWidth="1.3" />
+          <line x1="70" y1={y} x2={136 - i * 8} y2={y} strokeWidth="1.5" opacity="0.5" />
+          <circle cx="188" cy={y} r="11" strokeWidth="1.5" stroke={i === 3 ? A : "currentColor"}
+            fill={i === 3 ? A : "none"} fillOpacity="0.14" />
+          {i === 3
+            ? <path d="M183 211 l10 10 M193 211 l-10 10" stroke={A} strokeWidth="2.2" />
+            : <path d={`M183 ${y} l4 4 l7 -8`} strokeWidth="1.8" strokeLinejoin="round" />}
+        </g>
+      ))}
+      <circle cx={cx} cy={cy} r="78" fill={BG} strokeWidth="1.5" />
+      <circle cx={cx} cy={cy} r="54" strokeWidth="1.5" opacity="0.7" />
+      <circle cx={cx} cy={cy} r="30" strokeWidth="1.5" />
+      <path d={`M${cx} ${cy - 92} V${cy - 36} M${cx} ${cy + 36} V${cy + 92} M${cx - 92} ${cy} H${cx - 36} M${cx + 36} ${cy} H${cx + 92}`}
+        strokeWidth="1.2" opacity="0.5" />
+      <circle cx={cx} cy={cy} r="10" fill={A} stroke="none" />
+      <path d={`M372 46 L${cx + 14} ${cy - 14}`} stroke={A} strokeWidth="2" strokeDasharray="6 5" strokeLinecap="round" />
+      <path d={`M${cx + 14} ${cy - 30} V${cy - 14} H${cx + 30}`} stroke={A} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  celtabla: Celtabla,
   kuszob: Kuszob,
   jovahagyas: Jovahagyas,
   erintettek: Erintettek,

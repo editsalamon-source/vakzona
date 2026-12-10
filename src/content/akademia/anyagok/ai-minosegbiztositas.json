@@ -1,0 +1,170 @@
+{
+  "0.1": [
+    {
+      "felirat": "Az MT14 módszertan részletes leírása (PDF, 61 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Mind a 16 kísérőanyag egy csomagban: sablonok, kitöltött Lankavíz-példák, fogalomtár (ZIP, PDF és Word)",
+      "tipus": "ZIP"
+    },
+    {
+      "felirat": "Magyar–angol fogalomtár (PDF, 15 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Magyar–angol fogalomtár (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "0.2": [
+    {
+      "felirat": "Engedély és játékszabályok – ellenőrzőlista (PDF, 16 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Engedély és játékszabályok – ellenőrzőlista (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "3.2": [
+    {
+      "felirat": "Mutatókatalógus és alapállapot-jegyzőkönyv (PDF, 18 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Mutatókatalógus és alapállapot-jegyzőkönyv (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "3.3": [
+    {
+      "felirat": "PoC-charta és sikerkritérium-lap, kapujegyzőkönyv – Lankavíz RAG-asszisztens (PDF, 15 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "PoC-charta és sikerkritérium-lap, kapujegyzőkönyv – Lankavíz RAG-asszisztens (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "4.2": [
+    {
+      "felirat": "Tesztkészlet-sablon (PDF, 15 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Tesztkészlet-sablon (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "4.3": [
+    {
+      "felirat": "Értékelési útmutató – szempontrendszer emberi és LLM-bíró értékelőknek (PDF, 13 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Értékelési útmutató – szempontrendszer emberi és LLM-bíró értékelőknek (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "4.4": [
+    {
+      "felirat": "Metrikakártyák – RAG-, válasz-, biztonsági és ágensmetrikák (PDF, 16 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Metrikakártyák – RAG-, válasz-, biztonsági és ágensmetrikák (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "4.5": [
+    {
+      "felirat": "Hibaelemzési munkalap – a hibákból metrika (PDF, 12 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Hibaelemzési munkalap – a hibákból metrika (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "4.6": [
+    {
+      "felirat": "Bíró-ellenőrző lap – az LLM-bíró összevetése az emberi ítélettel (PDF, 12 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Bíró-ellenőrző lap – az LLM-bíró összevetése az emberi ítélettel (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "5.1": [
+    {
+      "felirat": "Ágensértékelési terv (PDF, 16 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Ágensértékelési terv (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "5.4": [
+    {
+      "felirat": "Ágens-feladatleírás, utasításfájl-minta, review-pont lista (PDF, 18 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Ágens-feladatleírás, utasításfájl-minta, review-pont lista (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "6.1": [
+    {
+      "felirat": "Eval-futtatási jegyzőkönyv és regressziós napló (PDF, 15 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Eval-futtatási jegyzőkönyv és regressziós napló (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "6.2": [
+    {
+      "felirat": "Éles monitorozási terv és tesztkészlet-bővítés éles adatokból (PDF, 13 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Éles monitorozási terv és tesztkészlet-bővítés éles adatokból (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "9.2": [
+    {
+      "felirat": "Red teaming terv (PDF, 21 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Red teaming terv (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "9.4": [
+    {
+      "felirat": "Találatnapló (PDF, 11 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Találatnapló (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ],
+  "9.6": [
+    {
+      "felirat": "Red teaming riport – sablon (PDF, 19 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Red teaming riport – sablon (Word, kitölthető)",
+      "tipus": "Word"
+    }
+  ]
+}
