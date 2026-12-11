@@ -1079,7 +1079,74 @@ function Celtabla() {
   );
 }
 
+// Útelágazás (MT05 – Megvalósíthatósági tanulmány és business case): bal oldalt a tanulmány öt fázissal,
+// belőle a döntés három ága: javasolt (pipa), feltételekkel javasolt (narancs), nem javasolt (X).
+function Utelagazas() {
+  const nx = 250, ny = 150;
+  const ends = [80, 150, 220];
+  return (
+    <>
+      <rect x="40" y="48" width="150" height="204" rx="12" fill={BG} strokeWidth="1.5" />
+      {[84, 120, 156, 192, 228].map((y, i) => (
+        <g key={y}>
+          <circle cx="66" cy={y} r="8" strokeWidth="1.5" fill={i === 4 ? "currentColor" : "none"} fillOpacity="0.12" />
+          <line x1="84" y1={y} x2={166 - (i % 2) * 22} y2={y} strokeWidth="1.5" opacity="0.5" />
+          {i < 4 && <line x1="66" y1={y + 8} x2="66" y2={y + 28} strokeWidth="1.2" opacity="0.5" />}
+        </g>
+      ))}
+      <path d={`M190 ${ny} H${nx}`} strokeWidth="1.5" />
+      <rect x={nx - 10} y={ny - 10} width="20" height="20" transform={`rotate(45 ${nx} ${ny})`} fill={BG} strokeWidth="1.5" />
+      {ends.map((y, i) => (
+        <g key={y}>
+          <path d={`M${nx + 10} ${ny} C${nx + 40} ${ny} ${nx + 40} ${y} ${nx + 72} ${y} H${330}`}
+            stroke={i === 1 ? A : "currentColor"} strokeWidth={i === 1 ? 2.2 : 1.5}
+            strokeDasharray={i === 1 ? "6 5" : undefined} strokeLinecap="round" opacity={i === 1 ? 1 : 0.75} />
+          <circle cx="348" cy={y} r="16" strokeWidth="1.5" stroke={i === 1 ? A : "currentColor"}
+            fill={i === 1 ? A : "none"} fillOpacity="0.14" />
+        </g>
+      ))}
+      <path d="M340 80 l6 6 l10 -12" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="M340 150 l6 6 l10 -12" stroke={A} strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round" />
+      <circle cx="361" cy="137" r="4" fill={A} stroke="none" />
+      <path d="M342 214 l12 12 M354 214 l-12 12" strokeWidth="1.8" strokeLinecap="round" />
+    </>
+  );
+}
+
+// Hajókormány (MT07 – AI-irányítás és kockázatkezelés): hat küllő = hat fázis, az egyik fogantyú és a tengely narancs
+// (a vezetői döntés), körülötte a kormány pereme.
+function Hajokormany() {
+  const cx = 200, cy = 150;
+  const ang = [0, 1, 2, 3, 4, 5].map((i) => (i * Math.PI) / 3 - Math.PI / 2);
+  const pt = (a, r) => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+  return (
+    <>
+      <circle cx={cx} cy={cy} r="84" fill={BG} strokeWidth="2" />
+      <circle cx={cx} cy={cy} r="70" strokeWidth="1.5" opacity="0.6" />
+      {ang.map((a, i) => {
+        const [x1, y1] = pt(a, 22);
+        const [x2, y2] = pt(a, 84);
+        const [x3, y3] = pt(a, 118);
+        const on = i === 1;
+        return (
+          <g key={i}>
+            <line x1={x1} y1={y1} x2={x2} y2={y2} strokeWidth="2" stroke={on ? A : "currentColor"} />
+            <line x1={x2} y1={y2} x2={x3} y2={y3} strokeWidth="7" strokeLinecap="round"
+              stroke={on ? A : "currentColor"} opacity={on ? 1 : 0.85} />
+          </g>
+        );
+      })}
+      <circle cx={cx} cy={cy} r="22" fill={BG} strokeWidth="2" />
+      <circle cx={cx} cy={cy} r="9" fill={A} stroke="none" />
+      <path d="M318 248 a120 120 0 0 0 0 -196" strokeWidth="1.3" strokeDasharray="4 6" opacity="0.5" />
+      <path d="M312 56 l7 -5 l2 9" strokeWidth="1.3" opacity="0.5" strokeLinejoin="round" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  hajokormany: Hajokormany,
+  utelagazas: Utelagazas,
   celtabla: Celtabla,
   kuszob: Kuszob,
   jovahagyas: Jovahagyas,

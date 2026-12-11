@@ -22,6 +22,8 @@ export const ARAK = {
   "ai-jartassag": 1950, // AI-jártasság (a felhasználó döntése, 2026-11-27)
   "tesztautomatizalas-mi-vel": 5950, // Tesztautomatizálás MI-vel (a felhasználó döntése, 2026-11-30)
   "uzleti-elemzes-ai-projektekhez": 6990, // MT04 – Üzleti elemzés AI-projektekhez (a felhasználó döntése, 2026-12-09)
+  "megvalosithatosagi-tanulmany": 5990, // MT05 – Megvalósíthatósági tanulmány és business case (a felhasználó döntése, 2026-12-11)
+  "ai-iranyitas": 3990, // MT07 – AI-irányítás és kockázatkezelés (a felhasználó döntése, 2026-12-11)
   "ai-minosegbiztositas": 6990, // MT14 – AI-minőségbiztosítás (a felhasználó döntése, 2026-12-10)
   "meteorologia-pilotaknak": 9950, // Meteorológia érthetően – repülésmeteorológiával (a felhasználó döntése, 2026-12-02)
   modszertan: 14950, // a Módszertan teljes hozzáférése (MODSZERTAN_TETEL, a felhasználó döntése, 2026-12-11)
