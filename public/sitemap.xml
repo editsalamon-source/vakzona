@@ -184,6 +184,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/akademia/megvalosithatosagi-tanulmany</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/akademia/meteorologia-pilotaknak</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
