@@ -496,7 +496,8 @@ const iv = crypto.getRandomValues(new Uint8Array(12));
 const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(json)));
 writeFileSync(OUT_ENC, Buffer.concat([Buffer.from("VZP1"), Buffer.from(stored.so, "base64"), iv, sealed]));
 // Nyilvános kivonat (2026-12-11, a felhasználó döntése): a /modszertan hozzáférés nélkül is mutatja a háromszintű
-// ábrát (azonosítók, rövid nevek, csoportok, kapcsolatok), a három szint kártyáit, a bevezetőt és az alapelvek címeit.
+// ábrát (azonosítók, rövid nevek, csoportok, kapcsolatok), a három szint kártyáit, a bevezetőt és az alapelvek címeit,
+// 2026-12-13-tól a Módszertanok listáját is (kártyánként cél, időigény, szegmensek, fázisszám).
 // Leírás, lépés, munkatermék, útvonal, fogalomtár nem kerül bele. Verziózott: src/data/modszertanNyilvanos.json.
 const phaseEls = (mtId, codes) =>
   methods.find((m) => m.id === mtId).phases.filter((p) => !codes || codes.includes(p.code)).flatMap((p) => p.elements);
@@ -508,7 +509,17 @@ const pub = {
   groups: groups.map((g) => ({ id: g.id, name: g.name, items: g.items })),
   families: families.map((f) => ({ id: f.id, name: f.name, items: f.items })),
   elements: elements.map((e) => ({ id: e.id, name: e.name, short: e.short, group: e.group })),
-  methods: methods.map((m) => ({ id: m.id, name: m.name, short: m.short })),
+  // a nyilvános Módszertanok listához (2026-12-11): cél, időigény, szegmensek, a fázisok száma (a fázisok neve és
+  // tartalma nem)
+  methods: methods.map((m) => ({
+    id: m.id,
+    name: m.name,
+    short: m.short,
+    purpose: m.purpose,
+    time: m.time,
+    segments: m.segments,
+    phaseCount: m.phases.length,
+  })),
   modules: modules.map((m) => ({
     id: m.id,
     name: m.name,

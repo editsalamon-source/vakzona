@@ -35,6 +35,11 @@ const seo = {
     description:
       "Moduláris AI tanácsadói keretrendszer: 44 építőelem, 15 módszertan és 30 szolgáltatásmodul egy ábrán, alapelvekkel. A részletek teljes hozzáféréssel nyílnak meg.",
   },
+  "/modszertan/modszertanok": {
+    title: "Módszertanok – AI tanácsadói módszertan – Vakzóna",
+    description:
+      "Tizenöt AI-módszertan a felméréstől a minőségbiztosításig: cél, fázisok száma, időigény és célszegmensek, tanfolyammal az Akadémián.",
+  },
   "/advent": {
     title: "Adventi naptár – Vakzóna",
     description: "Adventi naptár munkahelyi humorral: december 1-jétől 24-éig naponta kinyílik egy ablak, mögötte egy abszurd bölcsesség a munkáról.",

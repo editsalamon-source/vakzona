@@ -520,77 +520,212 @@
   {
    "id": "MT01",
    "name": "AI readiness felmérés",
-   "short": "Readiness-felmérés"
+   "short": "Readiness-felmérés",
+   "purpose": "kiinduló kép az AI-képességről és a következő lépésről",
+   "time": "gyorsdiagnózis: fél nap + 2–3 nap összefoglaló, teljes: 2–4 hét, KKV-nál 1–2 hét.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "phaseCount": 5
   },
   {
    "id": "MT02",
    "name": "AI-stratégia",
-   "short": "AI-stratégia"
+   "short": "AI-stratégia",
+   "purpose": "értékre épülő, jóváhagyott AI-stratégia és portfólió",
+   "time": "teljes: 6–7 hónap, gyorsított: 6–8 hét, közszféra-változat teljes vagy gyorsított ütemben.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT03",
    "name": "AI-lehetőségfeltárás szoftverszállítóknak (AI a termékben)",
-   "short": "Szállítói lehetőségfeltárás"
+   "short": "Szállítói lehetőségfeltárás",
+   "purpose": "AI-bővítési javaslat egy meglévő szoftvertermékre",
+   "time": "gyors kb. 2 hét, teljes 3–6 hét.",
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 1,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT04",
    "name": "Üzleti elemzés AI-projektekhez",
-   "short": "Üzleti elemzés"
+   "short": "Üzleti elemzés",
+   "purpose": "AI-specifikus követelmények és mérhető átvétel",
+   "time": "fázisonként 2–6 hét.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 5
   },
   {
    "id": "MT05",
    "name": "Megvalósíthatósági tanulmány és business case",
-   "short": "Megvalósíthatósági tanulmány"
+   "short": "Megvalósíthatósági tanulmány",
+   "purpose": "döntésre kész tanulmány egy AI-beruházásról",
+   "time": "forrásalapú elemzés 1–2 hét, gyors tanulmány 2–4 hét, teljes 6–10 hét.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "phaseCount": 5
   },
   {
    "id": "MT06",
    "name": "AI-projektvezetés (életciklus és fáziskapuk)",
-   "short": "AI-projektvezetés"
+   "short": "AI-projektvezetés",
+   "purpose": "AI-projekt vezetése kapukkal az ötlettől az éles üzemig",
+   "time": "workshop 1 nap, PoC-tervezés 1–2 hét, maga a PoC jellemzően 4–8 hét, állapotfelmérés 1–2 hét, kísérés a projekt idejére.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT07",
    "name": "AI-irányítás és kockázatkezelés",
-   "short": "AI-irányítás"
+   "short": "AI-irányítás",
+   "purpose": "ki dönt, milyen szabályok és kockázati rend szerint",
+   "time": "„Start”: 2–3 hét, irányítási modell: 4–8 hét, folyamatos: negyedéves ciklus.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT08",
    "name": "AI Act megfelelés",
-   "short": "AI Act megfelelés"
+   "short": "AI Act megfelelés",
+   "purpose": "megfelelés az EU AI Act szerint, szerepre és kockázatra szabva",
+   "time": "gyorsdiagnózis 2–3 hét, teljes program 2–6 hónap, utána éves ciklus.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 8
   },
   {
    "id": "MT09",
    "name": "ISO/IEC 42001 AI-irányítási rendszer",
-   "short": "ISO/IEC 42001 AIMS"
+   "short": "ISO/IEC 42001 AIMS",
+   "purpose": "tanúsítható AI-irányítási rendszer",
+   "time": "hiányelemzés 2–4 hét, bevezetés 4–9 hónap.",
+   "segments": {
+    "kkv": 0,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT10",
    "name": "Adatvédelem és integrált megfelelés (GDPR/DPIA, NIS2, Data Act)",
-   "short": "Adatvédelem és integrált megfelelés"
+   "short": "Adatvédelem és integrált megfelelés",
+   "purpose": "adatvédelem és az átfedő szabályok közös kezelése",
+   "time": "gyorsaudit 1–2 hét, DPIA rendszerenként 2–4 hét, szabályozási térkép 2–4 hét.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 5
   },
   {
    "id": "MT11",
    "name": "Platform- és szuverenitási döntés",
-   "short": "Platform- és szuverenitási döntés"
+   "short": "Platform- és szuverenitási döntés",
+   "purpose": "előfizetés, piaci termék vagy saját platform, modellkapu",
+   "time": "döntési workshop és elemzés 1–3 hét, platformterv 2–4 hét, költségaudit 2–3 hét.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 1
+   },
+   "phaseCount": 7
   },
   {
    "id": "MT12",
    "name": "AI-támogatott fejlesztés és szoftvergyár (AI-natív SDLC)",
-   "short": "AI-natív SDLC"
+   "short": "AI-natív SDLC",
+   "purpose": "AI-támogatott fejlesztés szabályokkal, méréssel, szoftvergyár felé",
+   "time": "workshop fél nap, felmérés 2–4 hét, pilot 1–3 hónap, szoftvergyár-felmérés 2–3 hét, pilot 4–8 hét.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 1,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 7
   },
   {
    "id": "MT13",
    "name": "Ágens-tervezés és ágens-governance",
-   "short": "Ágens-governance"
+   "short": "Ágens-governance",
+   "purpose": "ágensek indokoltsága, autonómiája és kontrolljai",
+   "time": "workshop 1 nap, felmérés és keretkialakítás 3–6 hét.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT14",
    "name": "AI-minőségbiztosítás (eval, red teaming, tesztelés)",
-   "short": "AI-minőségbiztosítás"
+   "short": "AI-minőségbiztosítás",
+   "purpose": "mért minőség, biztonsági tesztelés, megbízható átvétel",
+   "time": "QA-projekt 3–6 hét, tesztautomatizálási pilot 3–6 hét, workshop 1 nap, monitorozás folyamatos.",
+   "segments": {
+    "kkv": 1,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 6
   },
   {
    "id": "MT15",
    "name": "AI-jártasság és képességfejlesztés",
-   "short": "AI-jártasság"
+   "short": "AI-jártasság",
+   "purpose": "szerepre szabott jártasság és belső módszertani tudás",
+   "time": "vezetői briefing fél–egy nap, program 2–6 hét, workshop 1 óra – 1 nap, e-learning folyamatos.",
+   "segments": {
+    "kkv": 2,
+    "nagyvallalat": 2,
+    "kozszfera": 2,
+    "fejlesztoceg": 2
+   },
+   "phaseCount": 5
   }
  ],
  "modules": [

@@ -37,7 +37,7 @@ function entryFor(pathname) {
     };
   }
   // a Módszertan aloldalai (/modszertan/…) szándékosan nincsenek itt (noindex, csak hozzáféréssel nyílnak), a címet
-  // az oldal maga állítja be (src/components/modszertan/MethodologyApp.jsx), a nyilvános /modszertan a seo.js-ben van
+  // az oldal maga állítja be (src/components/modszertan/MethodologyApp.jsx), a nyilvános /modszertan és /modszertan/modszertanok a seo.js-ben van
   return null;
 }
 

@@ -45,7 +45,7 @@ function Footer() {
           {/* mindenkinek látszik, a nézetek linkjei csak hozzáféréssel */}
           <div className={FooterCSS.col}>
             <span className={FooterCSS.label}>{MODSZERTAN.menu}</span>
-            {(methodAccess ? NEZETEK : NEZETEK.slice(0, 1)).map((n) => (
+            {(methodAccess ? NEZETEK : NEZETEK.filter((n) => n.slug === "" || n.slug === "modszertanok")).map((n) => (
               <Link key={n.slug} to={n.slug ? `/modszertan/${n.slug}` : "/modszertan"}>
                 {n.name}
               </Link>
