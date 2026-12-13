@@ -1220,7 +1220,38 @@ function Gondolatlanc() {
   );
 }
 
+// Túlóra (túldolgoztatás): öt munkanap oszlopa a szaggatott 8 órás vonalig, a vonal fölötti részük
+// csak szaggatott körvonal (a nyilvántartásban nem látszó túlóra), az egyik nap narancs. Mellette óralap.
+function Tulora() {
+  const days = [0, 1, 2, 3, 4];
+  const extra = [36, 58, 44, 70, 28];
+  const base = 214, eight = 134;
+  return (
+    <>
+      <line x1="40" y1={eight} x2="300" y2={eight} strokeWidth="1.3" strokeDasharray="6 5" opacity="0.6" />
+      {days.map((i) => {
+        const x = 52 + i * 48;
+        const on = i === 3;
+        return (
+          <g key={i}>
+            <rect x={x} y={eight} width="30" height={base - eight} rx="3" strokeWidth="1.6"
+              fill={on ? A : "none"} fillOpacity={on ? 0.12 : 0} stroke={on ? A : "currentColor"} />
+            <rect x={x} y={eight - extra[i]} width="30" height={extra[i]} rx="3" strokeWidth="1.4"
+              strokeDasharray="3 4" stroke={on ? A : "currentColor"} opacity={on ? 1 : 0.55} />
+          </g>
+        );
+      })}
+      <circle cx="330" cy="80" r="34" strokeWidth="1.8" />
+      <path d="M330 56 v24 l16 12" strokeWidth="2" />
+      <path d="M330 46 a34 34 0 0 1 32 22" strokeWidth="3" stroke={A} />
+      <line x1="40" y1={base} x2="300" y2={base} strokeWidth="1.5" />
+      <line x1="40" y1="262" x2="360" y2="262" strokeWidth="1.5" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  tulora: Tulora,
   ujjlenyomat: Ujjlenyomat,
   gondolatlanc: Gondolatlanc,
   hajokormany: Hajokormany,
