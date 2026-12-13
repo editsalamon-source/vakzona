@@ -1250,7 +1250,51 @@ function Tulora() {
   );
 }
 
+// Tanúsítvány (MT09 – ISO/IEC 42001): irányítási rendszer tanúsítványa, a pecsétben a PDCA-kör négy íve,
+// a negyedik (beavatkozás, fejlesztés) narancs
+function Tanusitvany() {
+  const cx = 276, cy = 186, r = 34;
+  const arc = (i) => {
+    const a0 = (i * Math.PI) / 2 - Math.PI / 2 + 0.22;
+    const a1 = a0 + Math.PI / 2 - 0.44;
+    const p = (a) => `${(cx + r * Math.cos(a)).toFixed(1)} ${(cy + r * Math.sin(a)).toFixed(1)}`;
+    const e = [cx + r * Math.cos(a1), cy + r * Math.sin(a1)];
+    const t = a1 + Math.PI / 2;
+    const h1 = [e[0] - 7 * Math.cos(t) + 5 * Math.cos(a1), e[1] - 7 * Math.sin(t) + 5 * Math.sin(a1)];
+    const h2 = [e[0] - 7 * Math.cos(t) - 5 * Math.cos(a1), e[1] - 7 * Math.sin(t) - 5 * Math.sin(a1)];
+    return { d: `M${p(a0)} A${r} ${r} 0 0 1 ${p(a1)}`, h: `M${h1.join(" ")} L${e.join(" ")} L${h2.join(" ")}` };
+  };
+  return (
+    <>
+      <rect x="56" y="40" width="228" height="214" rx="10" fill="currentColor" fillOpacity="0.03" strokeWidth="1.6" />
+      <rect x="68" y="52" width="204" height="190" rx="6" strokeWidth="1" opacity="0.45" />
+      <line x1="104" y1="82" x2="236" y2="82" strokeWidth="3" strokeLinecap="round" />
+      <line x1="122" y1="102" x2="218" y2="102" strokeWidth="1.5" opacity="0.6" />
+      {[130, 148, 166].map((y, i) => (
+        <line key={y} x1="88" y1={y} x2={i === 2 ? 180 : 214} y2={y} strokeWidth="1.4" opacity="0.5" />
+      ))}
+      <line x1="88" y1="220" x2="160" y2="220" strokeWidth="1.3" opacity="0.6" />
+      <path d="M256 222 l-10 46 l18 -10 l12 16 l4 -48" fill={BG} strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M296 222 l10 46 l-18 -10 l-12 16" fill={BG} strokeWidth="1.5" strokeLinejoin="round" />
+      <circle cx={cx} cy={cy} r="52" fill={BG} strokeWidth="2" />
+      <circle cx={cx} cy={cy} r="46" strokeWidth="1" strokeDasharray="2 4" opacity="0.6" />
+      {[0, 1, 2, 3].map((i) => {
+        const { d, h } = arc(i);
+        const on = i === 3;
+        return (
+          <g key={i} stroke={on ? A : "currentColor"}>
+            <path d={d} strokeWidth={on ? 3 : 2} />
+            <path d={h} strokeWidth={on ? 3 : 2} strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        );
+      })}
+      <circle cx={cx} cy={cy} r="5" fill={A} stroke="none" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  tanusitvany: Tanusitvany,
   tulora: Tulora,
   ujjlenyomat: Ujjlenyomat,
   gondolatlanc: Gondolatlanc,
