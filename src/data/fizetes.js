@@ -24,6 +24,7 @@ export const ARAK = {
   "uzleti-elemzes-ai-projektekhez": 6990, // MT04 – Üzleti elemzés AI-projektekhez (a felhasználó döntése, 2026-12-09)
   "megvalosithatosagi-tanulmany": 5990, // MT05 – Megvalósíthatósági tanulmány és business case (a felhasználó döntése, 2026-12-11)
   "ai-iranyitas": 3990, // MT07 – AI-irányítás és kockázatkezelés (a felhasználó döntése, 2026-12-11)
+  "iso-iec-42001": 6990, // MT09 – ISO/IEC 42001 AI-irányítási rendszer (a felhasználó döntése, 2026-12-13)
   "ai-minosegbiztositas": 6990, // MT14 – AI-minőségbiztosítás (a felhasználó döntése, 2026-12-10)
   "meteorologia-pilotaknak": 9950, // Meteorológia érthetően – repülésmeteorológiával (a felhasználó döntése, 2026-12-02)
   modszertan: 14950, // a Módszertan teljes hozzáférése (MODSZERTAN_TETEL, a felhasználó döntése, 2026-12-11)
