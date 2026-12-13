@@ -29,7 +29,7 @@ Egy hétperces videó, hat fejezetben:
 - **Hogyan kezdj hozzá?** Hat lépés az adattérképtől az éves felülvizsgálatig.
 - **Mi a tét? Összefoglalás:** bírság, kártérítés, bizalom, és amit érdemes megjegyezni.
 
-Az MI-szolgáltatások adatvédelmi kérdéseiről szól az [MI-szolgáltatások és adatvédelem](/akademia/mi-adatvedelem) tanfolyam.
+A videó végén említett részletes, 38 leckés tanfolyam a [GDPR a gyakorlatban](/akademia/gdpr-a-gyakorlatban). Az MI-szolgáltatások adatvédelmi kérdéseiről szól az [MI-szolgáltatások és adatvédelem](/akademia/mi-adatvedelem) tanfolyam.
 
 ## Hogyan működik?
 

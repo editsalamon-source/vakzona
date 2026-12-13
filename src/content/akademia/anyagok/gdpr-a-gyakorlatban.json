@@ -1,0 +1,48 @@
+{
+  "12": [
+    {
+      "felirat": "Adatkezelési nyilvántartás – sablon (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "14": [
+    {
+      "felirat": "Adatvédelmi hatásvizsgálat (DPIA) – sablon (PDF)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Adatvédelmi hatásvizsgálat (DPIA) – kitölthető sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "23": [
+    {
+      "felirat": "Érintetti kérelmek naplója – sablon (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "25": [
+    {
+      "felirat": "Adatvédelmi incidens – runbook sablon (PDF)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Adatvédelmi incidens – kitölthető runbook sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "01": [
+    {
+      "felirat": "GDPR szószedet – magyar–angol szakszótár, 135 fogalom (PDF, 19 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "GDPR szószedet (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "Az összes bónuszanyag egyben: szószedet és négy sablon (ZIP)",
+      "tipus": "ZIP"
+    }
+  ]
+}
