@@ -701,6 +701,42 @@ function Lakat() {
   );
 }
 
+// Ujjlenyomat (GDPR a gyakorlatban): a személyes adat ujjlenyomata, egyik íve narancs (a védendő adat),
+// mellette az adatlap sorai: kettő kipipálva, egy lakattal védve.
+function Ujjlenyomat() {
+  const cx = 130, cy = 160;
+  const arcs = [14, 28, 42, 56, 70];
+  return (
+    <>
+      <rect x="40" y="62" width="180" height="196" rx="20" fill={BG} strokeWidth="1.5" />
+      {arcs.map((r, i) => {
+        const on = i === 2;
+        return (
+          <path key={r} d={`M${cx - r} ${cy + 18} V${cy} a${r} ${r} 0 0 1 ${2 * r} 0 V${cy + 26 + i * 6}`}
+            stroke={on ? A : "currentColor"} strokeWidth={on ? 2.4 : 1.5} strokeLinecap="round"
+            strokeDasharray={i === 4 ? "5 6" : undefined} opacity={on ? 1 : 0.8} />
+        );
+      })}
+      <line x1={cx} y1={cy - 4} x2={cx} y2={cy + 40} strokeWidth="1.5" strokeLinecap="round" />
+      {[104, 152, 200].map((y, i) => (
+        <g key={y}>
+          <rect x="248" y={y - 16} width="112" height="32" rx="8" fill="currentColor" fillOpacity="0.04" strokeWidth="1.3" />
+          <line x1="262" y1={y} x2={318 - i * 12} y2={y} strokeWidth="1.5" opacity="0.5" />
+          {i < 2
+            ? <path d={`M336 ${y} l4 4 l8 -9`} strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+            : (
+              <g stroke={A} strokeWidth="1.8">
+                <path d={`M337 ${y - 2} v-4 a5 5 0 0 1 10 0 v4`} />
+                <rect x="333" y={y - 2} width="18" height="12" rx="2" fill={A} fillOpacity="0.16" />
+              </g>
+            )}
+        </g>
+      ))}
+      <path d="M220 160 H248" strokeWidth="1.2" strokeDasharray="3 5" opacity="0.5" />
+    </>
+  );
+}
+
 // Dominó (NIS2 zero to hero): egyetlen támadás láncreakciót indít; az első, narancs dominó dönti a többit.
 function Domino() {
   const tilt = [40, 28, 16, 6, 0, 0];
@@ -1144,7 +1180,49 @@ function Hajokormany() {
   );
 }
 
+// Gondolatlánc (neuralese): balra olvasható szövegdobozok láncban, jobbra a lánc számsorokká (pontoszlopokká)
+// válik. Felül a narancs szem (a monitor), szaggatott tekintete a szöveges részt látja, a számsoroknál megszakad.
+function Gondolatlanc() {
+  const tokens = [44, 104, 164];
+  const vecs = [234, 282, 330];
+  const dots = [0, 1, 2, 3, 4, 5];
+  return (
+    <>
+      {tokens.map((x, i) => (
+        <g key={`t${i}`}>
+          <rect x={x} y="164" width="44" height="32" rx="5" strokeWidth="1.5" />
+          <line x1={x + 9} y1="176" x2={x + 35} y2="176" strokeWidth="1.3" />
+          <line x1={x + 9} y1="185" x2={x + 27 - i * 4} y2="185" strokeWidth="1.3" opacity="0.7" />
+        </g>
+      ))}
+      {vecs.map((x, i) => (
+        <g key={`v${i}`}>
+          <rect x={x - 8} y="124" width="28" height="110" rx="6" strokeWidth="1.5" />
+          {dots.map((d) => (
+            <circle key={d} cx={x + 6} cy={138 + d * 16} r={2.6 + ((d * 7 + i * 3) % 4) * 0.7}
+              fill="currentColor" stroke="none" opacity={0.35 + ((d * 5 + i * 2) % 6) * 0.11} />
+          ))}
+        </g>
+      ))}
+      {[[88, 104], [148, 164], [208, 226], [254, 274], [302, 322]].map(([x1, x2], i) => (
+        <path key={`k${i}`} d={`M${x1 - 10} ${i < 3 ? 162 : 122} Q${(x1 + x2) / 2} ${i < 3 ? 138 : 102} ${x2 + 10} ${i < 2 ? 162 : 122}`}
+          strokeWidth="1.3" opacity={i < 2 ? 0.8 : 0.55} strokeDasharray={i < 2 ? undefined : "3 4"} />
+      ))}
+      <g stroke={A}>
+        <path d="M84 66 q36 -30 72 0 q-36 30 -72 0 z" strokeWidth="2" fill={A} fillOpacity="0.1" />
+        <circle cx="120" cy="66" r="9" fill={A} stroke="none" />
+        <path d="M110 84 L70 158 M120 86 L126 158 M130 84 L182 158" strokeWidth="1.2" strokeDasharray="3 5" />
+        <path d="M152 78 L222 104" strokeWidth="1.2" strokeDasharray="3 5" opacity="0.5" />
+        <path d="M228 98 l10 10 m0 -10 l-10 10" strokeWidth="1.8" />
+      </g>
+      <line x1="40" y1="262" x2="360" y2="262" strokeWidth="1.5" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  ujjlenyomat: Ujjlenyomat,
+  gondolatlanc: Gondolatlanc,
   hajokormany: Hajokormany,
   utelagazas: Utelagazas,
   celtabla: Celtabla,
