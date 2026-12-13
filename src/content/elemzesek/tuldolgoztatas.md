@@ -11,7 +11,7 @@ szám: 2,2% vs. 6,3% | szokásosan heti 49 óránál többet dolgozók aránya, 
 szám: 400 óra | ennyi túlóra rendelhető el és vállalható évente, kb. tíz teljes munkahét
 szám: 8% vs. 38% | ennyi cég tért vissza az ötnapos hétre legalább két, illetve legfeljebb egy szervezeti változtatással (portugál kísérlet)
 szám: 78 | nyilvános forrás
-pdf: tuldolgoztatas-v1.0.pdf | 75 oldal
+pdf: tuldolgoztatas-v1.1.pdf | 75 oldal
 ---
 
 > **A túlóra, amit a statisztika nem lát**
@@ -48,7 +48,7 @@ pdf: tuldolgoztatas-v1.0.pdf | 75 oldal
 >
 > Tartós túlterhelés mellett a rövidebb hét magától nem működik. Portugáliában a legalább két szervezeti változtatást végző cégek 8 százaléka tért vissza az ötnapos hétre, a kevesebbet végzőké 38 százaléka, igaz, csak négy visszalépő cég alapján. Ellátási területeken a sikeres esetek többségében pótlólagos létszámot is felvettek.
 >
-> A két magyar kísérlet ezt a mintát követte. A Telekom 4×8 óráról 4×9 órára váltott, majd 2024 februárjában leállította a kísérletet. A Libri a karácsonyi csúcsban visszaállt az ötnapos hétre, 2024 júniusától pedig megszüntette a négynapos hetet. **Ahol a terhelést nem rendezték, a rövidebb hétből hosszabb nap vagy visszalépés lett.**
+> A Libri kísérlete ezt a mintát követte: a karácsonyi csúcsban visszaállt az ötnapos hétre, 2024 júniusától pedig megszüntette a négynapos hetet. A Telekom 4×8 óráról 4×9 órára váltott, majd 2024 februárjában szintén leállította a kísérletet, a leállás okairól azonban a források ellentmondanak egymásnak. **Ahol a terhelést nem rendezték, a rövidebb hétből hosszabb nap vagy visszalépés lett.**
 >
 > A gondolatmenet vége tehát közepesen alátámasztott, az eleje viszont gyenge. Nem tudjuk, hány embert érint Magyarországon tartós, rejtett túlmunka. A legfontosabb hiányzó vizsgálat egy olyan kísérlet volna, amely túlterhelt szervezetekben a rövidebb hetet létszámpótlással és anélkül veti össze.
 >

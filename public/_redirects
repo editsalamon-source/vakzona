@@ -3,3 +3,4 @@
 # Az SPA-visszaesés automatikus: mivel nincs legfelső szintű 404.html, a Pages minden ismeretlen útra az index.html-t adja.
 /fiok/admin  /admin     301
 /tortenelem  /tudomany  301
+/elemzesek/tuldolgoztatas/tuldolgoztatas-v1.0.pdf /elemzesek/tuldolgoztatas/tuldolgoztatas-v1.1.pdf 301
