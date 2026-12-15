@@ -1,0 +1,122 @@
+{
+  "10": [
+    {
+      "felirat": "L6-03 Átadás előtti ellenőrzőlista – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "01": [
+    {
+      "felirat": "Az MT03 módszertan részletes leírása, v1.0 (PDF, 66 oldal)",
+      "tipus": "PDF"
+    },
+    {
+      "felirat": "Sablonkészlet: mind a 13 sablon és a 6 magyarázó példa egy csomagban (ZIP, Word, Excel, PDF)",
+      "tipus": "ZIP"
+    }
+  ],
+  "04": [
+    {
+      "felirat": "L1-01 Megbízási lap – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "L1-02 Dokumentum- és hozzáférés-bekérő – sablon (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "04p": [
+    {
+      "felirat": "Magyarázó példa: megbízás és keretek, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ],
+  "05a": [
+    {
+      "felirat": "L2-01 AI-lehetőség munkafüzet – sablon (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "05b": [
+    {
+      "felirat": "L2-02 AI-jelek ellenőrzőlistája – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "05p": [
+    {
+      "felirat": "Magyarázó példa: rendszer- és dokumentumfeltárás, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ],
+  "06": [
+    {
+      "felirat": "L3-01 Kulcsfelhasználói interjú-útmutató – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "L3-02 Lehetőségfeltáró műhelymunka – forgatókönyv – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "L3-03 Rövid validáló megbeszélés – forgatókönyv – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "06p": [
+    {
+      "felirat": "Magyarázó példa: validálás a felhasználókkal, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ],
+  "07a": [
+    {
+      "felirat": "L4-01 Esetkártya – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "07p": [
+    {
+      "felirat": "Magyarázó példa: esetek kidolgozása, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ],
+  "08a": [
+    {
+      "felirat": "L5-02 Ügyfél-ellenőrző kérdőív – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "08c": [
+    {
+      "felirat": "L5-01 MI-rendelet és adatvédelmi gyorsellenőrzés – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "08p": [
+    {
+      "felirat": "Magyarázó példa: értékelés és rangsor, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ],
+  "09": [
+    {
+      "felirat": "L6-01 AI-bővítési javaslat – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "L6-02 Javaslatbemutató és döntési megbeszélés – forgatókönyv – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "L6-03 Átadás előtti ellenőrzőlista – sablon (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "09p": [
+    {
+      "felirat": "Magyarázó példa: javaslat és döntés, a szervizhálózat esetén (PDF)",
+      "tipus": "PDF"
+    }
+  ]
+}

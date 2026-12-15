@@ -23,6 +23,7 @@ export const ARAK = {
   "tesztautomatizalas-mi-vel": 5950, // Tesztautomatizálás MI-vel (a felhasználó döntése, 2026-11-30)
   "uzleti-elemzes-ai-projektekhez": 6990, // MT04 – Üzleti elemzés AI-projektekhez (a felhasználó döntése, 2026-12-09)
   "megvalosithatosagi-tanulmany": 5990, // MT05 – Megvalósíthatósági tanulmány és business case (a felhasználó döntése, 2026-12-11)
+  "szallitoi-lehetosegfeltaras": 5990, // MT03 – AI-lehetőségfeltárás szoftverszállítóknak (a felhasználó döntése, 2026-12-15)
   "ai-iranyitas": 3990, // MT07 – AI-irányítás és kockázatkezelés (a felhasználó döntése, 2026-12-11)
   "iso-iec-42001": 6990, // MT09 – ISO/IEC 42001 AI-irányítási rendszer (a felhasználó döntése, 2026-12-13)
   "ai-minosegbiztositas": 6990, // MT14 – AI-minőségbiztosítás (a felhasználó döntése, 2026-12-10)

@@ -1149,6 +1149,43 @@ function Utelagazas() {
   );
 }
 
+// Rendszerjel (MT03 – AI-lehetőségfeltárás szoftverszállítóknak): a meglévő rendszer ablaka sorokkal, a sorok mellett
+// jelek (AI-jelek), a narancs jelből vezet a vonal a javaslatlapra, amelyen rangsorolt sávok és egy áthúzott tétel
+// (a „nem javasoljuk” lista) látszik.
+function Rendszerjel() {
+  const rows = [112, 140, 168, 196, 224];
+  const jel = [0, 2, 4];
+  return (
+    <>
+      <rect x="36" y="56" width="190" height="196" rx="10" fill={BG} strokeWidth="1.5" />
+      <line x1="36" y1="84" x2="226" y2="84" strokeWidth="1.5" />
+      {[52, 64, 76].map((x) => <circle key={x} cx={x} cy="70" r="3.2" strokeWidth="1.2" />)}
+      <line x1="80" y1="84" x2="80" y2="252" strokeWidth="1.2" opacity="0.5" />
+      {[104, 124, 144].map((y) => <line key={y} x1="48" y1={y} x2="68" y2={y} strokeWidth="1.2" opacity="0.5" />)}
+      {rows.map((y, i) => (
+        <g key={y}>
+          <line x1="94" y1={y} x2={190 - (i % 3) * 22} y2={y} strokeWidth="1.5" opacity="0.6" />
+          {jel.includes(i) && (
+            <circle cx="208" cy={y} r={i === 2 ? 6 : 4.5} strokeWidth="1.5"
+              stroke={i === 2 ? A : "currentColor"} fill={i === 2 ? A : "none"} fillOpacity={i === 2 ? 0.9 : 0} />
+          )}
+        </g>
+      ))}
+      <path d="M214 168 C 250 168 250 120 284 120" stroke={A} strokeWidth="2.2" strokeDasharray="6 5" strokeLinecap="round" />
+      <rect x="284" y="76" width="88" height="148" rx="8" fill={BG} strokeWidth="1.5" />
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          <text x="296" y={112 + i * 28} fontSize="11" fill="currentColor" stroke="none" opacity="0.7">{i + 1}</text>
+          <rect x="308" y={103 + i * 28} width={52 - i * 14} height="10" rx="3" strokeWidth="1.3"
+            stroke={i === 0 ? A : "currentColor"} fill={i === 0 ? A : "none"} fillOpacity="0.18" />
+        </g>
+      ))}
+      <line x1="298" y1="196" x2="358" y2="196" strokeWidth="1.4" opacity="0.5" />
+      <line x1="294" y1="196" x2="362" y2="196" strokeWidth="1.6" />
+    </>
+  );
+}
+
 // Hajókormány (MT07 – AI-irányítás és kockázatkezelés): hat küllő = hat fázis, az egyik fogantyú és a tengely narancs
 // (a vezetői döntés), körülötte a kormány pereme.
 function Hajokormany() {
@@ -1299,6 +1336,7 @@ const MOTIFS = {
   ujjlenyomat: Ujjlenyomat,
   gondolatlanc: Gondolatlanc,
   hajokormany: Hajokormany,
+  rendszerjel: Rendszerjel,
   utelagazas: Utelagazas,
   celtabla: Celtabla,
   kuszob: Kuszob,
