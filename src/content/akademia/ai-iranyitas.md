@@ -74,6 +74,6 @@ A tanfolyam 17 leckéből áll, összesen kb. egy óra videóval. A fázislecké
 - Felismeri, mikor kell a munkát átadni egy kapcsolódó módszertannak, például az AI Act megfelelésnek.
 - Fejlesztőcégnél kezeli a kettős szerepet, vagyis a belső AI-használat és a termékbe épített AI irányítását.
 
-Kapcsolódó tanfolyamok: [MT08 – AI Act megfelelés](/akademia/ai-act), [MT15 – AI-jártasság és képességfejlesztés](/akademia/ai-jartassag) és [MT13 – Ágens-tervezés és ágens-governance](/akademia/agenstervezes-claude-code).
+Kapcsolódó tanfolyamok: [MT08 – AI Act megfelelés](/akademia/ai-act), [AI-jártasság](/akademia/ai-jartassag) és [MT13 – Ágens-tervezés és ágens-governance](/akademia/agenstervezes-claude-code).
 
 A tanfolyam fiókkal nyílik. A megnézett leckék kipipálódnak, a haladás ebben a böngészőben megmarad. Ha minden leckét megnézett, a nevére kiállított oklevelet tölthet le.
