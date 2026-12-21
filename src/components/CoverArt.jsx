@@ -1057,6 +1057,32 @@ function Erintettek() {
 
 // Küszöb (MT04 – Üzleti elemzés AI-projektekhez): két pontszám-eloszlás (jó és hibás eset) egymásba lóg,
 // a narancs függőleges vonal az átvételi küszöb, mögötte narancs a tévesen átengedett rész (a hiba költsége).
+// Pillérek (Adatstratégia lépésről lépésre): a négy pillér (analitika, platform, irányítás, emberek) tartja a tetőt,
+// rajta adatbázis-henger, mellette felfelé futó trendnyíl. A harmadik pillér narancs (a gazdátlan adat vakfoltja).
+function Pillerek() {
+  const xs = [92, 156, 220, 284];
+  return (
+    <>
+      <line x1="48" y1="250" x2="352" y2="250" strokeWidth="1.5" />
+      <rect x="62" y="236" width="276" height="14" rx="3" fill="currentColor" fillOpacity="0.04" strokeWidth="1.5" />
+      {xs.map((x, i) => (
+        <g key={x} stroke={i === 2 ? A : "currentColor"}>
+          <rect x={x - 14} y="150" width="28" height="86" rx="3" fill={i === 2 ? A : "currentColor"}
+            fillOpacity={i === 2 ? 0.16 : 0.03} strokeWidth={i === 2 ? 2.2 : 1.5} />
+          <line x1={x - 5} y1="158" x2={x - 5} y2="228" strokeWidth="1.1" opacity="0.45" />
+          <line x1={x + 5} y1="158" x2={x + 5} y2="228" strokeWidth="1.1" opacity="0.45" />
+        </g>
+      ))}
+      <path d="M62 150 L200 112 L338 150 Z" fill={BG} strokeWidth="1.8" strokeLinejoin="round" />
+      <ellipse cx="200" cy="62" rx="34" ry="10" fill={BG} strokeWidth="1.8" />
+      <path d="M166 62 v34 c0 5.5 15 10 34 10 s34 -4.5 34 -10 v-34" fill="none" strokeWidth="1.8" />
+      <path d="M166 79 c0 5.5 15 10 34 10 s34 -4.5 34 -10" fill="none" strokeWidth="1.3" opacity="0.6" />
+      <path d="M262 92 l26 -20 l18 8 l28 -30" stroke={A} strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M322 50 h12 v12" stroke={A} strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  );
+}
+
 function Kuszob() {
   const x0 = 40, x1 = 360, base = 236, h = 150;
   const bell = (mu, sd, a, b) => {
@@ -1340,6 +1366,7 @@ const MOTIFS = {
   utelagazas: Utelagazas,
   celtabla: Celtabla,
   kuszob: Kuszob,
+  pillerek: Pillerek,
   jovahagyas: Jovahagyas,
   erintettek: Erintettek,
   szelzsak: Szelzsak,

@@ -1,0 +1,186 @@
+{
+  "10": [
+    {
+      "felirat": "DS-14 Adattermék-specifikáció – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-14 Adattermék-specifikáció – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "11": [
+    {
+      "felirat": "DS-15 Célkatalógus és epic-leírás – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-15 Célkatalógus és epic-leírás – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-16 Roadmap negyedévekre – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-16 Roadmap negyedévekre – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "12": [
+    {
+      "felirat": "DS-17 Adatstratégiai dokumentum váza – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-17 Adatstratégiai dokumentum váza – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-18 Mérési keretrendszer – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-18 Mérési keretrendszer – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-19 Vezetői bemutató és felülvizsgálati napló – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-19 Vezetői bemutató és felülvizsgálati napló – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "01": [
+    {
+      "felirat": "Mind a 19 sablon egyben, Word és Excel (ZIP)",
+      "tipus": "ZIP"
+    },
+    {
+      "felirat": "Mind a 19 kitöltött példa egyben, a kitalált Kalória Hőtechnika esetével (ZIP)",
+      "tipus": "ZIP"
+    },
+    {
+      "felirat": "DS-01 Változásindoklás a vezetésnek – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-01 Változásindoklás a vezetésnek – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "02": [
+    {
+      "felirat": "DS-02 Hatókör- és szponzorlap – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-02 Hatókör- és szponzorlap – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    }
+  ],
+  "03": [
+    {
+      "felirat": "DS-03 Stratégia-kiolvasó (cél → adatigény) – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-03 Stratégia-kiolvasó (cél → adatigény) – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "04": [
+    {
+      "felirat": "DS-04 Szervezeti és kulturális felmérés – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-04 Szervezeti és kulturális felmérés – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-05 Üzleti képességtérkép – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-05 Üzleti képességtérkép – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "05": [
+    {
+      "felirat": "DS-06 Adatvagyon-leltár és hőtérkép – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-06 Adatvagyon-leltár és hőtérkép – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-07 Analitikai katalógus és érettségi felmérés – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-07 Analitikai katalógus és érettségi felmérés – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "06": [
+    {
+      "felirat": "DS-08 Adatplatform-értékelés – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-08 Adatplatform-értékelés – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "07": [
+    {
+      "felirat": "DS-09 Adattulajdonosi és -gondnoki RACI – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-09 Adattulajdonosi és -gondnoki RACI – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-10 Adatkontroll- és kurálási ellenőrzőlista – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-10 Adatkontroll- és kurálási ellenőrzőlista – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "08": [
+    {
+      "felirat": "DS-11 Jogi megfelelési térkép – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-11 Jogi megfelelési térkép – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ],
+  "09": [
+    {
+      "felirat": "DS-12 Adatszervezet és szerepkör-terv – sablon (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-12 Adatszervezet és szerepkör-terv – kitöltött példa a Kalória Hőtechnika esetével (Word)",
+      "tipus": "Word"
+    },
+    {
+      "felirat": "DS-13 Adatjártassági program – sablon (Excel)",
+      "tipus": "Excel"
+    },
+    {
+      "felirat": "DS-13 Adatjártassági program – kitöltött példa a Kalória Hőtechnika esetével (Excel)",
+      "tipus": "Excel"
+    }
+  ]
+}
