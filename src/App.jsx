@@ -19,6 +19,7 @@ const Course = lazyPage(() => import("./pages/Course"));
 const Certificate = lazyPage(() => import("./pages/Certificate"));
 const Methodology = lazyPage(() => import("./pages/Methodology"));
 const Advent = lazyPage(() => import("./pages/Advent"));
+const Christmas = lazyPage(() => import("./pages/Christmas"));
 const About = lazyPage(() => import("./pages/About"));
 const Account = lazyPage(() => import("./pages/Account"));
 const Privacy = lazyPage(() => import("./pages/Privacy"));
@@ -38,14 +39,20 @@ function PageBoundary({ children }) {
   return <ErrorBoundary path={pathname}>{children}</ErrorBoundary>;
 }
 
+// a karácsonyi üdvözlet teljes képernyős, fejléc és lábléc nélkül
+function Chrome({ children }) {
+  const { pathname } = useLocation();
+  return pathname.replace(/\/+$/, "") === "/karacsony" ? null : children;
+}
+
 const App = () => (
   <Router>
     <SeoManager />
     <ScrollReset />
-    <Loader />
+    <Chrome><Loader /></Chrome>
     <Cursor />
     <a className="skip" href="#tartalom">Ugrás a tartalomra</a>
-    <Header />
+    <Chrome><Header /></Chrome>
     <main id="tartalom">
       <PageBoundary>
         <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
@@ -64,6 +71,7 @@ const App = () => (
             <Route path="/akademia/:slug/oklevel" element={<Certificate />} />
             <Route path="/modszertan/*" element={<Methodology />} />
             <Route path="/advent" element={<Advent />} />
+            <Route path="/karacsony" element={<Christmas />} />
             <Route path="/rolunk" element={<About />} />
             <Route path="/fiok" element={<Account />} />
             <Route path="/admin" element={<Admin />} />
@@ -75,7 +83,7 @@ const App = () => (
         </Suspense>
       </PageBoundary>
     </main>
-    <Footer />
+    <Chrome><Footer /></Chrome>
   </Router>
 );
 

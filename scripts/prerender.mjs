@@ -43,11 +43,17 @@ for (const file of existsSync(courseDir) ? readdirSync(courseDir).filter((f) => 
   });
 }
 
-function render({ path, title, description }) {
+function render({ path, title, description, image }) {
   const url = `${SITE_URL}${path === "/" ? "" : path}`;
   const t = esc(title);
   const d = esc(description);
+  // saját megosztási kép (1200 × 630), ha a seo.js megadja
+  const picture = image
+    ? `<meta property="og:image" content="${SITE_URL}${image}" />\n    <meta property="og:image:width" content="1200" />\n    <meta property="og:image:height" content="630" />\n    <meta name="twitter:image" content="${SITE_URL}${image}" />\n  </head>`
+    : "</head>";
   return template
+    .replace("</head>", picture)
+    .replace(/(<meta name="twitter:card" content=")[^"]*"/, image ? `$1summary_large_image"` : "$&")
     .replace(/<title>[^<]*<\/title>/, `<title>${t}</title>`)
     .replace(/(<meta\s+name="description"\s+content=")[^"]*"/, `$1${d}"`)
     .replace(/(<link rel="canonical" href=")[^"]*"/, `$1${url}"`)

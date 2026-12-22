@@ -44,6 +44,11 @@ const seo = {
     title: "Adventi naptár – Vakzóna",
     description: "Adventi naptár munkahelyi humorral: december 1-jétől 24-éig naponta kinyílik egy ablak, mögötte egy abszurd bölcsesség a munkáról.",
   },
+  "/karacsony": {
+    title: "Karácsonyi üdvözlet – Vakzóna",
+    description: "Salamon Edit karácsonyi meglepetést készített Önnek. Érintse meg a fényt, és nyissa ki az ajándékot.",
+    image: "/karacsony/megosztas.jpg", // 1200 × 630, a linket megosztva ez látszik
+  },
   "/rolunk": {
     title: "Rólam – Vakzóna",
     description: "Salamon Edit, a Vakzóna szerzője: miről és hogyan írok, és mit kínál az Akadémia. Kérdések, adatok és összehasonlítások a hírek helyett, gyakorlati videós tanfolyamok.",
