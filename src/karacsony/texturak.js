@@ -153,16 +153,10 @@ export function giftTag() {
   g.strokeStyle = "#ea580c"; g.lineWidth = 5; g.strokeRect(28, 28, W - 56, H - 56);
   g.textAlign = "center"; g.fillStyle = "#64748b";
   g.font = "500 50px Inter, system-ui, sans-serif"; g.fillText("Feladó", W / 2, 138);
-  g.fillStyle = "#0f172a"; g.letterSpacing = "-5px";
-  g.font = "700 122px Inter, system-ui, sans-serif"; g.fillText("Salamon Edit", W / 2, 282);
-  g.letterSpacing = "-2px"; g.font = "600 66px Inter, system-ui, sans-serif";
-  // „a ◉ Vakzóna szerkesztője”: a logó a név előtt
-  const before = "a", after = "Vakzóna szerkesztője", gap = 16, mark = 68;
-  const wa = g.measureText(before).width, wb = g.measureText(after).width;
-  const x = (W - wa - wb - mark - gap * 2) / 2;
-  g.textAlign = "left";
-  g.fillText(before, x, 436);
-  drawLogo(g, x + wa + gap + mark / 2, 413, mark, "#0f172a", "#ea580c");
-  g.fillText(after, x + wa + mark + gap * 2, 436);
+  g.fillStyle = "#0f172a"; g.letterSpacing = "-7px"; g.textAlign = "left";
+  g.font = "700 168px Inter, system-ui, sans-serif";
+  const name = "Vakzóna", mark = 150, gap = 30, x = (W - mark - gap - g.measureText(name).width) / 2;
+  drawLogo(g, x + mark / 2, 322, mark, "#0f172a", "#ea580c");
+  g.fillText(name, x + mark + gap, 382);
   return texture(c);
 }

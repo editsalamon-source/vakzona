@@ -134,7 +134,7 @@ function Christmas() {
 
       {state === "kezdes" && (
         <div className={CSS.intro}>
-          <h1>Salamon Edit</h1>
+          <h1>A <Logo size=".8em" /> Vakzóna</h1>
           <p>karácsonyi meglepetést készített Önnek</p>
         </div>
       )}

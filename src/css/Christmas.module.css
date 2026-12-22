@@ -84,6 +84,8 @@
 .stage h1:focus { outline: none; }
 .intro p { margin: 18px 0 0; font-size: clamp(1.1rem, 2vw, 1.5rem); line-height: 1.35; }
 
+.intro h1 { white-space: nowrap; }
+.intro h1 svg { margin: 0 .02em 0 .04em; vertical-align: -.07em; }
 .role { white-space: nowrap; }
 .role svg { margin: 0 .08em 0 .1em; vertical-align: -.17em; }
 
