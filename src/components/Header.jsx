@@ -178,16 +178,16 @@ function Header() {
             <AnalysesPanel />
           </div>
           <div className={HeaderCSS.drop}>
-            <NavLink to="/akademia" className={active(HeaderCSS.academy)}>
-              {AKADEMIA.menu}
-            </NavLink>
-            <AcademyPanel />
-          </div>
-          <div className={HeaderCSS.drop}>
             <NavLink to="/modszertan" className={active(HeaderCSS.method)}>
               {MODSZERTAN.menu}
             </NavLink>
             {methodAccess && <MethodPanel />}
+          </div>
+          <div className={HeaderCSS.drop}>
+            <NavLink to="/akademia" className={active(HeaderCSS.academy)}>
+              {AKADEMIA.menu}
+            </NavLink>
+            <AcademyPanel />
           </div>
           {season && (
             <NavLink to="/advent" className={active(HeaderCSS.advent)} aria-label="Advent: adventi naptár" title="Adventi naptár">
