@@ -12,13 +12,14 @@ szám: 400 óra | ennyi túlóra rendelhető el és vállalható évente, kb. t�
 szám: 8% vs. 38% | ennyi cég tért vissza az ötnapos hétre legalább két, illetve legfeljebb egy szervezeti változtatással (portugál kísérlet)
 szám: 78 | nyilvános forrás
 pdf: tuldolgoztatas-v1.1.pdf | 75 oldal
+hang: tuldolgoztatas-hang.mp3 | 5:59
 ---
 
 > **A túlóra, amit a statisztika nem lát**
 >
 > Ismerős a helyzet: „most egy kicsit hajtani kell, csak a projekt végéig”. Aztán a projekt végéből újabb projekt lesz, a 10–12 órás napokból hetek. Az elemzés azt vizsgálja, mennyire általános ez Magyarországon, árt-e a teljesítménynek, és kiút lehet-e belőle a négynapos munkahét.
 >
-> Kezdjük a meglepetéssel. A hivatalos statisztika szerint a magyarok nem dolgoznak többet az uniós átlagnál. 2025-ben a foglalkoztatottak 2,2 százaléka dolgozott szokásosan heti 49 óránál többet, az EU-ban 6,3 százaléka. A teljes munkaidősök szokásos heti munkaideje 40,3 óra volt, az uniós 40,2. **Átlagos szinten tehát a túldolgoztatás nem mutatható ki.**
+> Kezdjük a meglepetéssel. A hivatalos statisztika szerint aki nálunk teljes munkaidőben dolgozik, nem dolgozik többet, mint az uniós átlag: a szokásos heti munkaidő 40,3 óra, az unióban 40,2. (A négynapos munkahétről szóló elemzésünkben szereplő, nagyobb különbség az összes dolgozóra vonatkozik, a részmunkaidősökkel együtt, akikből nálunk kevés van.) Szokásosan heti 49 óránál többet a magyarok 2,2 százaléka dolgozott 2025-ben, az EU-ban 6,3 százalék. **Átlagos szinten tehát a túldolgoztatás nem mutatható ki.**
 >
 > Ebből mégsem következik, hogy nincs. A statisztika a dolgozók saját bevallásán alapul, a nem fizetett túlóráról pedig Magyarországon nincs hivatalos adat. A KSH a kifizetett túlórapótlékot közli, forintban, óraszám nélkül.
 >
@@ -50,7 +51,7 @@ pdf: tuldolgoztatas-v1.1.pdf | 75 oldal
 >
 > A Libri kísérlete ezt a mintát követte: a karácsonyi csúcsban visszaállt az ötnapos hétre, 2024 júniusától pedig megszüntette a négynapos hetet. A Telekom 4×8 óráról 4×9 órára váltott, majd 2024 februárjában szintén leállította a kísérletet, a leállás okairól azonban a források ellentmondanak egymásnak. **Ahol a terhelést nem rendezték, a rövidebb hétből hosszabb nap vagy visszalépés lett.**
 >
-> A gondolatmenet vége tehát közepesen alátámasztott, az eleje viszont gyenge. Nem tudjuk, hány embert érint Magyarországon tartós, rejtett túlmunka. A legfontosabb hiányzó vizsgálat egy olyan kísérlet volna, amely túlterhelt szervezetekben a rövidebb hetet létszámpótlással és anélkül veti össze.
+> Hogy a rövidebb héthez rend kell, azt közepesen erős bizonyítékok támasztják alá. A történet eleje viszont gyenge: nem tudjuk, hány embert érint Magyarországon tartós, rejtett túlmunka. A legfontosabb hiányzó vizsgálat az volna, amely túlterhelt munkahelyeken próbálja ki a rövidebb hetet, egyszer plusz létszámmal, egyszer anélkül.
 >
 > **Aki rövidebb hetet akar, előbb a terhet csökkentse, ne csak az órákat.**
 

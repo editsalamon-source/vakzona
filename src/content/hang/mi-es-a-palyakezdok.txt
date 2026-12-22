@@ -1,0 +1,47 @@
+hangok: Schedar, Despina
+
+A: Van egy fiatal, akiről semmilyen statisztika nem szól. Nem rúgták ki. Nem is munkanélküli, legalábbis papíron nem ez a története. Egyszerűen csak az történt, hogy azt az állást, amelyre jelentkezett volna, idén nem hirdették meg.
+
+B: Nem tudja, hogy lemaradt valamiről. A cég sem tudja, hogy kit nem vett fel. Senki nem csinált semmi rosszat. És mégis, ha ebből sok van, tíz év múlva nagyon furcsa kérdést fogunk feltenni: hová tűntek a tapasztalt szakemberek?
+
+A: Amikor a mesterséges intelligenciáról és a munkáról beszélünk, szinte mindig ugyanazt kérdezzük: hányan veszítik el miatta az állásukat? Az elemzés szerint ez túl szűk kérdés. Mert van ennél csendesebb változás is.
+
+B: Hármat érdemes megkülönböztetni. Az első az elbocsátás, ezt látjuk. A második az, amikor egy állás létre sem jön. Ezt már alig. A harmadik pedig az, amikor a fiatalt felveszik ugyan, de pont azok a feladatok hiányoznak a napjából, amelyeken a szakmáját megtanulhatná.
+
+A: Gondoljunk vissza az első munkahelyünkre. Mit csináltunk az első hónapokban? Valószínűleg nem a cég jövőjét terveztük. Táblázatokat javítottunk, iratokat néztünk át, egyszerű ügyfeleknek válaszoltunk. Unalmas volt. És közben, észrevétlenül, megtanultuk, mi számít hibának, kihez kell fordulni, és mikor kell gyanakodni.
+
+B: Ez a tapasztalati létra. Az alsó fokai egyszerűek és nem túl értékesek. De nélkülük nem lehet feljutni. Van olyan tudás is, amit nem lehet könyvből megtanulni, csak úgy, hogy valaki mellett ülünk, aki már csinálja. Most pedig jön egy gép, amely éppen az alsó fokokat tudja nagyon jól elvégezni.
+
+A: Eddig ez csak elmélet. Mit mondanak az adatok? Amerikában a Stanford kutatói több millió dolgozó bérszámfejtési adatait nézték végig. Azokban a szakmákban, ahol a gép sok mindent át tud venni, a huszonkét és huszonöt év közötti fiatalokból tizenkilenc százalékkal kevesebben dolgoznak, mint ahányan akkor dolgoznának, ha úgy nőtt volna a számuk, mint más szakmákban.
+
+B: Egy évvel korábban ez a rés tizenöt százalék volt. Nő. És két részlet külön érdekes. Az egyik, hogy a tapasztaltabb kollégáknál nincs ilyen rés. A másik, hogy nem azért fogynak a fiatalok, mert elküldik őket. Hanem azért, mert kevesebbet vesznek fel.
+
+A: Dániában is hasonló mintázatot láttak. Két ország, két különböző adatforrás. Úgy tűnik tehát, valami tényleg történik az ajtónál, amelyen a fiatalok bejönnének.
+
+B: Itt viszont meg kell állnunk, mert most jön az a rész, amit a hangzatos cikkek ki szoktak hagyni. Nem tudjuk biztosan, hogy ezt a mesterséges intelligencia okozza. A dán kutatók éppen azt találták, hogy náluk nem a cégek csevegőrobotjai állnak mögötte. A Yale kutatói pedig a teljes amerikai munkaerőpiacon nem láttak egyértelmű nyomot.
+
+A: Ez lehet úgy is, hogy mindenkinek igaza van. Ha egy nagy tó vizét mérjük, nem vesszük észre, hogy az egyik öböl kiszárad. És az elmúlt évek a gazdaságban is szokatlanok voltak, a cégek emiatt is vehettek fel kevesebb embert. A kettőt egyelőre senki nem tudja tisztán szétválasztani.
+
+B: És most fordítsunk egyet a történeten. Mert van egy másik kutatás, amelyik éppen az ellenkezőjét mutatja. Több mint ötezer ügyfélszolgálatos kapott egy gépi segítőt, amely beszélgetés közben ötleteket adott, mit mondjanak. Átlagosan tizennégy százalékkal lettek hatékonyabbak.
+
+A: És a kezdők? Harmincnégy százalékkal. Mert a gép azt súgta nekik, amit a legjobb kollégák mondtak volna. Mintha mindegyikük mellett ott ült volna egy tapasztalt munkatárs, aki soha nem fárad el.
+
+B: Akkor most a gép kiszorítja a fiatalokat, vagy tanítja őket? A válasz az, hogy mindkettőt tudja. Ha elveszi a feladatukat, nem tanulnak. Ha melléjük ül, gyorsabban tanulnak. A gép nem dönti el, melyik legyen. Ezt az dönti el, aki beállítja.
+
+A: Van ebben egy kellemetlen csapda is. Egy közgazdász modellje szerint minden cégnek külön-külön megéri, hogy ne vegyen fel kezdőt. Olcsóbb. Majd felveszünk valakit készen, akit más tanított meg. Csakhogy ha mindenki így gondolkodik, akkor ki tanítja meg? Ez egy elméleti modell, nem mérés. De talán ismerős a logika.
+
+B: És van egy fogalom, amelyet könnyű félreérteni. Amikor azt olvassuk, hogy egy szakma erősen kitett a mesterséges intelligenciának, az nem azt jelenti, hogy meg fog szűnni. Csak azt, hogy a feladatai közül sokat technikailag el tudna végezni egy gép. Hogy tényleg el is végzi-e, és mi lesz közben az emberrel, az egy másik kérdés.
+
+A: Ugyanabban a szakmában két cég két ellentétes dolgot is tehet. Az egyik azt mondja, jó, akkor idén nem kell kezdő. A másik azt, hogy jó, akkor a kezdő az első héttől érdekesebb munkát kaphat, és a gép segít neki. Kívülről ugyanaz a program fut náluk. Belülről egészen más jövőt építenek.
+
+B: És mi van nálunk? A magyar cégek nagyjából fele olyan arányban használnak mesterséges intelligenciát, mint az uniós átlag. A friss diplomásaink több mint kilencven százaléka dolgozik, ez jobb az uniós átlagnál. Országos válságot tehát nem látunk.
+
+A: De azt sem tudjuk, látnánk-e. Nincs nyilvános adat arról, hogy a fiatalok pontosan milyen szakmákban dolgoznak, és arról sem, hogy hány kezdő állást hirdetnek meg. Olyan ez, mintha azt mondanánk, nincs láza a betegnek, miközben nincs is hőmérőnk.
+
+B: Mit lehet tenni? Az elemzés azt javasolja, hogy először is mérjük meg. A cégeknek pedig azt, hogy a kezdőkre ne csak költségként nézzenek. Ha a gép meg is tudná csinálni, hagyjanak meg feladatokat gyakorlásra. És legyen, aki melléjük ül.
+
+A: Egy légitársaság is működne egy ideig úgy, hogy nem képez ki új pilótákat. Egy darabig semmi nem látszana belőle. Aztán egyszer csak az utolsó is nyugdíjba menne.
+
+B: Gondoljunk vissza még egyszer arra az unalmas feladatra, amelyen mi tanultuk meg a szakmánkat. Ma ki kapja meg? Egy huszonkét éves, aki a hibáiból tanul, vagy egy gép, amelyik nem lesz tőle idősebb?
+
+A: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.

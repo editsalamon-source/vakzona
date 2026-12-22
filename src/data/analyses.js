@@ -7,6 +7,7 @@ import { parseCimkek } from "./cimkek";
 // Az elején `kulcs: érték` fejléc --- sorok között (cím, alcím, dátum, kategória, téma, piszkozat,
 // kiemelés + kiemelés szöveg = a kártyák nagy száma, szám: érték | felirat = számsor, ismételhető,
 // pdf: fájlnév | felirat = a teljes tanulmány PDF-je a public/elemzesek/<url-azonosító>/ mappában,
+// hang: fájlnév.mp3 | perc:mp = a hallgatható változat (scripts/hang.py írja be),
 // pdf védett: fájlnév.enc | felirat | cím = második, jelszóval védett letölthető dokumentum).
 const files = import.meta.glob("../content/elemzesek/*.md", {
   query: "?raw",
@@ -100,6 +101,7 @@ const analyses = Object.entries(files)
       highlight: meta["kiemelés"] || "",
       highlightText: meta["kiemelés szöveg"] || "",
       stats: meta.stats || [],
+      audio: parsePdf(meta.hang, slug),
       pdf: parsePdf(meta.pdf, slug),
       pdfProtected: parseProtectedPdf(meta["pdf védett"], slug),
       readingMinutes: Math.max(1, Math.round(words / 200)),

@@ -13,6 +13,7 @@ szám: 17% | ennyivel gyengébben teljesítettek önállóan a korlátozás nél
 szám: 67,7% | a rezidensek téves válaszaiból ennyi egyezett a gép tévedésével (34,6% helyett), amikor a gép hibázott
 szám: 72 | nyilvános forrás
 pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
+hang: ha-nem-az-ember-dont-nem-is-tanul-hang.mp3 | 5:52
 ---
 
 > **Aki csak jóváhagy, az nem tanul**
@@ -29,7 +30,7 @@ pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
 >
 > Kezdjük az elkopással. Négy lengyel endoszkópos központban gyakorlott orvosok, átlagosan 27,6 év tapasztalattal, a gépi segítség bevezetése után a gép nélküli vizsgálatokon ritkábban találták meg a rákmegelőző elváltozást. **A találati arány három hónap alatt 28,4 százalékról 22,4 százalékra esett.**
 >
-> Az okot azonban senki nem bizonyította. A vizsgálat megfigyeléses, a szerzők maguk is szelekciós torzítást és zavaró tényezőket említenek. Feltevésük szerint az orvosok gép nélkül kevésbé figyelmesek és felelősségteljesek, de ezt nem mérték.
+> Az okot azonban senki nem bizonyította. A kutatók csak visszanézték az adatokat, nem kísérletet végeztek, így más magyarázat is lehetséges. Feltevésük szerint az orvosok gép nélkül kevésbé figyelmesek és felelősségteljesek, de ezt nem mérték.
 >
 > Mi a helyzet azokkal, akik még csak tanulnak? Egy középiskolai kísérletben a korlátozás nélküli GPT-4-gyel gyakorló diákok a segítség elvétele után 17 százalékkal rosszabbul teljesítettek, mint akik soha nem kaptak MI-t. A veszteséget észre sem vették.
 >
@@ -37,7 +38,7 @@ pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
 >
 > Szakmai terepen a legerősebb jelzés egy légi katasztrófa. Az Air France 447-es járatának 2009-es balesetét vizsgáló zárójelentés szerint a másodpilóták magasban, repülés közben nem kaptak képzést a kézi gépvezetésre, pedig a képzésük megfelelt az előírásoknak. Ez egyetlen baleset ok-feltárása, a fedélzeti automatika pedig nem MI. A tanulság mégis ide tartozik: a szabályszerű képzés nem bizonyítja a képességet.
 >
-> A harmadik esetre, a rossz irányba alakuló tudásra, csak egyszeri döntésekből van adat. Egy EKG-kísérletben, amikor a gép tévedett, a rezidensek téves válaszai közül a géppel egyezők aránya 34,6 százalékról 67,7 százalékra nőtt. Tartós hibás tudást viszont senki nem mutatott ki, ezért az elemzés erre nem épít.
+> A harmadik esetre, a rossz irányba alakuló tudásra, csak egyszeri döntésekből van adat. Egy kísérletben fiatal orvosok EKG-görbéket értékeltek gépi javaslattal. Amikor a gép tévedett, a téves válaszaik kétharmada (67,7 százaléka) éppen a gép hibájával egyezett, míg gépi javaslat nélkül csak bő harmaduk (34,6 százalék) lett volna ilyen. Tartós hibás tudást viszont senki nem mutatott ki, ezért az elemzés erre nem épít.
 >
 > Kézenfekvő volna azt gondolni, hogy aki kevesebbet tud, bizonytalanabb, és ezért enged a gépnek. A bizonytalan ember valóban könnyebben elfogad, ezt több vizsgálat alátámasztja. Azt viszont senki nem mérte, hogy a fogyó tudás csökkentené a magabiztosságot.
 >
@@ -45,7 +46,7 @@ pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
 >
 > > „A kulcs nem a magabiztosság szintje, hanem az, mennyire tér el a tényleges tudástól.”
 >
-> **Az elemzés szerint a kör kulcsa ez az eltérés, és két úton is bezárulhat.** Aki kevéssé bízik magában, alapértelmezésben elfogad. Aki túlbecsüli magát, indokolatlanul felülbírálja a jó javaslatot, aki pedig a gépben bízik túlságosan, nem ellenőriz. A két utat a források külön-külön támasztják alá, együtt nem vizsgálták őket.
+> **Az elemzés szerint a kör kulcsa ez az eltérés, és mindkét irányban bajt okoz.** Aki kevéssé bízik magában, gondolkodás nélkül elfogadja a gép javaslatát. Aki túlbecsüli magát, a jó javaslatot is félresöpri. Aki pedig a gépben bízik túlságosan, nem ellenőriz. Ezeket a források külön-külön alátámasztják, együtt viszont senki nem vizsgálta őket.
 >
 > Van ellenszer? A legtöbbet az segít, ha a döntéshozó előbb maga dönt, és csak utána látja a gép javaslatát. Teljesen ez sem szünteti meg a csapdát, de a vizsgálatok szerint csökkenti a hibás javaslat követését.
 >
@@ -57,7 +58,7 @@ pdf: ha-nem-az-ember-dont-nem-is-tanul-v1.0.pdf | 88 oldal
 >
 > Időnként gép nélkül megoldandó, ismert kimenetű ügyek. A gépi javaslatok közé rejtett hibák. A magabiztosság és a pontosság döntésenkénti összevetése. Ugyanazon szakemberek követése az időben. És a pályakezdők összevetése a tapasztaltakkal. Mindegyikre van minta más területről, a közigazgatásban egyiket sem próbálták még ki.
 >
-> Két kézenfekvő mutató viszont félrevezet. A felülbírálati arány csak gyanújel, mert sok felülbírálat indokolt. Az átlagos pontosság pedig elfedheti, hogy a hibák a gép tévedései felé tolódnak. Valódi ügyfelet érintő döntésbe hibás javaslatot csak jogi és etikai állásfoglalás után volna szabad rejteni.
+> Két kézenfekvő mutató viszont félrevezet. Az, hogy valaki hányszor bírálja felül a gépet, csak gyanújel, mert a sok felülbírálat lehet jogos is, hibás is. Az átlagos pontosság pedig elfedheti, hogy az emberek egyre inkább ugyanott tévednek, ahol a gép. Valódi ügyfelet érintő döntésbe hibás javaslatot csak jogi és etikai állásfoglalás után volna szabad rejteni.
 >
 > A következtetések ereje korlátozott. A bizonyítékok jórészt más területről, sokszor laikusokkal végzett egyszeri kísérletekből származnak, egy részük nem lektorált, tizenhat forrást pedig csak kivonatból vagy összefoglalóból ismerünk.
 >

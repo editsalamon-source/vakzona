@@ -1,0 +1,49 @@
+hangok: Leda, Algieba
+
+A: Péntek délután van, mindenki menne már haza. Egy kolléga kap egy hatvanoldalas szerződést, és hétfőre kellene belőle egy rövid összefoglaló. Megnyit egy csevegőprogramot, bemásolja az egészet, és tíz másodperc múlva kész. Zseniális. De hová lett közben az a szerződés?
+
+B: Ez a jó kérdés. Mert abban a tíz másodpercben a szöveg elhagyta az épületet. Ott van egy másik cég számítógépén, talán egy másik országban. Onnantól már nem mi döntjük el, ki látja, meddig őrzik, és mire használják. Ez a jelenet kitalált, de valószínűleg minden munkahelyen megtörtént már valami hasonló.
+
+A: Az elemzés tíz szolgáltató nyilvános feltételeit olvasta végig, a legnagyobb amerikai cégektől az európai felhőkig. Azt nézte, mit ígérnek, és mennyit ér az ígéret, ha baj van.
+
+B: Kezdjük a jó hírrel, mert van. Aki céges előfizetést használ a nagyoknál, arra általában igaz, hogy az adatával nem tanítják a gépet, az adat titkosítva utazik, és a szolgáltató csak azt teheti vele, amit az ügyfél kér.
+
+A: Csakhogy ugyanaz a márka két szabálykönyv szerint működik. Van az üzleti változat, és van az, amit bárki otthon megnyit. A képernyőn szinte ugyanúgy néznek ki. De a fogyasztói változatban a beszélgetéseinket felhasználhatják a fejlesztéshez, és egyes esetekben ember is belenézhet. Nem a logó számít tehát, hanem az, melyik ajtón mentünk be.
+
+B: És most jöjjön az első meglepetés. Az elemzés összeszámolt százkilencven ígéretet. Kilencvenhat közülük nem a szerződésben van, hanem egy súgóoldalon, egy használati leírásban.
+
+A: Ez olyan, mint amikor az autókereskedő azt mondja, ne aggódjon, két évig ingyen javítjuk. És amikor a papírt aláírjuk, ez a mondat nincs benne. Lehet, hogy betartja. De ha nem, mivel fogunk érvelni?
+
+B: Pontosan. A nyilvános forrásokból nem derül ki, hogy a súgóban olvasható mondatok a szerződésben is kötik-e a céget. Ilyen például az az ígéret, hogy a szolgáltató egyáltalán nem őrzi meg, amit beküldünk. Létezik ilyen beállítás, de ritkán jár magától. Többnyire külön kell kérni, és vannak kivételek.
+
+A: És hova kerül még az adat? Mert a szolgáltatónak is vannak beszállítói. Tárhelyet bérelhet, elemzőcéget bízhat meg. Ha új cég kerül a sorba, van néhány hetünk tiltakozni. Csakhogy a tiltakozás vége többnyire az, hogy felmondhatjuk a szerződést.
+
+B: Vagyis elfogadjuk, vagy keresünk mást. Érdemes tudni, hogy az adat útja ritkán áll meg az első ajtónál.
+
+A: Jön a második meglepetés. Mi történik, ha tényleg baj van, és az adat kikerül? A tíz szolgáltatóból hány vállalja, hogy kártalanít minket?
+
+B: Egy sem. Nulla. Három ismert szolgáltatónál ráadásul a felelősség felső határa az, amit az elmúlt tizenkét hónapban fizettünk nekik. Ha tehát egy kisebb cég havi néhány ezer forintot fizet, akkor nagyjából annak a tizenkétszereséről beszélünk. Akkor is, ha a kár ennek a sokszorosa.
+
+A: És mikor szólnak, ha baj van? A legtöbb szerződés azt mondja: indokolatlan késedelem nélkül. Szépen hangzik, csak éppen nem derül ki belőle, hogy ez két óra vagy két hét. Egyetlen szolgáltató, az Anthropic írt le számot, negyvennyolc órát.
+
+B: Lehet, hogy most valaki azt gondolja, ezek óriáscégek, náluk ilyen nem fordul elő. De előfordult. 2023-ban egy hiba miatt egyes felhasználók mások beszélgetéseinek a címét látták a saját képernyőjükön. Az előfizetők egy kis részénél fizetési adat is látható lehetett. Az ügyfél pedig semmit nem tehetett volna, hogy megelőzze.
+
+A: És itt jön a legkényelmetlenebb része. Ha egy ügyfelünk adata kerül ki így, ő nem az amerikai céget fogja felhívni. Hanem minket. És a jog is minket keres. Aki rábízta az adatot a szolgáltatóra, az felel érte az ügyfele előtt, akkor is, ha a hibát más követte el.
+
+B: Tehát kifelé teljes felelősség, a szolgáltató felé viszont egy plafon. A kettő közötti rés a mi kockázatunk. És még egy tévhit: a hatóság nagy bírsága sem segít a károsulton. A bírságot az állam kapja, nem az, akinek az adata kiszivárgott.
+
+A: Akkor most mi legyen? Dobjuk ki az egészet? Az elemzés nem ezt mondja. Inkább azt kérdezi: milyen adatot, milyen megoldásra? Mert nem mindegy, hogy egy nyilvános hirdetés szövegét írjuk át, vagy egy beteg leletét másoljuk be.
+
+B: Négyféle érzékeny adatot nézett. A személyes adatot, az üzleti titkot, a hivatásbeli titkot, amilyen az orvosé, az ügyvédé vagy a banké, és a közszféra adatait. Ezeket vetette össze ötféle megoldással, az ingyenes csevegőtől a saját szerverig. Ez húsz párosítás. Mit gondolnak, hány kapott feltétel nélküli igent?
+
+A: Egyetlenegy. Az, amikor a gép a saját szerverünkön fut, és üzleti titokkal dolgozik. De ez sem ingyen van, mert ilyenkor mindenért mi felelünk, a biztonságért, a titkosításért és a jogtiszta használatért is. Tizenhárom párosítás azt a választ kapta, hogy lehet, de csak ha előbb rendbe teszünk bizonyos dolgokat. Hat pedig azt, hogy nem. A fogyasztói csevegőbe egyik érzékeny adat sem való.
+
+B: A jó hír, hogy a rés egy része kezelhető, csak nem utólag. Hanem a szerződés aláírása előtt. Néhány kérdést érdemes feltenni, és a választ nem elhinni kell, hanem leíratni.
+
+A: Hány órán belül szólnak, ha baj van? Ki láthatja az adatainkat a szolgáltatónál? Ellenőrizhetjük-e őket? Mit tesznek, ha egy külföldi hatóság elkéri? És ami ma csak a súgóban áll, azt beleírják-e a szerződésbe?
+
+B: Ez persze szakértői elemzés, nem jogi tanács, és a 2026. októberi állapotot mutatja. Egy egyedi szerződésben több is lehet. De a lényeg nem változik: a védelem nem akkor dől el, amikor baj van, hanem jóval korábban, egy unalmas tárgyaláson, amikor valaki megkérdezi, hogy ez pontosan hol van leírva.
+
+A: És mi a helyzet velünk, akik csak használjuk? Nekünk marad egy egyszerű próba. Mielőtt bemásolunk valamit, kérdezzük meg magunktól: ha ez a szöveg holnap egy idegen képernyőjén jelenne meg, kinek kellene bocsánatot kérnem?
+
+B: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.

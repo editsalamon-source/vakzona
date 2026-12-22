@@ -11,6 +11,7 @@ szám: 7,4% | szakszervezeti tagság (2020)
 szám: 20,4% | kollektívszerződés-lefedettség (2022)
 szám: 80% | uniós lefedettségi küszöb
 szám: 24 | hivatalos forrás
+hang: szakszervezetek-hang.mp3 | 6:12
 ---
 
 > **44 százalékból 7,4: mi maradt a magyar szakszervezetekből?**
@@ -35,17 +36,17 @@ szám: 24 | hivatalos forrás
 >
 > Mindez nem csupán belügy. A megfelelő minimálbérekről szóló uniós irányelv azoknak a tagállamoknak ír elő cselekvési tervet a kollektív tárgyalások előmozdítására, ahol a lefedettség nem éri el a 80 százalékot. **Magyarországot az irányelv szerint már most terheli ez a kötelezettség**, konkrét intézkedésekkel és ütemtervvel. Az Európai Unió Bírósága 2025 novemberében az irányelv más, a törvényi minimálbérre vonatkozó részeit részben megsemmisítette, ezt a kötelezettséget azonban nem érintette. Hogy a terv elkészült-e, hivatalos forrásból nem lehetett megerősíteni.
 >
-> 2025\. június 9-én az ILO, a Nemzetközi Munkaügyi Szervezet Alkalmazási Bizottsága Magyarország esetét is tárgyalta az egyesülési szabadságról szóló 87. egyezmény kapcsán. Felszólította a kormányt, hogy a szociális partnerekkel egyeztessen többek között a munkavállalói véleménynyilvánítás korlátairól, a szakszervezetek nyilvántartásba vételéről és a tagdíjlevonás tilalmáról. Ez vitajegyzőkönyv, nem ítélet: felszólítás, nem szankció.
+> 2025\. június 9-én a Nemzetközi Munkaügyi Szervezet, az ILO egyik bizottsága Magyarország esetét is tárgyalta. Felszólította a kormányt, hogy egyeztessen a munkaadókkal és a szakszervezetekkel többek között arról, mennyire szólalhatnak meg szabadon a munkavállalók, hogyan veszik nyilvántartásba a szakszervezeteket, és miért tilos a tagdíjat a fizetésből levonni. Ez felszólítás, nem ítélet és nem szankció.
 >
-> Számít-e mindez a munkaerőpiacon? Az OECD 2019-es, „Negotiating Our Way Up” című kötete szerint a magas fokú bérkoordinációval jellemezhető rendszerek magasabb foglalkoztatással és alacsonyabb munkanélküliséggel járnak együtt a teljesen decentralizáltakhoz képest, a fiatalok, a nők és az alacsony képzettségűek esetében is. **A legjobb eredményt az hozza, ha az ágazati megállapodás tág kereteket szab, a részleteket pedig a vállalati tárgyalásokra hagyja.** Ezt hívják szervezett decentralizációnak.
+> Számít-e mindez egy dolgozónak? Az OECD 2019-es kötete szerint ott, ahol a béralkuk országosan vagy ágazatonként össze vannak hangolva, magasabb a foglalkoztatás és alacsonyabb a munkanélküliség, mint ott, ahol minden cég külön alkuszik. Ez a fiatalokra, a nőkre és az alacsony képzettségűekre is igaz. **A legjobb eredményt az hozza, ha az ágazati megállapodás tág kereteket szab, a részleteket pedig a cégekre hagyja.**
 >
 > > „Magyarországon éppen az az ágazati keret hiányzik, amelyre a vállalati alku ráépülhetne.”
 >
-> Itt jön a fontos óvatosság. A kutatás összefüggéseket mutat, nem bizonyított ok-okozati kapcsolatot, és maga sem tudja megmagyarázni, miért csökkent világszerte a tagság. Az elemzés saját értékelése, nem az OECD állítása Magyarországról, hogy a hazai rendszer leginkább a koordináció nélküli, csak vállalati szintű modellhez áll közel, és ezért elméletileg kedvezőtlenebb eredményekkel járhat. A rendszer puszta megváltoztatása önmagában nem garantál jobbat.
+> Itt jön a fontos óvatosság. A kutatás együttjárást mutat, nem bizonyított ok-okozati kapcsolatot. Az pedig már az elemzés saját értékelése, nem az OECD-é, hogy a magyar rendszer leginkább ahhoz a modellhez áll közel, amelyben mindenki külön alkuszik. A rendszer puszta átalakítása önmagában nem garantál jobbat.
 >
-> Mit javasol tehát az elemzés? Nem forradalmat. **A megerősítés a meglévő keretek tényleges működtetésében indokolt, nem egy teljesen új modell bevezetésében.** Az osztrák kötelező kamarai tagság például a hazai jogrendszertől idegen lenne. Az elemzés hat, egymásra épülő lépést javasol: a cselekvési terv elkészítését és nyilvánosságra hozatalát, az ágazati párbeszéd tényleges működésének erősítését, az ILO által jelzett pontok arányos rendezését, a munkahelyi képviselet és a közvetlen párbeszéd ösztönzését, a fokozatosságot és a széles körű egyeztetést, végül a hazai adatgyűjtés összekapcsolását a cselekvési terv ötévenkénti felülvizsgálatával.
+> Mit javasol tehát az elemzés? Nem forradalmat. **A meglévő kereteket kellene valóban működtetni, nem egy teljesen új modellt behozni.** Az első lépés az uniós szabály szerinti cselekvési terv elkészítése és nyilvánosságra hozatala volna. Utána jöhetne az ágazati tárgyalások felélesztése, az ILO által jelzett gondok rendezése, a munkahelyi képviselet erősítése, végül az, hogy rendszeresen mérjük is, mi változott.
 >
-> A kiterjesztés könnyítését is csak óvatosan, fokozatosan érdemes bevezetni, éppen a szlovák visszaesés tanulsága miatt. Itthon ez az eszköz jogilag létezik, csak 2023 óta szigorúbb feltételekhez kötött.
+> A kiterjesztést is csak óvatosan, fokozatosan érdemes könnyíteni, éppen a szlovák visszaesés tanulsága miatt. Itthon ez az eszköz jogilag létezik, csak 2023 óta szigorúbb feltételekhez kötött.
 >
 > A kérdés tehát nem egyszerűen az, hogy több tagot kell-e toborozni, hanem az, hogy működik-e az a gépezet, amely a megállapodásokat a tagokon túl is elviszi a dolgozókhoz. **Ma Magyarországon a munkavállalók nagyjából ötödére vonatkozik kollektív szerződés, az uniós mérce pedig négyötöd.**
 

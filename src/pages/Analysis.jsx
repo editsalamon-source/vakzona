@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { getAnalysis, formatDate } from "../data/analyses";
 import Arrow from "../components/Arrow";
+import AudioPlayer from "../components/AudioPlayer";
 import ProtectedPdf from "../components/ProtectedPdf";
 import NotFound from "./NotFound";
 import ArticleCSS from "../css/Analysis.module.css";
@@ -53,6 +54,16 @@ function Analysis() {
   const summaryHtml = leadingBlockquote(analysis.html);
   const bodyHtml = analysis.html.slice(summaryHtml.length);
   const hasToc = analysis.toc.length > 2;
+  const pdfButtons = (analysis.pdf || analysis.pdfProtected) && (
+    <>
+      {analysis.pdf && (
+        <a href={analysis.pdf.href} target="_blank" rel="noopener" className={analysis.audio ? "btn btnGhost" : "btn"}>
+          <DocIcon /> A teljes tanulmány letöltése (PDF)
+        </a>
+      )}
+      {analysis.pdfProtected && <ProtectedPdf pdf={analysis.pdfProtected} variant="button" />}
+    </>
+  );
 
   return (
     <article>
@@ -70,19 +81,14 @@ function Analysis() {
               )}
               <span className="meta">{analysis.topic}</span>
               <span className="meta">{formatDate(analysis.date)}</span>
-              <span className="meta">{analysis.readingMinutes} perc olvasás</span>
+              <span className="meta">{analysis.readingMinutes} perc olvasás{analysis.audio?.label ? ` · ${analysis.audio.label} hallgatva` : ""}</span>
             </div>
             <h1 className={ArticleCSS.title}>{analysis.title}</h1>
             {analysis.subtitle && <p className={`lead ${ArticleCSS.lead}`}>{analysis.subtitle}</p>}
-            {(analysis.pdf || analysis.pdfProtected) && (
-              <div className={ArticleCSS.headPdfs}>
-                {analysis.pdf && (
-                  <a href={analysis.pdf.href} target="_blank" rel="noopener" className={`btn ${ArticleCSS.headPdf}`}>
-                    <DocIcon /> A teljes tanulmány letöltése (PDF)
-                  </a>
-                )}
-                {analysis.pdfProtected && <ProtectedPdf pdf={analysis.pdfProtected} variant="button" />}
-              </div>
+            {analysis.audio ? (
+              <AudioPlayer key={slug} slug={slug} audio={analysis.audio}>{pdfButtons}</AudioPlayer>
+            ) : (
+              pdfButtons && <div className={ArticleCSS.headPdfs}>{pdfButtons}</div>
             )}
           </motion.div>
           {analysis.stats.length > 0 && (

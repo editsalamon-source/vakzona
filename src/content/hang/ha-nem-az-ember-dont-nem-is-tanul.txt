@@ -1,0 +1,45 @@
+hangok: Iapetus, Sulafat
+
+A: Emlékszünk még valakinek a telefonszámára? Nem arra, amelyik el van mentve, hanem arra, amelyik a fejünkben van. A legtöbben egyre kevesebbre. Nem lettünk butábbak, csak nem használjuk. És amit nem használunk, az lassan elhagy minket.
+
+B: Egy telefonszámnál ez nem tragédia. De mi történik akkor, ha nem egy számot felejtünk el, hanem azt, hogyan kell jól dönteni? Erről szól a mai történetünk.
+
+A: Képzeljünk el egy ügyintézőt. A gép elé teszi az ügyet, kiszámolja a pontszámot, megírja a javaslatot. Neki csak át kell néznie, és alá kell írnia. Papíron ő dönt, és ő is felel érte. Az első héten még alaposan végigolvassa. A gépnek igaza van. A második héten is. Három hónap múlva már csak az aláírás helyét keresi.
+
+B: Vajon tudná még, hogyan kell ezt gép nélkül? És ha a gép egyszer téved, észrevenné? Az elemzés hetvenkét nyilvános forrást nézett át, hogy kiderüljön, mit tudunk erről.
+
+A: Kezdjük egy olyan szakmával, ahol a tévedésnek súlya van. Négy lengyel központban olyan orvosok végeztek béltükrözést, akiknek átlagosan több mint huszonhét év tapasztalatuk volt. Kaptak egy gépi segítséget, amely megmutatta a gyanús elváltozásokat. Aztán a kutatók megnézték, hogyan dolgoznak ugyanitt, amikor a gép éppen nincs bekapcsolva.
+
+B: Korábban száz vizsgálatból nagyjából huszonnyolcnál találtak rákmegelőző elváltozást. Három hónappal a gép érkezése után már csak huszonkettőnél. Huszonhét év tapasztalat, és három hónap alatt romlik az eredmény.
+
+A: Álljunk meg itt egy pillanatra, mert könnyű volna rögtön ítélni. A kutatók visszanézték az adatokat, nem kísérletet végeztek. Lehet más magyarázat is. Ők maguk azt gyanítják, hogy az orvosok gép nélkül kevésbé voltak figyelmesek, de ezt nem mérték meg. Ez tehát figyelmeztető jel, nem bizonyíték.
+
+B: És mi van azokkal, akik még csak most tanulnak? Török középiskolások matematikát gyakoroltak, egy részük olyan csevegőprogrammal, amely bármit megoldott nekik. Gyakorlás közben remek jegyeket kaptak. Aztán elvették tőlük a gépet, és jött a vizsga.
+
+A: Tizenhét százalékkal rosszabbul teljesítettek, mint azok, akik soha nem kaptak gépi segítséget. És a legszebb, vagy inkább a legijesztőbb része: észre sem vették. Azt hitték, tanultak.
+
+B: De volt egy harmadik csoport is. Nekik a gép nem a megoldást adta, hanem tippeket, úgy, ahogy egy jó tanár tenné. Náluk a hátrány eltűnt. Ez az egész történet egyik legfontosabb mondata: nem az számít, van-e gép, hanem az, hogyan használjuk. A kész megoldás elveszi a tanulást. A jó kérdés nem.
+
+A: Az elemzés három dolgot különböztet meg, és érdemes megjegyezni őket. A tudás elkophat, mint az orvosoknál. Lehet, hogy ki sem alakul, mint a diákoknál. És elvileg az is lehet, hogy rosszul alakul ki, mert valaki a gép hibáit is megtanulja. Ez utóbbira ma nagyon kevés adat van, úgyhogy ezzel óvatosan bánunk.
+
+B: Pedig a gép hibája húz magával. Egy kísérletben fiatal orvosok szívgörbéket értékeltek, és a gép néha szándékosan rossz javaslatot adott. Amikor hibáztak, a hibáik kétharmada pontosan az volt, amit a gép tévesen javasolt. Gépi javaslat nélkül ez csak bő egyharmad lett volna.
+
+A: Most az jönne, hogy aki kevesebbet tud, az bizonytalanabb, és ezért hallgat a gépre. Logikusan hangzik. Csakhogy a magabiztosság nem így működik. Egy logikai tesztben a leggyengébbek háromnegyede túlbecsülte magát. A legjobbaknak alig több mint a tizede.
+
+B: Vagyis éppen az nem tudja, hogy nem tudja, akinek a legnagyobb szüksége volna rá. És ez kétféleképpen is bajt okoz. Aki nem bízik magában, rábólint mindenre. Aki túlságosan bízik magában, a jó javaslatot is lesöpri az asztalról. A kérdés nem az, mennyire vagyunk magabiztosak. Hanem az, hogy a magabiztosságunk mennyire van messze attól, amit tényleg tudunk.
+
+A: Jó, de egy hivatalban vagy egy cégnél biztosan van képzés, van szabályzat, van ellenőrzés. Nem elég ez? Itt egy komoly példa jön. 2009-ben az Air France egyik gépe az óceánba zuhant. A vizsgálat szerint a másodpilóták nem kaptak képzést arra, hogyan kell nagy magasságban kézzel vezetni a gépet. Pedig minden előírt képzésük megvolt.
+
+B: Ez nem mesterséges intelligencia volt, hanem hagyományos automatika, és egyetlen balesetről beszélünk. De a tanulság átvihető: attól, hogy a papír rendben van, a tudás még hiányozhat.
+
+A: És a közigazgatásban mi a helyzet? Őszintén: nem tudjuk. Vannak rendszerek, ahol az emberek szinte mindig azt teszik, amit a gép mond. Máshol, például három holland kísérletben, a többség felülbírálta. De azt, hogy közben kopik-e a hivatalnokok szaktudása, az átnézett források között senki nem mérte meg.
+
+B: Pedig meg lehetne. A repülőtereken már van is rá egy ügyes módszer. Aki a csomagokat átvilágítja, annak a képernyőjére időnként egy kitalált fegyvert vagy veszélyes tárgyat vetítenek. Nem tudja előre, mikor. Aki egy hónapban nem talál meg belőlük eleget, visszamegy tanulni.
+
+A: Az elemzés valami hasonlót javasol a hivataloknak is. Időnként legyen olyan ügy, amelyet gép nélkül kell megoldani. Nézzük meg, észreveszik-e a szándékosan elrejtett hibát, persze úgy, hogy valódi ügyfél ne járjon rosszul. Kérdezzük meg, mennyire biztosak a döntésükben, és vessük össze azzal, igazuk volt-e. És kövessük ugyanazokat az embereket éveken át, a kezdőket és a tapasztaltakat is.
+
+B: És addig is van egy egyszerű szokás, amit bárki kipróbálhat. Előbb döntsünk mi, és csak utána nézzük meg, mit mond a gép. A kutatások szerint ez nem véd meg mindentől, de kevesebbszer követjük vakon a hibás tanácsot. És közben megmarad valami, amit nem lehet letölteni.
+
+A: Legközelebb, amikor egy gép kész választ tesz elénk, érdemes feltenni magunknak egy kérdést. Ha most elmenne az áram, tudnám még magamtól?
+
+B: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.

@@ -12,6 +12,7 @@ szám: 11 | feltételezett sírhely Fehéregyháza környékén
 szám: 4 | akadémiai szakbizottság vizsgálta a barguzini ügyet (1990–2001)
 szám: 17 | hivatalos és lektorált forrás
 pdf: petofi-sirja-v1.0.pdf | 72 oldal
+hang: petofi-sirja-hang.mp3 | 6:02
 ---
 
 > **Tizenegy feltételezett sír, egyik sem igazolt**
@@ -38,7 +39,7 @@ pdf: petofi-sirja-v1.0.pdf | 72 oldal
 >
 > Az elmélet már az alapjainál is inog. Hermann Róbert 2015-ben a bécsi levéltárak releváns iratanyagát szisztematikusan átnézte, és nem talált nyomot kihurcolt hadifoglyokra. Az MTA ugyanebben az évben közölte, hogy nincs adat arról, hogy a cári csapatok akár egyetlen hadifoglyot is az orosz birodalom területére szállítottak volna.
 >
-> 2015-ben mégis új bejelentés érkezett. Egy sanghaji intézet mitokondriális DNS-vizsgálata – ez a csak anyai ágon öröklődő genetikai anyag – 99,2–99,9 százalékos „hasonlóságot” mutatott ki két, ma élő Petőfi-rokonnal. A szám lenyűgözőnek hangzik, de az MTA Archeogenetikai Laboratóriuma szerint a vizsgálat csak a mitokondriális DNS két, úgynevezett hipervariábilis régióját nézte, a kapott mintázat pedig egy németországi adatbázisban ezres nagyságrendben fordult elő, mert nagyon gyakori az európai népességekben.
+> 2015-ben mégis új bejelentés érkezett. Egy sanghaji intézet DNS-vizsgálata 99,2–99,9 százalékos „hasonlóságot” mutatott ki két, ma élő Petőfi-rokonnal. A szám lenyűgözőnek hangzik, csakhogy a vizsgálat a csak anyai ágon öröklődő, úgynevezett mitokondriális DNS-nek is mindössze két rövid szakaszát nézte. Az MTA szakértői szerint ugyanez a mintázat egy németországi adatbázisban ezres nagyságrendben fordul elő, annyira gyakori Európában.
 >
 > > „Az ilyen DNS-vizsgálat legfeljebb kizárni tud, azonosítani nem. A magas százalék a háttéradatok nélkül félrevezető.”
 >

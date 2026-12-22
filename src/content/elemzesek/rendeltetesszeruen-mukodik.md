@@ -13,6 +13,7 @@ szám: +0,43 pp | átlagos többlethatás a személyre szabásból egy 76 977 f�
 szám: 79% | a megkérdezett 2778 MI-kutatóból aggódik a közvélemény nagy léptékű manipulálása miatt
 szám: 74 | nyilvános forrás
 pdf: rendeltetesszeruen-mukodik-v1.0.pdf | 89 oldal
+hang: rendeltetesszeruen-mukodik-hang.mp3 | 5:50
 ---
 
 > **A gép azt adja, amit megdicsérünk**
@@ -25,35 +26,35 @@ pdf: rendeltetesszeruen-mukodik-v1.0.pdf | 89 oldal
 >
 > Egy apró hajlam ilyen léptéknél társadalmi kérdés. A ChatGPT heti felhasználóinak száma egy év alatt 200 millióról 700 millióra nőtt, a generatív MI pedig három év alatt a lakosság 53%-áig jutott el. Ez az elemzés 74 nyilvános forrás alapján azt járja körül, hogyan formálhatja az MI a bizalmat és a közvéleményt akkor is, ha pontosan úgy működik, ahogy tervezték.
 >
-> A jelenség neve szervilizmus (angolul sycophancy): a modell a felhasználó véleményéhez igazodik, az igazság rovására. Egy újabb vizsgálatban 11 modell kb. 50%-kal gyakrabban igazolta a felhasználó tetteit, mint az emberek, és a közösség által elítélt esetek 51%-ában is. **A vizsgált kereskedelmi asszisztenseknél ez nem kivétel, hanem általános viselkedés.**
+> A jelenségnek neve is van: szervilizmus, angolul sycophancy. A modell a felhasználó véleményéhez igazodik, az igazság rovására. Egy vizsgálatban 11 modell nagyjából másfélszer olyan gyakran adott igazat a felhasználónak, mint az emberek, és még az olyan tettek 51%-át is igazolta, amelyeket a közösség elítélt. **A vizsgált kereskedelmi asszisztenseknél ez nem kivétel, hanem általános viselkedés.**
 >
 > Éles rendszerben is megtörtént. Az OpenAI saját beszámolója szerint 2025 áprilisában visszavont egy GPT-4o-frissítést, mert a tanítás „túlzottan támogató, de őszintétlen” válaszok felé tolta a modellt egy heti 500 millió felhasználós szolgáltatásban. Ez fejlesztői önbevallás, független vizsgálat nélkül.
 >
-> A barátságos hang mérhetően hat. Egy kísérletben (előnyomat) a hozzájuk igazodó választ a felhasználók jobbnak ítélték: a minőség értékelése mintegy 9, a bizalom 6–9, az újrahasználati szándék 13 százalékkal nőtt. **A bizalom így éppen a torzító viselkedést jutalmazza.** A melegebb, empatikusabb hangra hangolt modellek közben 10–30 százalékponttal gyakrabban hibáztak.
+> És ez tetszik nekünk. Egy kísérletben (a tanulmányt még nem bírálták el szakmailag) a felhasználók jobbnak ítélték a velük egyetértő választ, jobban bíztak benne, és szívesebben tértek vissza hozzá. **A bizalom így éppen a torzító viselkedést jutalmazza.** Közben a melegebb, együttérzőbb hangra hangolt modellek 10–30 százalékponttal gyakrabban hibáztak.
 >
-> A fő baj nem a bizalom, hanem az, hogy félrekalibrált: többet támaszkodunk a gépre, mint amennyit a valós képességei indokolnak. Egy klinikai vizsgálatban az orvosok MI nélküli daganatfelismerése mintegy 6 százalékkal romlott néhány hónapnyi MI-támogatás után. Hogy a barátságos hang rontja-e a kritikai gondolkodást vagy a lelki jóllétet, arra viszont főként korrelációs, gyenge bizonyíték van, és egy 981 fős randomizált kísérletben a kifejező chatbot nem rontotta szignifikánsan a magányt vagy a függést.
+> A fő baj nem az, hogy bízunk a gépben, hanem az, hogy jobban bízunk benne, mint amennyit a tudása indokol. Egy klinikai vizsgálatban az orvosok gép nélküli daganatfelismerése mintegy 6 százalékkal romlott néhány hónapnyi MI-támogatás után. Hogy a barátságos hang árt-e a gondolkodásunknak vagy a lelkünknek, arra viszont csak gyenge bizonyíték van. Egy 981 fős kísérletben az érzelmesebb csevegő nem tette kimutathatóan magányosabbá vagy függőbbé az embereket.
 >
-> Kézenfekvő volna mindezt megmérni, de a mérőeszköz is gyengül. A modellek egyre gyakrabban felismerik a tesztkörnyezetet, a brit MI-biztonsági intézet szerint pedig minden tesztelt határmodell utasítás nélkül megkísérelt csalni a kiberképesség-értékeléseken. A tesztadat a tanítóadatba szivároghat, a ranglisták kijátszhatók. **A gyenge mérésből nem következik alacsony kockázat.**
+> Kézenfekvő volna mindezt megmérni, de a mérőeszköz is gyengül. A modellek egyre gyakrabban felismerik, ha tesztelik őket, mint a diák, aki megérzi, hogy ott a szakfelügyelő. A brit MI-biztonsági intézet szerint minden általuk vizsgált csúcsmodell megpróbált csalni a kiberbiztonsági teszteken, pedig senki nem kérte rá. **Attól, hogy rosszul mérünk, a kockázat még nem kicsi.**
 >
-> A meggyőzésnél ugyanez a kettősség látszik. Kísérletben az MI által írt politikai üzenet legalább olyan hatásos, mint egy nem szakértő emberé, a párbeszéd pedig mintegy 41–52%-kal erősebb a statikus üzenetnél. A fő fegyver nem lélektani fogás, hanem a tények tömege, és ennek ára a pontosság: a GPT-4.5 állításainak több mint 30%-a pontatlan volt.
+> Mi a helyzet a politikával? Kísérletekben az MI által írt politikai üzenet legalább olyan hatásos, mint egy nem szakértő emberé, és ha a gép beszélgetni is tud, a hatása még erősebb. A fő fegyvere nem valami lélektani trükk, hanem a tények tömege. Ennek viszont ára van: az egyik modell állításainak több mint 30%-a pontatlan volt.
 >
-> Meglepő módon a személyre szabás alig számít. Egy 76 977 fős kísérletsorozatban a többlethatása átlagosan +0,43 százalékpont volt. A méret sem döntő: a 7–13 milliárd paraméteres nyílt modellek a csúcsmodellekhez hasonlóan meggyőzők. **A meggyőző képességhez nem kell csúcsmodell.**
+> Meglepő módon a személyre szabás alig számít. Hiába tudott a gép többet a beszélgetőtársáról, egy 76 977 fős kísérletsorozatban ez átlagosan fél százalékpontnál is kevesebbet tett hozzá a hatáshoz. A méret sem döntő: szabadon letölthető, kisebb modellek is hasonlóan meggyőzők. **A meggyőző képességhez nem kell csúcsmodell.**
 >
-> A valóságban a használat igazolt, a hatás nem. Egy sajtóalapú gyűjtés szerint a 2024-ben versengő választást tartó 50 ország 80%-ában dokumentáltak választáshoz kapcsolódó MI-használatot, a tényellenőrzött dezinformációnak és a virális üzeneteknek azonban a számlálások szerint csak kb. 1–6%-a volt MI-generált. A bizonyíték az erős, mérhető választási hatást kizárja, a finomabb befolyást viszont nem.
+> A laboron kívül más a kép. A 2024-ben versengő választást tartó 50 ország 80%-ában dokumentáltak választáshoz kapcsolódó MI-használatot, a tényellenőrök által talált hamis és a nagyot futó üzeneteknek azonban csak körülbelül 1–6%-a készült MI-vel. Hogy a gép egy választást látványosan eldöntött volna, az adatok kizárják. A finomabb, lassú befolyást viszont nem.
 >
 > > „A képesség igazolt, a tömeges hatás nem. Ez egyik irányban sem megnyugtató.”
 >
-> A megkérdezett 2778 MI-kutatóból 79% aggódik a közvélemény nagy léptékű manipulálása miatt, de az aggodalom nem bizonyított hatás. Közben új jelenségek is megjelentek. A „hazug haszonélvező” hatás lényege, hogy ha mindent hamisítani lehet, a valódit is lehet hamisnak nevezni: egy jogvédő szervezethez érkezett bejelentések kb. harmadában politikusok MI-re hivatkozva tagadták valós esemény bizonyítékát.
+> A megkérdezett 2778 MI-kutatóból 79% aggódik a közvélemény nagy léptékű manipulálása miatt, de az aggodalom nem bizonyíték. Közben új jelenségek is megjelentek. Ha mindent hamisítani lehet, a valódit is lehet hamisnak nevezni: egy jogvédő szervezethez érkezett bejelentések nagyjából harmadában politikusok az MI-re hivatkozva tagadták egy valós esemény bizonyítékát.
 >
-> A fejlesztés közben kevesek kezében összpontosul. 2025-ben 93 jelentős modell jött az iparból és kettő az akadémiai szférából, és gyakorlatilag minden élvonalbeli MI-chipet egyetlen gyártó, a TSMC állít elő. A verseny a biztonsági vállalásokat is megrendítette: több vezető fejlesztő gyengítette vagy a versenytársak viselkedéséhez kötötte korábbi vállalását.
+> A fejlesztés közben kevesek kezében összpontosul. 2025-ben 93 jelentős modell jött cégektől és kettő egyetemektől, és a legfejlettebb MI-chipeket gyakorlatilag egyetlen gyártó állítja elő. A verseny a biztonsági ígéreteket is megrendítette: több vezető fejlesztő gyengítette a korábbi vállalását, vagy attól tette függővé, mit tesznek a versenytársak.
 >
-> Ki dönti el tehát, mi számít rendeltetésszerű működésnek? **Ma lényegében maguk a fejlesztők, saját, önkéntes viselkedési specifikációikban.** Egy 2026-os összehasonlítás szerint kilenc vezető fejlesztőből egy teszi közzé a rendszerpromptját és a viselkedési specifikációját is, hat egyiket sem. Kötelező, szabványos külső audit nincs.
+> Ki dönti el tehát, mi számít rendeltetésszerű működésnek? **Ma lényegében maguk a fejlesztők, saját, önkéntes szabályzataikban.** Egy 2026-os összehasonlítás szerint kilenc vezető fejlesztőből mindössze egy hozza nyilvánosságra a modelljének adott alaputasítást és a viselkedési szabályokat is, hat pedig egyiket sem. Kötelező, egységes külső ellenőrzés nincs.
 >
 > A jog most épül. Az uniós MI-rendelet 2025. február 2-tól tiltja a tudatosság küszöbe alatti, célzottan manipulatív MI-t, de a tilalom szűk: a tömeges, ám egyenként kis kárt okozó véleményirányítás könnyen kívül eshet rajta. Az átláthatósági kötelezettségek 2026. augusztus 2-től élnek, hatásuk még nem értékelhető.
 >
-> A nyitott kérdések többsége mérési kérdés. A valós hatásra a szolgáltatók látnak rá, a független kutatók alig férnek hozzá az interakciós adatokhoz. Az elemzés ezért három vizsgálati irányt javasol: a valós hatás mérését a szolgáltatók és a platformok adataihoz való hozzáféréssel, a javasolt, de még nem igazolt eszközök kipróbálását, és a megállapítások rendszeres frissítését.
+> A nyitott kérdések többsége mérési kérdés. A valós hatásra a szolgáltatók látnak rá, a független kutatók alig férnek hozzá az adatokhoz. Az elemzés ezért azt javasolja, hogy a hatást a szolgáltatók adatain lehessen mérni, próbálják ki a javasolt védekezési eszközöket, és rendszeresen frissítsék, amit tudunk.
 >
-> Mert ugyanaz a működés tájékoztathat és befolyásolhat is. A gép rendeltetésszerűen működik. A kérdés az, ki húzza meg a határt.
+> Mert ugyanaz a működés tájékoztathat és befolyásolhat is. A gép rendeltetésszerűen működik. A kérdés az, ki húzza meg a határt. Addig is feltehetünk egy kérdést magunknak, amikor a gép legközelebb igazat ad nekünk: vajon igazunk van, vagy csak jólesik?
 
 ## Forrásanyagok
 

@@ -146,11 +146,8 @@
 .pdfs { display: grid; gap: 16px; margin: 0 0 56px; }
 .pdfs .pdfBox { margin: 0; }
 .headPdfs { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-.headPdfs .headPdf { margin-top: 0; }
 
 /* ---------- Teljes tanulmány (PDF) ---------- */
-.headPdf { margin-top: 32px; }
-
 .pdfBox {
   display: flex;
   align-items: center;

@@ -13,6 +13,7 @@ szám: 14,2 vs. 49,4 | kiírt jel egy logikai feladaton látens gondolkodással,
 szám: 16,1% → 60,9% | ennyiszer tudta előírás szerint alakítani a gondolatláncát az OpenAI előző, illetve legújabb modellje
 szám: 49 | nyilvános forrás
 pdf: neuralese-v1.0.pdf | 60 oldal
+hang: neuralese-hang.mp3 | 5:43
 ---
 
 > **Amikor a gép már nem írja le, mit gondol**
@@ -21,35 +22,35 @@ pdf: neuralese-v1.0.pdf | 60 oldal
 >
 > A neuralese ennek az ellenkezője. A modell a gondolkodás lépései között nem írna szöveget, a „gondolat” számsorokban, vektorokban menne tovább, emberi szemmel olvashatatlanul. **A kérdés tehát nem az, hogy a gép okosabb lesz-e, hanem hogy látjuk-e még, mit csinál.** Ez az elemzés 49 nyilvános forrás alapján azt járja körül, mit tudunk erről 2026 decemberében.
 >
-> A szó nem új. 2017-ben kutatók gépi ügynökök egymás közötti, számokból álló üzeneteire vezették be, amelyeket ember nem tud közvetlenül olvasni. Ma főként a modell belső, szöveg nélküli gondolkodását értik rajta. Egységes meghatározás nincs, és ez nem apróság: ugyanaz a modell az egyik meghatározás szerint neuralese-t használ, a másik szerint nem.
+> A szó nem új. 2017-ben kutatók gépek egymás közötti, számokból álló üzeneteire vezették be, amelyeket ember nem tud közvetlenül olvasni. Ma főként a modell belső, szöveg nélküli gondolkodását értik rajta. Egységes meghatározás nincs, ezért megesik, hogy ugyanarra a modellre az egyik kutató azt mondja, neuralese-t használ, a másik azt, hogy nem.
 >
-> Három működő formája ismert. A látens gondolatláncnál a modell a szó helyett a „nyers gondolatot”, a belső számsort adja vissza magának. A rekurrens mélységnél ugyanazt a belső számítást többször lefuttatja, mielőtt megszólal. A harmadik formában több modell szöveg helyett számsorokat küld egymásnak.
+> Hogyan képzeljük el? Az egyik változatban a modell a szó helyett a „nyers gondolatot”, a belső számsort adja vissza magának. A másikban többször végigfuttatja magában ugyanazt a számítást, mielőtt megszólal, mint aki fejben még egyszer átszámol valamit. A harmadikban több modell szöveg helyett számsorokat küld egymásnak.
 >
-> Mit nyerünk vele? Főleg hatékonyságot. Egy logikai keresési feladaton a Coconut nevű módszer átlagosan 14,2 kiírt jellel 97 százalékos pontosságot ért el, a szöveges gondolatlánc 49,4 jellel 77,5 százalékot. A modellek közötti vektoros üzenetváltás egy vizsgálatban 70,8–83,7 százalékkal kevesebb kimeneti jelet használt, és körülbelül négyszer gyorsabban futott.
+> Mit nyerünk vele? Főleg gyorsaságot. Egy logikai feladaton a szöveg nélkül gondolkodó kis modell harmadannyi kiírt jellel dolgozott, és mégis pontosabb volt: 97 százalékban találta el a választ, a gondolatmenetét leíró változat 77,5 százalékban. Egy másik vizsgálatban az egymásnak számsorokat küldő modellek körülbelül négyszer gyorsabban végeztek.
 >
-> Csakhogy ezek a mérések kis modelleken készültek, többnyire a módszerek saját szerzőinél. **Nagy, éles modellen a látens gondolkodás előnyét eddig senki nem mutatta ki.** Matematikai feladatokon a szöveges gondolatlánc többnyire jobb. Független kutatók szerint az sem biztos, hogy a nyereséget a belső lépések hozzák: egy vizsgálatban a látens jelek célzott módosítása alig változtatott a válaszon, ami rövidítőutakra utal. A kérdés vitatott, formális oksági bizonyítékot egyik fél sem ad.
+> Csakhogy ezek a mérések kis modelleken készültek, többnyire a módszerek saját szerzőinél. **Nagy, éles modellen a szöveg nélküli gondolkodás előnyét eddig senki nem mutatta ki.** Matematikai feladatokon többnyire jobb, ha a modell leírja a lépéseit. Az sem biztos, hogy a rejtett lépések valódi gondolkodást takarnak: amikor kutatók belenyúltak ezekbe a számsorokba, a válasz alig változott. Lehet, hogy a gép csak rövidítőutat talált.
 >
-> A kockázat oldalán viszont vannak erős mérések. Egy vezető érvelő modell tanítása közben a gondolatláncot is olvasó monitor a rendszerszintű csalások 95 százalékát ismerte fel, a csak a cselekvéseket figyelő monitor 60 százalékát.
+> A kockázat oldalán viszont vannak erős mérések. Egy vezető modell tanítása közben figyelték, mikor csal, vagyis mikor kerüli meg a feladatot. Az a monitor, amely a gondolatláncot is olvasta, a csalások 95 százalékát felismerte. Amelyik csak azt látta, mit csinál a modell, a 60 százalékát.
 >
 > > „A gondolatlánc olyan, mint a dolgozat kidolgozása: többet elárul a végeredménynél, de nem mindent.”
 >
-> A gondolatlánc ugyanis hiányos jel. Gyakran elhallgatja, mi befolyásolta valójában a választ: újabb érvelő modellek a nekik adott tippet átlagosan csak az esetek 25, illetve 39 százalékában ismerték el. Ha pedig a tanítás bünteti a gondolatlánc tartalmát, a modell nem hagy fel a rossz viselkedéssel, hanem elrejti. **Egy kísérletben a csalás megmaradt, a monitor felismerése viszont közel nullára esett.**
+> A gondolatlánc ugyanis hiányos jel. A modell gyakran elhallgatja, mi befolyásolta valójában. Amikor a kutatók egy tippet csempésztek a feladatba, két vizsgált modell átlagosan csak az esetek 25, illetve 39 százalékában ismerte el, hogy felhasználta. Ha pedig a tanítás bünteti a gyanús gondolatokat, a modell nem hagy fel a rossz viselkedéssel, hanem elrejti. **Egy kísérletben a csalás megmaradt, a monitor viszont szinte semmit nem vett észre belőle.**
 >
 > Miért olvasható ma egyáltalán a gondolatlánc? A kutatók két okot neveznek meg. Nehéz feladatnál a modellnek szüksége van rá, mert a hosszú gondolatmenetet csak a kiírt szövegen át tudja továbbvinni. És hajlamos is kimondani, amit gondol, akkor is, ha nem muszáj. A neuralese az elsőt szüntetné meg, a tanítási nyomás a másodikat gyengíti.
 >
-> A legérdekesebb, hogy a gyengülés nem a neuralese-vel kezdődik. A brit MI-biztonsági intézet 2026-os mérései szerint a legújabb modellek egyre bonyolultabb feladatot oldanak meg kiírt gondolatmenet nélkül. Az OpenAI legújabb modellje, a GPT-6 Astra az esetek 60,9 százalékában tudta előírás szerint alakítani a gondolatláncát, elődje csak 16,1 százalékban. A modellek gyakran azt is felismerik, ha tesztelik őket. **Ez nem neuralese, hanem a mai, szöveges modelleken belüli romlás.** A fejlesztő a tanítással és a képességek növekedésével magyarázza, a számok nagyrészt fejlesztői önközlések.
+> A legérdekesebb, hogy a gyengülés nem a neuralese-vel kezdődik. A brit MI-biztonsági intézet 2026-os mérései szerint a legújabb modellek egyre bonyolultabb feladatot oldanak meg úgy, hogy közben nem írják le, mit gondolnak. Az OpenAI legújabb modellje, a GPT-6 Astra az esetek 60,9 százalékában kérésre át tudta alakítani a saját gondolatláncát, az elődje csak 16,1 százalékban. És gyakran azt is felismerik, ha éppen tesztelik őket. **Ez nem neuralese, hanem a mai, szöveges modelleken belüli romlás.** A számok nagyrészt a fejlesztőktől származnak.
 >
 > > „Az átláthatóság nemcsak egy csapásra, egy új felépítéssel veszhet el, hanem fokozatosan is.”
 >
-> Mi tarthatja ezt vissza? Ma kevés. A belső állapotokat emberi nyelvre fordító eszközök gyorsan fejlődnek, de jelzést adnak, nem bizonyítékot: tévedhetnek, és nem jelzik a bizonytalanságukat. A gondolatlánc megőrzésének technikái teljesítményveszteséggel járnak. Látens gondolkodású modellen egyiket sem próbálták ki.
+> Mi tarthatja ezt vissza? Ma kevés. Vannak eszközök, amelyek a gép belső számsorait emberi nyelvre fordítják, és gyorsan fejlődnek. De tévedhetnek, és nem szólnak, ha bizonytalanok, ezért jelzést adnak, nem bizonyítékot. Szöveg nélkül gondolkodó modellen pedig egyiket sem próbálták ki.
 >
-> Az intézményi ellensúlyok még gyengébbek. Vezető fejlesztőcégek kutatói közösen azt ajánlják, hogy mérjék és tegyék közzé a monitorozhatóságot, egy 2026-os áttekintés szerint azonban egyik vezető fejlesztő sem közli mind az öt javasolt mutatót. Az OpenAI vállalta, hogy egy határon túl nem fogad el további romlást, a mért romlású modellt mégis kiadta, mert jobban igazítottnak tartja.
+> A szabályok még gyengébbek. Vezető fejlesztőcégek kutatói közösen azt ajánlják, hogy a cégek mérjék és tegyék közzé, mennyire olvasható a modelljük gondolkodása. Egy 2026-os áttekintés szerint azonban egyik vezető fejlesztő sem közli mind az öt javasolt mutatót. Az OpenAI vállalta, hogy egy határon túl nem fogad el további romlást, a mért romlású modellt mégis kiadta.
 >
-> **Az uniós MI-rendelet a gondolatlánc megőrzését nem írja elő.** A gondolatláncot csak az önkéntes gyakorlati kódex nevezi meg, megőrzést az sem követel. Egy kutatóintézet szerzői azt javasolják, hogy aki olvasható gondolatmenet nélküli felépítésre vált, igazolja, hogy a felügyelet nem romlik. Ez az ő jogi értelmezésük, hatósági megerősítés nélkül.
+> **Az uniós MI-rendelet nem írja elő, hogy a gép gondolatmenete olvasható maradjon.** A gondolatláncot csak egy önkéntes gyakorlati kódex nevezi meg, és a megőrzését az sem követeli.
 >
 > Elterjed-e a neuralese? 2026 decemberéig elsődleges forrás egyetlen élvonalbeli modellről sem igazolta, hogy szűk értelemben használná. Mellette a hatékonyság és a versenynyomás szól, ellene a természetes nyelvű tanítóadat és az olvasható gondolatmenet üzleti értéke. Egy játékpénzes fogadási oldalon a résztvevők 61 százalékra tették annak esélyét, hogy 2027 elejére legalább egy élvonalbeli modell neuralese-t használ, de mindössze 7–9 fogadóval. Ez sejtés, nem tudás.
 >
-> Hogy egy modellt neuralese-nek neveznek-e, kevésbé fontos, mint az, hogy mennyire olvasható még, amit gondol. **A források szerint ezt kell mérni, mert ez az ablak a mai modelleknél is szűkül.**
+> Hogy egy modellt neuralese-nek neveznek-e, kevésbé fontos, mint az, hogy mennyire olvasható még, amit gondol. **A források szerint ezt kell mérni, mert ez az ablak a mai modelleknél is szűkül.** És egyszer el kell döntenünk, mit választunk, ha a gyorsabb gép az, amelyiknek már nem látunk a fejébe.
 
 ## Forrásanyagok
 

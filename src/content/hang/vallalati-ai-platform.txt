@@ -1,0 +1,49 @@
+hangok: Orus, Leda
+
+A: Van minden cégnél egy mappa, amelyről már mindenki elfelejtkezett. Valaki öt éve létrehozta egy projekthez, gyorsan megosztotta az egész céggel, mert úgy volt egyszerűbb. Benne maradt egy táblázat a fizetésekkel. Nem baj, úgysem találja meg senki.
+
+B: Aztán a cég bevezet egy okos asszisztenst. És egy munkatárs, minden rossz szándék nélkül, megkérdezi tőle: mennyit keresnek nálunk a csoportvezetők? Az asszisztens pedig készségesen válaszol. Hiszen ott volt a mappában. Hiszen mindenkinek volt hozzá joga.
+
+A: Ez a példa kitalált, de a veszély valódi. Az asszisztens nem tört fel semmit. Csak megtalálta, ami eddig is nyitva volt. A rossz zárakat nem ő szerelte fel. Ő csak az első, aki végigpróbálja az összes ajtót.
+
+B: Erről szól ez az elemzés. Arról, hogyan kerül mesterséges intelligencia egy cégbe, és miről kellene közben beszélni. Mert a vezetők többnyire egyetlen kérdést tesznek fel: melyiket vegyük meg? Pedig van egy fontosabb. Ki dönt majd arról, mi történik az adatainkkal?
+
+A: Alapvetően két út van. Az egyik az előfizetés. Olyan, mint egy bútorozott lakást bérelni. Beköltözünk, van benne ágy, asztal, internet. Holnap már használhatjuk. De a falat nem festhetjük át, és ha a tulajdonos lecseréli a konyhát, nem minket kérdez meg először.
+
+B: A másik út a saját platform. Ez inkább olyan, mint házat építeni. Lassabb, több munka van vele, és ha csöpög a csap, nekünk kell szerelőt hívni. Viszont mi döntjük el, hol legyen az ajtó, és kinek legyen hozzá kulcsa.
+
+A: Mit jelent ez a gyakorlatban? Képzeljük el, hogy egy munkatárs feltesz egy kérdést. A saját platformon először megnézi a rendszer, ki kérdez, és mihez van joga. Aztán megkeresi a céges iratok közül azokat, amelyek segíthetnek. Csak ezután fordul egy nyelvi modellhez.
+
+B: És nem is mindig ugyanahhoz. Van benne egy olyan rész, amely úgy működik, mint egy régi telefonközpont. Mi csak tárcsázunk, ő kapcsol. Az egyszerű kérdést egy olcsóbb modellhez küldi, a nehezet egy okosabbhoz. Ha jövőre megjelenik egy jobb, a háttérben kicserélik, mi pedig észre sem vesszük.
+
+A: Egy kutatás szerint ezzel a költség a felére vagy még kevesebbre csökkenthető úgy, hogy a válaszok nem lesznek rosszabbak. Jól hangzik. De a kutatók rögtön hozzáteszik, hogy ezt tesztfeladatokon mérték. Az életben másképp is lehet.
+
+B: És van egy régi tapasztalat, amelyet minden vezetőnek érdemes hallania, mielőtt építkezni kezd. Egy ilyen rendszerben maga az okos rész a legkisebb. A többi, a csövek, a vezetékek, az ellenőrzés, az a nagy. És azt valakinek minden nap üzemeltetnie kell.
+
+A: Az elemzés négy ismert előfizetést nézett meg, az árak nélkül. És kiderült, hogy a két út közeledik egymáshoz. Az előfizetéseket ma már össze lehet kötni a céges rendszerekkel, és saját segítőket is lehet bennük készíteni. A bútorozott lakásba lassan vihetjük a saját kanapénkat.
+
+B: Csak ne felejtsük el, hogy amit ott felépítünk, az ott is marad. Ha három év múlva költözni akarunk, a kanapé talán nem fér ki az ajtón. A beállításokat, a segítőket, a jogosultságokat jellemzően újra kell csinálni.
+
+A: És mire jó, ha a gép a saját tudásunkból dolgozik? Egy nyelvi modell magától nem ismeri a céget. Nem tudja, hogyan kell nálunk szabadságot kérni, vagy mit ígértünk a legnagyobb ügyfelünknek. Olyan, mint egy nagyon olvasott új kolléga az első munkanapján.
+
+B: Ezért odaültetik az irattár mellé. Mielőtt válaszol, fellapozza a friss céges dokumentumokat, és azokból dolgozik. Ettől lesz igazán hasznos. De gondoljuk végig: ha az irattárban három különböző változat van ugyanabból a szabályzatból, melyiket fogja elővenni?
+
+A: Térjünk vissza a mappához, mert ez mindkét úton vár ránk. Mind a négy gyártó azt mondja, hogy az eszköze csak azt látja, amihez a felhasználónak amúgy is joga van. Ez így helyes. De mi van, ha valakinek olyasmihez is joga van, amihez nem kellene?
+
+B: Akkor ezt a hibát az új eszköz megörökli. Eddig megvédett minket az, hogy senki nem kereste. Mostantól valaki keres, másodpercek alatt, fáradhatatlanul. Ezért az elemzés első tanácsa nem is technikai. Mielőtt bármit bevezetünk, nézzük át, ki mihez fér hozzá. Tegyünk rendet, mielőtt vendég jön.
+
+A: Van még két mondat, amit gyakran összekeverünk. Az egyik: nem tanítják a gépet az adatainkkal. A másik: senki nem látja, amit beírunk. Az elsőt mind a négy gyártó állítja a céges változatról. A második viszont nem következik belőle. A céges rendszergazda jellemzően láthatja, miről beszélgettünk.
+
+B: És egy tévhit a vezetőknek. Attól, hogy drága és céges az előfizetés, még nem lettünk szabályosak. A felelősség nem jár a csomaggal. Azt nem lehet kiszervezni, sem egy gyártónak, sem egy gépnek.
+
+A: Végül egy magyar adat, amelyik elgondolkodtató. Nálunk a legalább tízfős cégek nagyjából tizede használ mesterséges intelligenciát. Ez az uniós átlag fele. Le vagyunk maradva. De amikor nem a cégeket, hanem az embereket kérdezték meg, kiderült, hogy a magyarok majdnem ugyanannyian használják munkára, mint bárki más Európában.
+
+B: Várjunk. A cégek nem használják, az emberek igen? A két számot nem lehet pontosan összevetni, mert mást mértek vele. De felvet egy kérdést. Ha a dolgozók használják, és a cég nem adott hozzá eszközt, akkor mivel dolgoznak? Kinek a fiókjával? És mit másolnak bele?
+
+A: Ezt az adatok nem bizonyítják, csak sejtetik. De bármelyik vezető kiderítheti a saját cégénél. Nem kell hozzá szoftver, elég egy őszinte beszélgetés, amelyben senkit nem büntetnek meg a válaszért.
+
+B: Mert aki tilt, és nem ad semmit cserébe, az nem állítja meg a használatot. Csak nem fog tudni róla. Aki viszont megkérdezi, mire használják, abból kiderülhet, hogy előfizetés kell-e, platform, vagy először egyszerűen csak rend.
+
+A: A mesterséges intelligencia ugyanis nem takarít ki helyettünk. Azzal dolgozik, amit ott talál. Úgyhogy hétfő reggel érdemes kinyitni azt a bizonyos régi mappát. Vajon mit találna benne, ha ma megkérdezné valaki?
+
+B: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.

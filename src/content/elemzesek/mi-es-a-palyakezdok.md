@@ -13,6 +13,7 @@ szám: 34% | termelékenységnövekedés a kezdő dolgozóknál egy MI-assziszte
 szám: 10,37% | a magyar vállalatok MI-használati aránya 2025-ben (uniós átlag: 19,95%)
 szám: 17 | hivatalos forrás
 pdf: mi-es-a-palyakezdok-v1.0.pdf | 55 oldal
+hang: mi-es-a-palyakezdok-hang.mp3 | 5:59
 ---
 
 > **A pályakezdők, akiket egyetlen statisztika sem lát**
@@ -33,11 +34,11 @@ pdf: mi-es-a-palyakezdok-v1.0.pdf | 55 oldal
 >
 > Egy dán, nyilvántartási adatokat felméréssel összekapcsoló kutatás szerint a csökkenő pályakezdői foglalkoztatás mintázata Dániában is megfigyelhető. **Valószínűnek tekinthető tehát, hogy a pályakezdői felvétel visszamaradt az erősen kitett szakmákban, legalább két, egymástól független országban.**
 >
-> Itt viszont kezdődnek a nehéz kérdések. A dán kutatók szerint a saját méréseik alapján a csökkenést nem a cégek MI-chatbot-bevezetése hajtja, bár alternatív okot nem neveznek meg, és maguk is jelzik, hogy mérésük alulbecslést eredményezhetett. A Yale Budget Lab az összesített amerikai munkaerőpiacon eddig nem talált egyértelmű, MI-hez köthető lábnyomot, ami nem feltétlenül ellentmondás, hiszen egy átlag elfedheti egy szűkebb csoport bajait. A 2022–2026-os évek ráadásul egy sajátos gazdasági ciklus évei is voltak, és a két hatást egyik módszer sem tudja megkérdőjelezhetetlenül szétválasztani. Mindhárom kutatás munkaanyag vagy frissülő jegyzet, nem lezárt, lektorált cikk.
+> Itt viszont kezdődnek a nehéz kérdések. A dán kutatók szerint a csökkenést náluk nem a cégek csevegőrobotjai hajtják, bár más okot nem neveznek meg, és jelzik, hogy a mérésük alá is becsülhet. A Yale kutatói a teljes amerikai munkaerőpiacon eddig nem találtak egyértelmű, MI-hez köthető nyomot. Ez nem feltétlenül ellentmondás, hiszen egy átlag elfedheti egy szűkebb csoport bajait. A 2022 utáni évek ráadásul a gazdaságban is különösek voltak, és a két hatást egyik módszer sem tudja biztosan szétválasztani. Mindhárom kutatás munkaanyag, nem lezárt, szakmailag bírált cikk.
 >
 > **Vitatott tehát, hogy ezt tényleg az MI okozza-e, és nem tudjuk, hogy tartós vagy átmeneti jelenségről van-e szó.**
 >
-> A tapasztalati létra veszélyére elméleti érv is van. Enrique Ide közgazdász modellje szerint a cégek a belépő szintű automatizálásról a saját rövid távú nyereségük alapján döntenek, miközben a tudásátadás haszna szétoszlik a gazdaságban. Ebből a modell szerint társadalmilag túlzott mértékű automatizálás következik. Ez azonban elméleti modell és munkaanyag, nem valós adatokon végzett becslés.
+> A tapasztalati létra veszélyére elméleti érv is van. Enrique Ide közgazdász modellje szerint a cég, amikor géppel végezteti el a kezdők munkáját, csak a saját rövid távú nyereségét látja. Azt nem, hogy közben egy leendő szakember nem tanul meg valamit, ami később az egész gazdaságnak hiányozni fog. Így a modell szerint több lesz az automatizálás, mint ami a társadalomnak jó volna. Ez azonban elméleti modell, nem valós adatokon végzett becslés.
 >
 > Az ellenérv viszont erős, és lektorált. Egy 5179 ügyfélszolgálati dolgozó adatait vizsgáló tanulmány szerint egy MI-asszisztens átlagosan 14 százalékkal növelte a termelékenységet, **a kezdőknél viszont 34 százalékkal, vagyis felgyorsította, nem akadályozta a tanulásukat.** A korlát: egyetlen vállalat adatairól van szó, és arról, mi történik a felvételekkel, a tanulmány nem mond semmit.
 >
@@ -51,7 +52,7 @@ pdf: mi-es-a-palyakezdok-v1.0.pdf | 55 oldal
 >
 > Mit lehet tenni? Az elemzés három irányt javasol, jórészt saját, elemzői javaslatként, nem a forrásokban dokumentált gyakorlatként: jobb mérést, oktatási és állami lépéseket, valamint vállalati gyakorlatot. A cégeknek azt javasolja, hogy a junior felvételt hosszú távú utánpótlás-kérdésként kezeljék, ne csak költségként, tartsák meg a mentorálást, és hagyjanak gyakorlófeladatot a kezdőknek akkor is, ha az MI elvégezné.
 >
-> A kockázat nem bizonyított tény, de nem is alaptalan feltételezés. Az a kérdés, hogy ki lesz a holnap seniorja, ma dől el, és itthon egyelőre azt sem mérjük, hányan maradnak le a létra első fokáról.
+> A kockázat nem bizonyított tény, de nem is alaptalan feltételezés. Az a kérdés, hogy ki lesz a holnap seniorja, ma dől el, és itthon egyelőre azt sem mérjük, hányan maradnak le a létra első fokáról. Érdemes visszagondolni: mi volt az az egyszerű, unalmas feladat, amelyen mi magunk megtanultuk a szakmánkat? És ki kapja meg ma?
 
 ## Forrásanyagok
 

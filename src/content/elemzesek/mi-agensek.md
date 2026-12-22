@@ -14,29 +14,30 @@ szám: 5 | autonómiaszint
 szám: 16 | ellenőrzött forrás
 pdf: mi-agensek-v1.1.pdf | 61 oldal
 pdf védett: llm-agensek-tanulmany-v2.0.pdf.enc | 191 oldal | LLM-alapú ágensek – megvalósíthatósági tanulmány
+hang: mi-agensek-hang.mp3 | 5:59
 ---
 
 > **Már nem egy rossz mondat, hanem egy rossz lépés**
 >
 > Ha egy csevegőrobotot megkérdezünk, mit érdemes megnézni Pécsen, kapunk egy listát. A menetrendet és a szállást viszont nekünk kell kikeresnünk. Egy MI-ágensnek azt is mondhatjuk: „Szervezd meg a hétvégémet Pécsen, 40 000 forintból.” Ő maga nézi meg a vonatot, és ha a péntek esti járat nem közlekedik, szombat reggelre vált. A példa kitalált, nem valós eset és nem egy konkrét termék, de jól mutatja, miről szól ez az elemzés.
 >
-> **A csevegőrobot válaszol, az ágens cselekszik.** Ebből a különbségből fakad minden, ami az ágenseket egyszerre teszi ígéretessé és kockázatossá. Az OECD 2026 februári áttekintése szerint az ágens olyan rendszer, amely bizonyos fokú önállósággal érzékeli és befolyásolja a környezetét, szükség szerint eszközöket használ a célja eléréséhez, és alkalmazkodik a változó körülményekhez.
+> **A csevegőrobot válaszol, az ágens cselekszik.** Ebből a különbségből fakad minden, ami az ágenseket egyszerre teszi ígéretessé és kockázatossá. Az OECD 2026 februári áttekintése szerint az ágens bizonyos fokig önálló: érzékeli, mi történik körülötte, eszközöket használ a célja eléréséhez, és alkalmazkodik, ha változnak a körülmények.
 >
-> Egységes meghatározás viszont nincs, ezért a név önmagában keveset mond: nem minden „ágensnek” nevezett termék ágens. A döntő kérdés az, ki dönt a következő lépésről. Az előre megírt munkafolyamatban (angolul workflow) a lépések sorrendjét az ember írta meg, és ha váratlan dolog történik, csak azt tudja, amire megírták. Az ágensnél a nagy nyelvi modell, vagyis a szöveget értő és előállító program dönt menet közben.
+> Egységes meghatározás viszont nincs, ezért a név önmagában keveset mond: nem minden „ágensnek” nevezett termék ágens. A döntő kérdés az, ki dönt a következő lépésről. Egy hagyományos, előre megírt folyamatban az ember, és ha váratlan dolog történik, a program megáll vagy téved. Az ágensnél a nyelvi modell, vagyis a szöveget értő és előállító program dönt menet közben.
 >
-> A modell azonban csak a motor, és a motor még nem jármű. Mellé eszközök kellenek, például webböngésző, számítógépes felület vagy memória, valamint egy összekötő program. A Nemzetközi MI-biztonsági Jelentés ezt az együttest „állványzatnak” nevezi. Az ágens ciklusban dolgozik: gondol, cselekszik, megfigyeli az eredményt, majd ehhez igazítja a következő lépést.
+> A modell azonban csak a motor, és a motor még nem jármű. Mellé eszközök kellenek, például webböngésző vagy memória, és egy program, amely mindezt összeköti. Az ágens így körbe-körbe dolgozik: gondol, cselekszik, megnézi az eredményt, majd ehhez igazítja a következő lépést.
 >
-> A külső visszajelzés számít, de csodát nem tesz. A ReAct nevű módszer szerzőinek kis mintáján a hibás válaszok között a kitalált tény aránya 0% volt, a csak gondolkodó módszernél 56%. A ReAct hibáinak 47%-a ugyanakkor következtetési hiba volt, és jellegzetes hibamintája az ismétlődő hurok. **Az eszköz a kitalált tényeket visszaszorítja, a rossz következtetést nem szünteti meg.** A minta kicsi, 2022–2023-as modellekkel készült, a mai ágensekről nem, csak a módszer elvéről mond valamit.
+> Az, hogy a gép közben utánanéz a dolgoknak, sokat számít, de csodát nem tesz. Egy korai, kis mintás vizsgálatban a csak gondolkodó módszer hibáinak több mint a fele kitalált tény volt. Amikor a modell külső forrásban is kereshetett, ez a hibafajta eltűnt, a rossz következtetés viszont megmaradt. **Az eszköz a kitalált tényeket visszaszorítja, a rossz következtetést nem szünteti meg.** A vizsgálat 2022–2023-as modellekkel készült, ezért csak az elvről mond valamit, a mai ágensekről nem.
 >
-> Közben a fejlődés látványos. A METR kutatószervezet azt méri, milyen hosszú feladatot old meg egy modell az esetek felében, emberi munkaidőben számolva. Ez a hossz néhány másodpercről (2019) 2,5 órára nőtt (2025). A teljes időszakban kb. 7 havonta duplázódott, a 2024 óta megjelent modelleknél 89 naponként. Ez utóbbi rövid időszakra és kevés modellre illesztett érték, ezért óvatosan kezelendő.
+> Közben a fejlődés látványos. Egy kutatószervezet, a METR azt méri, mennyi emberi munkaidőnek megfelelő feladatot old meg egy modell az esetek felében. 2019-ben ez néhány másodperc volt, 2025-ben már két és fél óra. A teljes időszakban nagyjából héthavonta duplázódott, a legújabb modelleknél 89 naponta, bár ez utóbbi kevés adatra épül, ezért óvatosan kezelendő.
 >
-> A Stanford MI-jelentése szerint a WebArena nevű webes tesztben a sikerarány 2023-ban körülbelül 15% volt, 2026 elejére 74,3%-ra nőtt, az emberi alapvonal 78,2%. A számítógép-kezelési OSWorld-tesztben a legjobb modell 66,3%-ot ért el, a számítástechnikai hallgatók mintegy 72%-ot. A 74,3% azonban azt is jelenti, hogy a legjobb rendszer nagyjából négyből egyszer elrontja a feladatot, ráadásul mesterséges tesztkörnyezetben, nem egy átlagos hétfő reggelen.
+> Egy másik tesztben az ágenseknek weboldalakon kellett elintézniük valamit. 2023-ban még csak körülbelül 15%-ban sikerült, 2026 elejére 74,3%-ban, miközben az emberek 78,2%-ot értek el. Lenyűgöző, de fordítsuk meg: a legjobb rendszer is nagyjából négyből egyszer elrontja a feladatot, ráadásul mesterséges tesztkörnyezetben, nem egy átlagos hétfő reggelen.
 >
 > > „A »képes rá« még nem jelenti azt, hogy »rá lehet bízni«. A tesztben mért tudás és a mindennapi megbízhatóság két külön dolog.”
 >
 > A Nemzetközi MI-biztonsági Jelentés is kettős képet fest. Az ágensek egyre képesebbek, a teljesítményük mégis egyenetlen. **A vezető rendszerek látszólag egyszerű feladatokon is elbuknak,** hosszabb munkánál rendszeresen elveszítik a fonalat, és a jelentés szerint nincs olyan módszerkombináció, amely a kritikus területeken szükséges magas megbízhatóságot biztosítaná.
 >
-> Hogy mennyi szabadságot kap egy ágens, az nem a gépen múlik. K. J. Kevin Feng, David W. McDonald és Amy X. Zhang javasolt fogalmi kerete öt szintet különít el aszerint, milyen szerepe marad az embernek, az irányítótól a megfigyelőig. Az ötödik szinten az ember egyetlen eszköze a vészleállító. **Az önállóság tervezési döntés, nem a modell okosságának következménye.** Egy jól teljesítő ágens is dolgozhat kis önállósággal, ha minden lépés előtt megkérdezi a felhasználót.
+> Hogy mennyi szabadságot kap egy ágens, az nem a gépen múlik. Kutatók öt szintet különböztetnek meg aszerint, milyen szerepe marad az embernek. Az elsőn ő irányít minden lépést, az ötödiken már csak figyel, és egyetlen eszköze a vészleállító. **Az önállóság tervezési döntés, nem a modell okosságának következménye.** Egy jól teljesítő ágens is dolgozhat rövid pórázon, ha minden lépés előtt kérdez.
 >
 > Az emberi jóváhagyás sem véd automatikusan. Az elemzés saját értékelése szerint ha valaki gépiesen rábólint mindenre, mert „úgyis jó szokott lenni”, a felügyelet formálissá válik: papíron megvan, védelmet nem ad.
 >

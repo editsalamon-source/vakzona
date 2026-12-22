@@ -1,0 +1,43 @@
+hangok: Kore, Charon
+
+A: Képzeljük el, hogy a főnökünk holnap reggel ezt mondja: mostantól pénteken nem kell bejönni. A fizetés marad. Egyetlen feltétel van, a munkának ugyanúgy el kell készülnie. Elhisszük? És ha elhisszük, mi az, amit a hétből kidobnánk?
+
+B: Pontosan erről szól a négynapos munkahét. Néhány éve még elméleti vita volt, mára több európai kormány és száznál is több munkáltató kipróbálta. Magyarországon a kormány 2022-ben azt mondta rá, hogy nem időszerű. Nézzük meg, vajon tényleg nem az-e.
+
+A: Először is tisztázzuk, miről beszélünk, mert két nagyon különböző dolgot hívnak ugyanígy. Az egyik a sűrített hét. Belgiumban törvény adja meg a jogot, hogy a dolgozó ezt kérje: ugyanannyi óra, csak négy hosszabb napra osztva. Ez kényelmes lehet, de egy perccel sem kevesebb munka.
+
+B: A másik a valódi rövidítés. Száz-nyolcvan-százas modellnek is nevezik. Száz százalék fizetés, nyolcvan százalék idő, és száz százalék elvégzett munka. Negyven óra helyett nagyjából harminckettő, ugyanazért a bérért. Mi most erről beszélünk.
+
+A: És itt jön az első meglepetés. Azt gondolnánk, hogy ezt nálunk a törvény tiltja. Nem tiltja. A versenyszférában a munkáltató és a dolgozó már ma is megállapodhat harminckét órás teljes munkaidőben, bércsökkentés nélkül.
+
+B: A hivatalokban viszont más a helyzet. A köztisztviselőknél a rövidebb munkaidő arányosan kisebb fizetéssel jár. Ott tehát a jogszabály is az útban áll. A cégeknél inkább a bizonytalanság. Hogyan számoljuk a szabadságot, ha valaki csak négy napot dolgozik egy héten? Ilyen apróságokon is el tud akadni egy jó ötlet.
+
+A: Jó, de megengedhetjük-e magunknak? A magyar dolgozók átlagosan heti harminckilenc és fél órát dolgoznak, az uniós átlag bő harminchét. Közben egy ledolgozott órára nálunk nagyjából hetven százaléka jut annak az értéknek, amit az Unióban átlagosan megtermelnek.
+
+B: Egyszerűen mondva: többet dolgozunk, és óránként kevesebb jön ki belőle. Ezt a számot kétféleképpen lehet olvasni. Az egyik olvasat szerint ilyen helyzetben őrültség volna még kevesebbet dolgozni. A másik szerint éppen ez mutatja, hogy a baj nem az órák számával van.
+
+A: És közben fogyunk is. Négy év alatt több mint százhúszezerrel lettünk kevesebben, 2025-ben pedig mindössze hetvenkétezer gyerek született. Aki dolgozni tud, az nagyrészt már dolgozik. Egy olyan országban, ahol egyre nehezebb embert találni, az is számít, ki hol marad meg szívesen.
+
+B: Mit mutatnak azok, akik már kipróbálták? A legerősebb vizsgálat hat ország száznegyvenegy szervezetét követte, közel háromezer dolgozóval. Csökkent a kiégés, javult a lelki és a testi egészség is. A tizenkét összehasonlító cégnél, ahol nem változtattak a munkaidőn, ez a javulás nem jelent meg.
+
+A: A portugál kísérletből van egy szám, ami sok szülőnek ismerős lehet. Előtte a résztvevők majdnem fele mondta azt, hogy nehezen egyezteti össze a munkát és a családot. A kísérlet alatt már csak minden hatodik. Egy brit programban pedig a bevétel is nőtt, miközben több mint a felével kevesebben mondtak fel.
+
+B: Ez túl szép. És amikor valami túl szép, érdemes megkérdezni, ki mérte, és kin. Ezekbe a kísérletekbe a cégek maguk jelentkeztek. Főleg informatikai, távközlési és tanácsadó cégek. Hogy egy kórházban vagy egy gyárban mi történne, arról ez keveset mond. A jelentések egy részét pedig olyan szervezetek írták, amelyek a négynapos hét mellett érvelnek.
+
+A: Van még egy csapda. Hawthorne-hatásnak hívják. Az emberek már attól is másképp viselkednek, hogy tudják, figyelik őket. Ha én egy kísérlet része vagyok, és nagyon szeretném, hogy a péntekem szabad maradjon, valószínűleg jobban igyekszem. De vajon két év múlva is?
+
+B: És mi történik, ha nem önként jönnek, hanem törvény írja elő mindenkinek? Franciaország megpróbálta. A harmincöt órás hétnél azt várták, hogy a munkaidő tizenegy százalékkal csökken. A magáncégeknél valószínűleg csak öt-hat százalék lett belőle. A törvény tehát előírhat egy számot, de az emberek attól még nem biztos, hogy tényleg kevesebbet dolgoznak.
+
+A: Nekünk is van saját történetünk. A Magyar Telekom 2022 nyarán vágott bele, végül háromszáz munkatárssal. 2024 februárjában lezárták. A cég azt mondta, nem minden terület tudott ugyanolyan hatékonyan dolgozni, és nehéz volt összehangolni azokat a csapatokat, ahol egyesek négy, mások öt napot dolgoztak.
+
+B: Mi választja el akkor a sikert a kudarctól? Itt jön szerintem a legérdekesebb adat az egészben. Portugáliában megnézték, melyik cég tért vissza az ötnapos hétre. Ahol a munka szervezésén legalább két dolgot megváltoztattak, ott száz cégből nyolc. Ahol legfeljebb egyet, ott harmincnyolc.
+
+A: És tudják, mi volt a leggyakoribb változtatás? Kevesebb és rövidebb értekezlet. Aztán olyan órák, amikor senki nem zavarja a másikat. Aztán azoknak a feladatoknak az elhagyása, amelyekről kiderült, hogy senkinek nem kellenek. Kevés cégről van szó, úgyhogy óvatosan kell bánni ezzel a számmal, de az irány világos.
+
+B: Vagyis a rövidebb hét nem a naptárban dől el. Aki csak kihúzza a pénteket, és minden mást ugyanúgy hagy, az öt nap munkáját próbálja négybe gyömöszölni. Aki viszont előbb rendet tesz a munkában, annak a péntek szinte magától szabadul fel.
+
+A: Mit javasol az elemzés? Nem azt, hogy holnaptól mindenkinek négy nap. Előbb legyen egy érthető jogi útmutató. Aztán egy önkéntes, állami támogatású kísérlet, amelyben olyan cégek is vannak, amelyek a régi rend szerint dolgoznak, hogy legyen mihez hasonlítani. Széles törvényi döntés csak ezután jöhet, a saját adatainkkal a kezünkben.
+
+B: Mert ma ez hiányzik. Nem a törvény, nem is feltétlenül az akarat, hanem a tudás arról, hogy nálunk működne-e. Addig pedig marad egy kérdés, amit bármelyik munkahelyen fel lehet tenni. Ha holnaptól egy nappal rövidebb volna a hét, mi az, amit senki nem hiányolna? És ha erre könnyű válaszolni, akkor miért csináljuk még mindig?
+
+A: A Vakzóna elemzését hallották. A cikket és a forrásokat a weboldalon találják.

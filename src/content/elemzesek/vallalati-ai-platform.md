@@ -13,6 +13,7 @@ szám: 14,86% | a munkájukhoz generatív MI-t használó magyarok aránya 2025-
 szám: 4 | vizsgált vállalati előfizetés
 szám: 21 | hivatalos forrás
 pdf: vallalati-ai-platform-v1.0.pdf | 94 oldal
+hang: vallalati-ai-platform-hang.mp3 | 6:03
 ---
 
 > **Az MI örökli a rosszul beállított jogosultságokat**
@@ -27,9 +28,9 @@ pdf: vallalati-ai-platform-v1.0.pdf | 94 oldal
 >
 > > „Nem az a kérdés, melyik gyártó felületét vesszük meg. Hanem az, hogy ki dönt arról, mi történik a cég adataival.”
 >
-> A platform legnagyobb ígérete, hogy a modell a felszín alatt cserélhető. A háttérben egy modellkapu dönti el, melyik kérdés melyik modellhez kerüljön, olyan ez, mint egy telefonközpont: a hívó egy számot tárcsáz, a központ a háttérben dönt. A modellek közötti automatikus választást (routingot) vizsgáló kutatás szerint egy erősebb és egy gyengébb modell közötti dinamikus választással „a válaszminőség feláldozása nélkül több mint kétszeresére” lehet csökkenteni a költségeket, egy adott esetben akár 3,66-szoros megtakarítást mértek.
+> A platform legnagyobb ígérete, hogy a modell a felszín alatt cserélhető. A háttérben egy modellkapu dönti el, melyik kérdés melyik modellhez kerüljön, olyan ez, mint egy telefonközpont: a hívó egy számot tárcsáz, a központ a háttérben kapcsol. A könnyű kérdést megválaszolja egy olcsóbb modell, a nehezet egy erősebb. Egy kutatás szerint így a költség a felénél is kevesebbre csökkenthető úgy, hogy a válaszok minősége nem romlik.
 >
-> A kutatók azonban maguk figyelmeztetnek: ezek nyilvános teszteken mért eredmények, a valós alkalmazások jelentősen eltérhetnek tőlük. **A megtakarítás tehát nem automatikus, folyamatos méréssel és hangolással jár.** Egy saját platform ráadásul nem egyszeri beruházás. Egy évtizede megjelent kutatás szerint egy gépi tanulási rendszernek csak kis része maga a modell, a körülvevő infrastruktúra „hatalmas és összetett”.
+> A kutatók azonban maguk figyelmeztetnek: ezek nyilvános teszteken mért eredmények, a valóság jelentősen eltérhet tőlük. **A megtakarítás tehát nem automatikus, folyamatos méréssel és hangolással jár.** Egy saját platform ráadásul nem egyszeri beruházás. Egy évtizedes, de ma is érvényes megfigyelés, hogy egy ilyen rendszernek csak kis része maga a modell, a java az, ami körülveszi, és azt valakinek üzemeltetnie kell.
 >
 > És itt jön vissza a nyitó jelenet. Mind a négy vizsgált gyártó azt állítja, hogy az MI-eszköz csak azt éri el, amihez a felhasználó egyébként is hozzáférne. Ez a jogosultság-öröklés jó elv. A Microsoft forrása azonban – egyedüliként a négy közül – az árnyoldalra is figyelmeztet: alapértelmezés szerint a SharePoint a legengedékenyebb megosztási beállítást állítja be, ami a „véletlen túlosztás” (oversharing) kockázatát hordozza.
 >
@@ -37,11 +38,11 @@ pdf: vallalati-ai-platform-v1.0.pdf | 94 oldal
 >
 > **A jogosultság-öröklés önmagában nem biztonsági garancia, csak annyit jelent, hogy az MI-eszköz nem ad több hozzáférést a meglévőnél.** Az elemzés ezért azt javasolja, hogy a bevezetés előtt a cég vizsgálja át a meglévő jogosultsági rendjét, függetlenül attól, hogy előfizetést vagy platformot választ.
 >
-> A határvonal a két út között egyre halványabb. A gyártók Enterprise csomagjai ma már konnektorokat, megosztható asszisztenseket és szervezeti szintű „skilleket” is adnak. A skill egy mappa, amelyben utasítás és esetleg szkriptek, sablonok vannak, és amely a cég „hogyan csináljuk nálunk” tudását rögzíti. **A különbség tehát nem fekete-fehér, hanem fokozatbeli, és gyorsan mozdul.**
+> A határvonal a két út között egyre halványabb. A gyártók vállalati csomagjai ma már összeköthetők a céges rendszerekkel, megosztható asszisztenseket adnak, és úgynevezett skilleket is. A skill egy mappa, amelyben le van írva, hogyan kell nálunk elvégezni egy feladatot, akár sablonokkal együtt. **A különbség tehát nem fekete-fehér, hanem fokozatbeli, és gyorsan mozdul.**
 >
-> Minél több platformszerű funkciót ad egy előfizetés, annál kisebb az indok egy teljesen saját platformra. Csakhogy mindez egyetlen gyártó rendszerében épül fel, és ha a cég később másik gyártóra váltana, a felépített asszisztenseket, a jogosultsági logikát és a naplózási integrációkat jellemzően újra kellene építeni.
+> Minél többet tud egy előfizetés, annál kisebb az indok egy teljesen saját platformra. Csakhogy mindez egyetlen gyártó rendszerében épül fel. Ha a cég később másikra váltana, a felépített asszisztenseket és beállításokat jellemzően újra kellene építeni.
 >
-> Van egy tévhit, amelyet az elemzés határozottan eloszlat. **Sem az előfizetés, sem a saját platform nem tesz önmagában „megfelelővé” egy céget.** A jogi és adatvédelmi felelősség mindig a cégé marad. Az uniós MI-rendelet 26. cikkének részletes kötelezettségei csak a nagy kockázatúnak minősülő rendszerek alkalmazóira vonatkoznak, egy általános irodai chat-asszisztens önmagában nem tartozik ide.
+> Van egy tévhit, amelyet az elemzés határozottan eloszlat. **Sem az előfizetés, sem a saját platform nem tesz önmagában szabályossá egy céget.** A jogi és adatvédelmi felelősség mindig a cégé marad. Az uniós MI-rendelet szigorúbb kötelezettségei egyébként csak a nagy kockázatúnak minősülő rendszerekre vonatkoznak, egy általános irodai csevegő önmagában nem tartozik ide.
 >
 > Azt is érdemes tudni, hogy „nem tanítanak az adatainkon” és „senki nem látja az adatainkat” két különböző állítás. A négy gyártó mindegyike azt állítja, hogy alapértelmezésben nem tanítja a modelljét a céges beszélgetéseken, de az admin jellemzően naplót, beszélgetéstörténetet láthat.
 >

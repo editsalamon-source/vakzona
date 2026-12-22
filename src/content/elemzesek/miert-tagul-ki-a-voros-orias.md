@@ -12,6 +12,7 @@ szám: 2602 K | a Nap felszíni hőmérséklete ekkor
 szám: 7,59 mrd év | múlva éri el a Nap ezt a csúcsot
 szám: 7 | hivatalos forrás
 pdf: miert-tagul-ki-a-voros-orias-v1.1.pdf | 36 oldal
+hang: miert-tagul-ki-a-voros-orias-hang.mp3 | 6:07
 ---
 
 > **Hogy kitágul, biztos. Hogy miért, arról ma is vita folyik**
@@ -34,7 +35,7 @@ pdf: miert-tagul-ki-a-voros-orias-v1.1.pdf | 36 oldal
 >
 > Ez a történet legérdekesebb része. A csillagászok régóta tükörelvnek nevezik azt a szabályt, hogy a mag összehúzódására a burok tágulással válaszol, mintha egymás tükörképei volnának. **A tükörelv azonban csak leírja a jelenséget, nem magyarázza meg.** Egy 2024-es tanulmány szerzői szerint a szakmában ma sincs egyetértés arról, mi teszi végső soron vörössé a csillagokat.
 >
-> Az elmúlt negyedszázadban három fontos magyarázat született. Sugimoto és Fujimoto 2000-es tanulmánya két tényezőt emelt ki. Az egyik az opacitás, vagyis hogy mennyire átlátszatlan az anyag a sugárzás számára, ahogy a sűrű köd is nehezebben engedi át a fényt, mint a tiszta levegő. A másik az átlagos molekulatömeg, azaz hogy átlagosan mennyire nehezek a részecskék, hiszen a héjégés a hidrogénnél nehezebb héliumot termel. Szerintük a héjégés megakadályozza, hogy a burok kövesse a magot, így a kettő ellentétes irányba mozdulhat.
+> Az elmúlt negyedszázadban három fontos magyarázat született. Sugimoto és Fujimoto 2000-ben két tényezőt emelt ki. Az egyik az, hogy mennyire átlátszatlan az anyag a sugárzás számára, ahogy a sűrű köd is nehezebben engedi át a fényt, mint a tiszta levegő. A másik az, hogy átlagosan mennyire nehezek a részecskék, hiszen a héjégés a könnyű hidrogénből nehezebb héliumot készít. Szerintük a héjégés megakadályozza, hogy a burok kövesse a magot, így a kettő ellentétes irányba mozdulhat.
 >
 > Stancliffe és szerzőtársai 2009-ben csillagmodell-számításokkal tesztelték ezt az elképzelést. Egy Nap tömegű csillagnál az összetételbeli különbség szükségesnek bizonyult, de nem elégségesnek: a csillagnak elég energiát is kell termelnie hozzá. Öt naptömegű modelljük viszont összetételbeli különbség nélkül is óriássá vált, bár energiára ott is szükség volt. **A szerzők ebből arra jutottak, hogy talán több út is vezet az óriás állapothoz.**
 >
@@ -46,7 +47,7 @@ pdf: miert-tagul-ki-a-voros-orias-v1.1.pdf | 36 oldal
 >
 > A vörös óriások nem elméleti képzelgések. Az Európai Űrügynökség Gaia űrtávcsövének mintegy 1,3 milliárd objektumra kiterjedő adataiból rajzolt hőmérséklet–fényesség diagramokon jól kirajzolódik a vörös óriás ág. A nagyobb tömegű csillagokból még szélsőségesebb szuperóriás lesz. Külső rétegeik akár a Jupiter pályájáig is kitágulhatnak, ahogy a Hubble-űrtávcső a Betelgeuze esetében megmutatta.
 >
-> És a Nap? A NASA szerint mintegy 5 milliárd év múlva válik vörös óriássá, a 2008-as modell pedig 7,59 milliárd évre teszi a tágulás csúcsát. A modell szerint a Föld a Nap tömegvesztése ellenére sem kerülheti el a sorsát, a túléléshez egy bolygónak legalább 1,15 csillagászati egységnyi mai pályasugárra volna szüksége. Ezután egy rövid, mintegy 130 millió éves héliumégési szakasz következik, a NASA szerint pedig a Nap mintegy 10 milliárd év múlva fehér törpévé válik.
+> És a Nap? A NASA szerint mintegy 5 milliárd év múlva válik vörös óriássá, a 2008-as modell pedig 7,59 milliárd évre teszi a tágulás csúcsát. A Föld a modell szerint nem kerülheti el a sorsát. Egy bolygónak legalább 15 százalékkal messzebb kellene keringenie a Naptól, mint nekünk, hogy túlélje. Ezután egy rövid, mintegy 130 millió éves szakasz következik, amelyben a Nap már héliumot éget, a NASA szerint pedig mintegy 10 milliárd év múlva fehér törpévé válik.
 >
 > **A Nap jövőjére vonatkozó számok nem függnek a tágulás okáról folyó vitától**, mert a modellek a jól ismert folyamatot számolják végig, nem a vitatott mechanizmust. Azt tehát tudjuk, mi lesz a Nappal. Azt, hogy a burka pontosan miért nő ekkorára, még keressük.
 
