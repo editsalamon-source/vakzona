@@ -8,6 +8,7 @@ import ScrollReset from "./components/ScrollReset";
 import ErrorBoundary from "./components/ErrorBoundary";
 import lazyPage from "./utils/lazyPage";
 import useSeo from "./utils/useSeo";
+import { useGreeting } from "./utils/nyito";
 import KATEGORIAK from "./data/kategoriak";
 import { AKADEMIA_KATEGORIAK } from "./data/akademiaNev";
 
@@ -42,8 +43,12 @@ function PageBoundary({ children }) {
 // a karácsonyi üdvözlet teljes képernyős, fejléc és lábléc nélkül
 function Chrome({ children }) {
   const { pathname } = useLocation();
-  return pathname.replace(/\/+$/, "") === "/karacsony" ? null : children;
+  const greeting = useGreeting();
+  return pathname.replace(/\/+$/, "") === "/karacsony" || (greeting && pathname === "/") ? null : children;
 }
+
+// az ünnepi időszakban a vakzona.com megnyitásakor az üdvözlet fogad, a logóval lehet továbblépni
+const Home = () => (useGreeting() ? <Christmas /> : <Landing />);
 
 const App = () => (
   <Router>
@@ -57,7 +62,7 @@ const App = () => (
       <PageBoundary>
         <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
           <Routes>
-            <Route path="/" element={<Landing />} />
+            <Route path="/" element={<Home />} />
             <Route path="/elemzesek" element={<Analyses />} />
             <Route path="/elemzesek/:slug" element={<Analysis />} />
             {KATEGORIAK.map((k) => (

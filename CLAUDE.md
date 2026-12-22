@@ -127,6 +127,7 @@ Főoldal (`/`, `src/pages/Landing.jsx`, 2026-10-28-tól két pillérre szervezve
 
 ## Karácsonyi üdvözlet (2026-12-22)
 - `/karacsony` (`src/pages/Christmas.jsx`, `src/css/Christmas.module.css`): Salamon Edit és a Vakzóna nevében, teljes képernyős 3D-s jelenet (three.js, csak itt töltődik be), menü és lábléc nélkül (`Chrome` az `App.jsx`-ben). Menet: a hóban világító narancs fénypont megérintve felrepül a fa csúcsára, a nyitott körrel együtt a Vakzóna-logót adja ki, kigyulladnak a fények, az ajándékot kinyitva jön a „Békés karácsonyt!” és alatta a tíz váltakozó jókívánság (`src/data/karacsony.js`, a felhasználó szövegei).
+- Nyitóoldal (2026-12-22, a felhasználó kérésére): 2026-12-22 és 2027-01-06 között a `vakzona.com` minden friss megnyitásakor ez fogad, a logóra (vagy a „Tovább az oldalra” feliratra) kattintva jön a rendes főoldal, ugyanazon a `/` címen. Időszak és kapcsoló: `src/utils/nyito.js`. Más oldalra érkezőnek és az oldalon belüli főoldal-linkeknél nem jelenik meg.
 - Jelenet: `src/karacsony/jelenet.js`, a kódból rajzolt anyagminták: `texturak.js` (külső kép és modell nincs). Lassú gépen magától csökkenti a felbontást, WebGL nélkül csak a szöveg látszik. Helyi próba: `/karacsony?jelenet=fa|ajandek|uzenet`.
 - Megosztási kép: `public/karacsony/megosztas.jpg` (1200 × 630), a `seo.js` `image` mezőjéből a `scripts/prerender.mjs` írja be (más oldalnál is használható). A menüben és a sitemapben nincs, linken küldhető.
 

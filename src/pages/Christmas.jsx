@@ -1,14 +1,13 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import Arrow from "../components/Arrow";
 import Logo from "../components/Logo";
+import { enterSite } from "../utils/nyito";
 import JOKIVANSAGOK from "../data/karacsony";
 import CSS from "../css/Christmas.module.css";
 
-const LINK = "https://vakzona.com/karacsony";
 // csak a fejlesztői szerveren: /karacsony?jelenet=kezdes|fa|ajandek|uzenet
 const TEST = import.meta.env.DEV ? new URLSearchParams(window.location.search).get("jelenet") : null;
-// telefonon a rendszer megosztóablaka nyílik, gépen a link kerül a vágólapra
-const canShare = () => Boolean(navigator.share) && window.matchMedia("(pointer: coarse)").matches;
 const TEST_STEP = { fa: "fenyek", ajandek: "ajandek", uzenet: "uzenet" };
 
 // A mondat betűnként, hogy a fény végigfuthasson rajta (a szavak egyben maradnak a sortöréshez).
@@ -72,7 +71,6 @@ function Christmas() {
   const step = useRef("tolt");
   const heading = useRef(null);
   const [state, setState] = useState("tolt");
-  const [copied, setCopied] = useState(false);
 
   const go = (s) => { step.current = s; setState(s); };
 
@@ -119,26 +117,14 @@ function Christmas() {
     }
   };
 
-  const share = async () => {
-    const data = { title: "Karácsonyi üdvözlet – Vakzóna", text: "Békés karácsonyt kíván Salamon Edit és a Vakzóna", url: LINK };
-    try {
-      if (canShare()) { await navigator.share(data); return; }
-      await navigator.clipboard.writeText(LINK);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2400);
-    } catch {
-      // a látogató bezárta a megosztóablakot, vagy a vágólap nem elérhető
-    }
-  };
-
   const active = state === "kezdes" || state === "ajandek";
   return (
     <section className={CSS.stage} data-step={state} aria-label="Karácsonyi üdvözlet">
       <canvas ref={canvas} className={CSS.canvas} aria-hidden="true" />
       <div className={CSS.shade} aria-hidden="true" />
 
-      <Link to="/" className={CSS.brand} aria-label="Vakzóna, főoldal">
-        <Logo size={24} /> Vakzóna
+      <Link to="/" className={CSS.brand} onClick={enterSite} aria-label="Vakzóna, tovább az oldalra">
+        <Logo size={24} /> Vakzóna <span className={CSS.enter}>Tovább az oldalra <Arrow /></span>
       </Link>
 
       {state === "tolt" && <div className={CSS.loading} role="status"><Logo size={44} /><span>Esik a hó…</span></div>}
@@ -166,14 +152,13 @@ function Christmas() {
           <p className={CSS.from}>
             <span>Szeretettel</span>
             <strong>Salamon Edit</strong>
-            <span className={CSS.sign}><Logo size={20} /> Vakzóna</span>
+            <Link to="/" className={CSS.sign} onClick={enterSite}><Logo size={20} /> Vakzóna</Link>
           </p>
-          <div className={CSS.actions}>
-            <button type="button" className={CSS.primary} onClick={share}>{copied ? "Link a vágólapon" : canShare() ? "Továbbküldöm" : "Link másolása"}</button>
-            {scene.current && (
+          {scene.current && (
+            <div className={CSS.actions}>
               <button type="button" onClick={() => { scene.current.reset(); go("kezdes"); }}>Újranézem</button>
-            )}
-          </div>
+            </div>
+          )}
         </div>
       )}
     </section>
