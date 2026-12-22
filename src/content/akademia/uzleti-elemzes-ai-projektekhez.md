@@ -2,7 +2,7 @@
 cím: MT04 – Üzleti elemzés AI-projektekhez
 alcím: Követelmények egy olyan rendszerhez, amelyik néha téved: AI-alkalmasság, mérőszám-lánc, adatkövetelmények, emberi felügyelet, átvételi küszöbök és eval
 dátum: 2026-12-09
-kategória: Üzlet
+kategória: MI
 címkék: Üzleti elemzés, Módszertan, Vállalati bevezetés
 borító: kuszob
 bemutató: https://vimeo.com/1254021296
