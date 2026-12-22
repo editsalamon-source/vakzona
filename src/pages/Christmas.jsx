@@ -62,6 +62,9 @@ function Wishes() {
   );
 }
 
+// „a Vakzóna szerkesztője”, a név előtt a logóval
+const Role = () => <span className={CSS.role}>a <Logo size="1.05em" /> Vakzóna szerkesztője</span>;
+
 // Karácsonyi üdvözlet: a hóban világító fénypont felrepül a fa csúcsára (a logó közepe), kigyulladnak
 // a fények, majd az ajándékból előkerül a jókívánság. Lépések: tolt, kezdes, fenyek, ajandek, nyilik, uzenet.
 function Christmas() {
@@ -132,7 +135,7 @@ function Christmas() {
       {state === "kezdes" && (
         <div className={CSS.intro}>
           <h1>Salamon Edit</h1>
-          <p><strong>a Vakzóna szerkesztője</strong> karácsonyi meglepetést készített Önnek</p>
+          <p><strong><Role /></strong> karácsonyi meglepetést készített Önnek</p>
         </div>
       )}
 
@@ -152,7 +155,7 @@ function Christmas() {
           <p className={CSS.from}>
             <span>Szeretettel</span>
             <strong>Salamon Edit</strong>
-            <Link to="/" className={CSS.sign} onClick={enterSite}><Logo size={20} /> a Vakzóna szerkesztője</Link>
+            <Link to="/" className={CSS.sign} onClick={enterSite}><Role /></Link>
           </p>
           {scene.current && (
             <div className={CSS.actions}>

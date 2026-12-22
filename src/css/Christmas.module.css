@@ -86,6 +86,9 @@
 
 .intro strong { display: block; margin-bottom: 4px; font-size: 1.22em; font-weight: 600; letter-spacing: -0.025em; }
 
+.role { white-space: nowrap; }
+.role svg { margin: 0 .08em 0 .1em; vertical-align: -.17em; }
+
 /* az érinthető pont a jelenet tárgyát követi */
 .target { position: absolute; left: 0; top: 0; }
 .target button {

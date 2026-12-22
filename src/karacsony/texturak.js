@@ -156,8 +156,13 @@ export function giftTag() {
   g.fillStyle = "#0f172a"; g.letterSpacing = "-5px";
   g.font = "700 122px Inter, system-ui, sans-serif"; g.fillText("Salamon Edit", W / 2, 282);
   g.letterSpacing = "-2px"; g.font = "600 66px Inter, system-ui, sans-serif";
-  const role = "a Vakzóna szerkesztője", half = g.measureText(role).width / 2;
-  g.fillText(role, W / 2 + 46, 436);
-  drawLogo(g, W / 2 - half - 14, 414, 74, "#0f172a", "#ea580c");
+  // „a ◉ Vakzóna szerkesztője”: a logó a név előtt
+  const before = "a", after = "Vakzóna szerkesztője", gap = 16, mark = 68;
+  const wa = g.measureText(before).width, wb = g.measureText(after).width;
+  const x = (W - wa - wb - mark - gap * 2) / 2;
+  g.textAlign = "left";
+  g.fillText(before, x, 436);
+  drawLogo(g, x + wa + gap + mark / 2, 413, mark, "#0f172a", "#ea580c");
+  g.fillText(after, x + wa + mark + gap * 2, 436);
   return texture(c);
 }
