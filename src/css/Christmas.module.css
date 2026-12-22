@@ -85,9 +85,10 @@
 .intro p { margin: 18px 0 0; font-size: clamp(1.1rem, 2vw, 1.5rem); line-height: 1.35; }
 
 .intro h1 { white-space: nowrap; }
-.intro h1 svg { margin: 0 .02em 0 .04em; vertical-align: -.07em; }
+/* a logó és a név aránya, magassága, mint az oldal fejlécében (22 px-es logó az 1.05rem-es névhez) */
+.intro h1 svg { margin: -.2em .1em -.2em .08em; vertical-align: -.05em; }
 .role { white-space: nowrap; }
-.role svg { margin: 0 .08em 0 .1em; vertical-align: -.17em; }
+.role svg { margin: -.2em .1em -.2em .08em; vertical-align: -.05em; }
 
 /* az érinthető pont a jelenet tárgyát követi */
 .target { position: absolute; left: 0; top: 0; }

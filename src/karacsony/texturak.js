@@ -154,9 +154,9 @@ export function giftTag() {
   g.textAlign = "center"; g.fillStyle = "#64748b";
   g.font = "500 50px Inter, system-ui, sans-serif"; g.fillText("Feladó", W / 2, 138);
   g.fillStyle = "#0f172a"; g.letterSpacing = "-7px"; g.textAlign = "left";
-  g.font = "700 168px Inter, system-ui, sans-serif";
-  const name = "Vakzóna", mark = 150, gap = 30, x = (W - mark - gap - g.measureText(name).width) / 2;
-  drawLogo(g, x + mark / 2, 322, mark, "#0f172a", "#ea580c");
-  g.fillText(name, x + mark + gap, 382);
+  g.font = "700 156px Inter, system-ui, sans-serif";
+  const name = "Vakzóna", mark = 192, gap = 42, x = (W - mark - gap - g.measureText(name).width) / 2;
+  drawLogo(g, x + mark / 2, 321, mark, "#0f172a", "#ea580c");
+  g.fillText(name, x + mark + gap, 378);
   return texture(c);
 }
