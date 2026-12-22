@@ -46,7 +46,7 @@ const seo = {
   },
   "/karacsony": {
     title: "Karácsonyi üdvözlet – Vakzóna",
-    description: "Salamon Edit karácsonyi meglepetést készített Önnek. Érintse meg a fényt, és nyissa ki az ajándékot.",
+    description: "Salamon Edit, a Vakzóna szerkesztője karácsonyi meglepetést készített Önnek. Érintse meg a fényt, és nyissa ki az ajándékot.",
     image: "/karacsony/megosztas.jpg", // 1200 × 630, a linket megosztva ez látszik
   },
   "/rolunk": {

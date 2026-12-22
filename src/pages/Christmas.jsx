@@ -132,7 +132,7 @@ function Christmas() {
       {state === "kezdes" && (
         <div className={CSS.intro}>
           <h1>Salamon Edit</h1>
-          <p>karácsonyi meglepetést készített Önnek</p>
+          <p><strong>a Vakzóna szerkesztője</strong> karácsonyi meglepetést készített Önnek</p>
         </div>
       )}
 
@@ -152,7 +152,7 @@ function Christmas() {
           <p className={CSS.from}>
             <span>Szeretettel</span>
             <strong>Salamon Edit</strong>
-            <Link to="/" className={CSS.sign} onClick={enterSite}><Logo size={20} /> Vakzóna</Link>
+            <Link to="/" className={CSS.sign} onClick={enterSite}><Logo size={20} /> a Vakzóna szerkesztője</Link>
           </p>
           {scene.current && (
             <div className={CSS.actions}>

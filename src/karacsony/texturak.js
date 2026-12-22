@@ -155,8 +155,9 @@ export function giftTag() {
   g.font = "500 50px Inter, system-ui, sans-serif"; g.fillText("Feladó", W / 2, 138);
   g.fillStyle = "#0f172a"; g.letterSpacing = "-5px";
   g.font = "700 122px Inter, system-ui, sans-serif"; g.fillText("Salamon Edit", W / 2, 282);
-  g.letterSpacing = "-2px"; g.font = "600 70px Inter, system-ui, sans-serif";
-  g.fillText("Vakzóna", W / 2 + 46, 436);
-  drawLogo(g, W / 2 - 138, 412, 78, "#0f172a", "#ea580c");
+  g.letterSpacing = "-2px"; g.font = "600 66px Inter, system-ui, sans-serif";
+  const role = "a Vakzóna szerkesztője", half = g.measureText(role).width / 2;
+  g.fillText(role, W / 2 + 46, 436);
+  drawLogo(g, W / 2 - half - 14, 414, 74, "#0f172a", "#ea580c");
   return texture(c);
 }
