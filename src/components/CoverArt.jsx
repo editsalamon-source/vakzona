@@ -1391,7 +1391,37 @@ function Hatodik() {
   );
 }
 
+// A gép mint barát (MI-társak és fiatalok): ülő fiatal és egy telefon beszélget, a gép buboréka narancs,
+// mögöttük az emberi barát üres, szaggatott helye.
+function Gepbarat() {
+  return (
+    <>
+      <line x1="24" y1="256" x2="376" y2="256" strokeWidth="1.6" />
+      <g strokeDasharray="4 5" opacity="0.55">
+        <circle cx="200" cy="152" r="17" strokeWidth="1.4" />
+        <path d="M170 256 v-46 a30 30 0 0 1 60 0 v46" strokeWidth="1.4" />
+      </g>
+      <circle cx="96" cy="140" r="20" fill="currentColor" fillOpacity="0.05" strokeWidth="1.8" />
+      <path d="M60 256 v-50 a36 36 0 0 1 72 0 v50" fill="currentColor" fillOpacity="0.05" strokeWidth="1.8" />
+      <rect x="268" y="120" width="76" height="136" rx="12" fill="currentColor" fillOpacity="0.04" strokeWidth="1.8" />
+      <line x1="296" y1="132" x2="316" y2="132" strokeWidth="1.5" />
+      <circle cx="292" cy="178" r="4.5" fill="currentColor" stroke="none" />
+      <circle cx="320" cy="178" r="4.5" fill="currentColor" stroke="none" />
+      <path d="M290 198 a18 14 0 0 0 32 0" strokeWidth="1.8" />
+      <circle cx="306" cy="240" r="5" strokeWidth="1.3" opacity="0.6" />
+      <path d="M72 52 h84 a10 10 0 0 1 10 10 v26 a10 10 0 0 1 -10 10 h-46 l-12 14 v-14 h-26 a10 10 0 0 1 -10 -10 v-26 a10 10 0 0 1 10 -10 z"
+        strokeWidth="1.5" />
+      <line x1="80" y1="68" x2="148" y2="68" strokeWidth="1.3" opacity="0.6" />
+      <line x1="80" y1="82" x2="126" y2="82" strokeWidth="1.3" opacity="0.6" />
+      <path d="M224 34 h108 a10 10 0 0 1 10 10 v36 a10 10 0 0 1 -10 10 h-18 v14 l-14 -14 h-76 a10 10 0 0 1 -10 -10 v-36 a10 10 0 0 1 10 -10 z"
+        fill={A} fillOpacity="0.14" stroke={A} strokeWidth="1.8" />
+      <path d="M278 78 c-20 -13 -19 -28 -9 -29 c5 0 8 4 9 7 c1 -3 4 -7 9 -7 c10 1 11 16 -9 29 z" fill={A} stroke="none" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  gepbarat: Gepbarat,
   hatodik: Hatodik,
   tanusitvany: Tanusitvany,
   tulora: Tulora,

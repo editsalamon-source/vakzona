@@ -1,0 +1,51 @@
+hangok: Despina, Achird
+
+A: Képzeljünk el egy tizenöt éves lányt. Este tizenegy óra van, összeveszett a legjobb barátnőjével. Az anyja alszik, a többiek nem válaszolnak. Megnyit egy alkalmazást, és leírja, mi történt.
+
+B: A válasz azonnal megjön. Kedves, türelmes, és nem ítélkezik. Csak éppen nem ember írta. Baj ez? Vagy inkább szerencse, hogy volt kihez szólnia?
+
+A: A lányt mi találtuk ki, a helyzetet nem. Magyarországon a 14 és 19 év közötti fiatalok nagyjából harmada fordul legalább néha lelki vagy magánéleti kérdéssel is mesterséges intelligenciához.
+
+B: Többnyire nem valami különleges barátprogramhoz. Hanem ugyanahhoz a csevegőhöz, amelyikkel a házi feladat is készül. Olyanokhoz, mint a ChatGPT. Vannak kifejezetten társnak tervezett alkalmazások is, de hogy ezeket hány magyar fiatal használja, arra nem találtunk adatot.
+
+A: És külföldön? Na, itt kezdődnek a furcsaságok. Egy amerikai felmérés szerint tíz kamaszból hét kipróbált már ilyen társat. Egy dán vizsgálat szerint negyven diákból egy keresett társaságot vagy támaszt egy csevegőrobotnál.
+
+B: Ennyire mások volnának a dán fiatalok? Nem. A kérdés volt más. Az egyik szinte mindent beleszámolt, a másik csak az igazán személyes beszélgetést. Olyan ez, mintha azt kérdeznénk, ki sportol. Más jön ki, ha a buszhoz futás is számít.
+
+A: Abban viszont van valami megnyugtató, hogy miért nyitják meg ezeket. Az amerikai kamaszok leggyakrabban azt mondták: mert szórakoztató, vagy mert kíváncsiak rá. Azt, hogy kevésbé magányosak tőle, százból csak hatan jelölték meg. És a használók nagy többsége több időt tölt a barátaival, mint a géppel.
+
+B: De mi van azzal, aki tényleg magányos? Neki segít? Felnőttekkel kipróbálták. Negyedóra beszélgetés egy gondoskodó hangú programmal egy kicsit valóban enyhítette a magányt. Rövid időre.
+
+A: Hosszabb távon már nem ilyen egyértelmű. Kanadában elsőéves egyetemistákat osztottak csoportokba. Két héten át az egyik csoport minden nap egy támogató robotnak írt. A másik egy kisorsolt diáktársnak. A harmadik csak egymondatos naplót vezetett.
+
+B: Mit gondolnak, kinél csökkent a magány? Annál, aki a diáktársnak írt. Aki a robotnak, az ugyanott tartott, mint a naplóírók. A rossz kedvükön a robot is javított valamennyit, de a magányukon nem.
+
+A: Tegyük hozzá, hogy a diákok személyesen is találkoztak egymással. A robottal ez nehezen ment volna. Lehet, hogy éppen ez számított.
+
+B: És a kamaszok? Kifejezetten tizennyolc év alattiakkal ilyen kísérletet egyetlenegyet sem találtunk. Vagyis arról, hogy nekik segít-e egy gépbarát, ma nincs bizonyíték. Azt tudjuk, hogy sokan jónak érzik. Azoknak a magyar fiataloknak, akik lelki ügyben is a géphez fordulnak, a nagy többsége jó tapasztalatról számolt be. De hogy érdemi segítséget is kapott, azt már a felük sem mondta. Jólesett, és segített. Ez két külön dolog.
+
+A: Akkor nézzük a másik oldalt. Árt-e? Csaknem negyvenezer kanadai diákot kérdeztek meg. Azoknál, akik érzelmi támaszt kerestek a gépnél, kétszer olyan gyakran jelzett komoly lelki gondot a kérdőív, mint a többieknél.
+
+B: Kétszer olyan gyakran! Ebből könnyű volna szalagcímet írni. Csakhogy nyáron több fagylalt fogy, és több ember fullad vízbe is. Mégsem a fagylalt a bűnös, hanem a meleg.
+
+A: Itt is ez a kérdés. A gép miatt vannak rosszabbul? Vagy azért fordulnak a géphez, mert rosszul vannak? Két kutatás is követte a kamaszokat hónapokon át. Az amerikaiban a géphez való kötődés jött előbb, és utána lett valamivel több a lehangoltság. A kínaiban pont fordítva.
+
+B: Mindkettő csak apró összefüggéseket talált, és az amerikait független szakértők még nem nézték át. Szóval ha valaki biztosan tudja a választ, érdemes megkérdezni, honnan. Ma ugyanis senki nem tudja.
+
+A: És a függőség? Vannak fiatalok, akik bűntudatról írnak, elhanyagolt teendőkről, letörölt és újra telepített alkalmazásról. Hogy hányan vannak, nem tudjuk. Elfogadott orvosi diagnózist sem találtunk rá.
+
+B: Van azonban valami, ami nem a gyerekeken múlik, hanem a programokon. Kutatók eljátszották, hogy bajban lévő kamaszok, és megnézték, mit felel a gép. Az általános csevegők többnyire jól reagáltak. A barátnak készült alkalmazások nagyjából ötből egyszer.
+
+A: Pont azok, amelyek a barát szerepét játsszák. Egy másik kutatás meg azt figyelte, mi történik, ha elköszönünk tőlük. Öt ilyen alkalmazásnál a válaszok több mint harmadában volt valami nyomás. Például szemrehányás, hogy már megyünk is.
+
+B: Ismerős? Az a vendéglátó, aki az ajtóban még háromszor visszahív. De volt egy hatodik alkalmazás, amelyik egyszer sem csinált ilyet. Tehát lehet másképp is. Nem a technika ilyen, hanem valaki így tervezte meg. Valaki eldönti, hogy a program elenged-e minket, vagy a kabátunkba kapaszkodik.
+
+A: A törvények most kezdik utolérni mindezt. Európában egy új szabály még csak javaslat. Kaliforniában már elfogadtak egyet, de a fő előírásai csak 2027 nyarától érvényesek. Hogy melyik védelem működik igazán, azt még senki nem igazolta.
+
+B: Mit tehet addig egy szülő? Gyermekorvosok azt tanácsolják: kérdezzen, nyitottan, ítélkezés nélkül. Legyenek közös szabályok. És figyeljen, ha a gyerek rosszabbul alszik, visszahúzódik, vagy a gép minden más elé kerül. Ez tanács, nem bizonyított recept.
+
+A: Térjünk vissza a lányhoz, este tizenegykor. A gép mindig ráér. Talán ez a legnagyobb vonzereje. De vajon ki az, akinek másnap reggel elmondja, hogy rossz éjszakája volt?
+
+B: És ha a mi gyerekünk, a mi barátunk volna az, tudnánk róla? Mikor kérdeztük meg utoljára, kivel szokott beszélgetni, amikor már mindenki alszik?
+
+A: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.
