@@ -1,0 +1,53 @@
+hangok: Leda, Charon
+
+A: Képzeljünk el egy könyvelőt. Este a telefonján egy mesterséges intelligenciával tervezi meg a nyaralást. Tíz perc, és kész a program. Másnap reggel bemegy a munkahelyére, és egy halom számlát kézzel gépel át egyik programból a másikba.
+
+B: Ugyanaz az ember, ugyanazon a héten. Este a jövőben él, délelőtt meg húsz évvel ezelőtt. Hogy lehet ez? Miért megy valami otthon magától, és miért akad el a cég kapujában?
+
+A: Kezdjük egy számmal. 2026-ban a legalább tízfős magyar cégek közül nagyjából minden hatodik használt mesterséges intelligenciát. Az Unióban majdnem minden harmadik. Egy évvel korábban nálunk még csak minden tizedik volt. A mérés módja közben változott, de az biztos, hogy nő. Csak éppen a többieknél is, úgyhogy a távolság nem lett kisebb.
+
+B: Pedig az emberek nem idegenkednek tőle. A magyarok csaknem harminc százaléka már 2025-ben is használt olyan programot, amely szöveget ír vagy képet készít. Ez alig marad el az uniós átlagtól. Vagyis nem mi vagyunk lemaradva. A munkahelyeink.
+
+A: De melyik munkahelyek? Mert a minden hatodik csak egy átlag. A nagyvállalatoknak már több mint a fele használja. A tíz és ötven fő közötti cégeknél csak minden hetedik. Egy szoftvercégnél ez már hétköznapi eszköz, az építőiparban viszont tizenkét cégből talán egynél találkozunk vele.
+
+B: És mi tartja vissza a többit? Tippeljenek! Én a pénzre tippeltem volna. Biztosan drága.
+
+A: Pedig nem ez az első. A statisztikai hivatal olyan cégeket kérdezett, amelyek már tervezték a bevezetést, aztán mégsem vágtak bele. A magas költség csak a negyedik helyre került. Az első ok az volt, hogy nincs, aki értsen hozzá. Három cégből kettő ezt mondta.
+
+B: Utána jött a félelem. Mi lesz az adatainkkal? És mit szól hozzá a jog? Ez nagyon emberi. Ha valaki egy sötét szoba előtt áll, nem a belépőjegy árán gondolkodik. Hanem azon, hogy mi van odabent.
+
+A: Van azonban egy másik csoport is. Ők be sem néznek a szobába. Azok közül, akik nem használnak szövegíró vagy képkészítő programot, minden második cég azt mondja: nekünk erre nincs szükségünk.
+
+B: Könnyű volna azt mondani, hogy ők a maradiak. Csakhogy nézzük meg azokat, akik már használják. Hányan látják közülük, hogy tényleg megérte? Száz magyar cégből tizennégy.
+
+A: Tizennégy! A többség azt mondja, majd két éven belül. Tegyük hozzá, hogy ez egy kisebb felmérés, kevesebb mint kétszáz használó céggel. És az uniós átlag sem sokkal jobb, ott huszonegy.
+
+B: Akkor ez az egész csak felfújt lufi? Nem feltétlenül. Nézzük meg, hol akad el. Nemzetközi nagyvállalatoknál megkérdezték, miért bukott meg egy-egy próbaprojekt. Azt várnánk, hogy azért, mert a gép butaságokat beszélt.
+
+A: Ez csak a hatodik volt a listán. Az első ok az, hogy nem sikerült összekötni a cég többi rendszerével. Képzeljük el, hogy felveszünk egy ragyogó új kollégát. Csak éppen nem kap belépőkártyát, íróasztalt, és egyetlen iratot sem láthat. Mit fog csinálni egész nap?
+
+B: Üldögél. És három hónap múlva valaki megállapítja, hogy nem vált be. Itthon ez különösen ismerős lehet. Egy felmérés szerint csak minden ötödik cég mondja, hogy az üzleti programjai teljesen beépültek a működésébe.
+
+A: Közben történik valami, amiről kevesebbet beszélünk. Sokan akkor is használják a munkájukhoz, ha a cég hivatalosan nem vezette be. Gondoljunk bele, mi minden kerülhet így egy idegen programba. Egy levél, egy szerződés, egy táblázat.
+
+B: És tudják, hogy szabad-e? Négy magyar cégből háromnál nincs leírva semmilyen szabály. Pedig egy uniós rendelet 2025 óta elvárja, hogy a cég gondoskodjon arról, hogy a munkatársai értsék, mit használnak.
+
+A: Ez nem jelent kötelező tanfolyamot vagy bizonyítványt. Inkább azt, hogy valaki leül, végiggondolja, és leírja. Mit szabad beletenni, mit nem, és ki nézi át, ami kijön belőle.
+
+B: Jó, tegyük fel, hogy valaki belevágna. Hol kezdje? Az elemzés azt mondja, az unalmasnál. Ott, ahol ugyanazt a mozdulatot ismételjük naponta ötvenszer. Iratok feldolgozása. Megkeresni, hol van az a tavalyi szabályzat.
+
+A: Vagyis nem a robotkollégával, aki mindent elintéz helyettünk. Az még nagyon új, és a felügyelete is le van maradva. Hanem először egy rövid felméréssel, aztán egyetlen feladattal, amelynek az eredményét meg is lehet mérni. Ez az elemzés saját javaslata, nem törvényszerűség.
+
+B: Ugyanez a jó hír annak is, aki ilyen szolgáltatást kínálna. A cégeknek elsősorban nem még egy okos program kell. Hanem valaki, aki segít rendet tenni, szabályt írni, és bekötni azt az egyet, ami tényleg számít.
+
+A: Kilenc ilyen szolgáltatást hasonlított össze az elemzés. Az élre az került, amelyik a szabályokban és a munkatársak felkészítésében segít. Mögötte az iratfeldolgozás és a munkakörre szabott képzés. A különbségek kicsik, úgyhogy ez inkább iránytű, nem menetrend.
+
+B: Az általános, beszélgetős segéd be sem került az első körbe, mert azt a nagy gyártók már tömegével árulják. Az alapozó tanfolyam sem, mert olyat ingyen is találunk. Jó ezt tudni, mielőtt valaki fizetne érte.
+
+A: Egy dolgot viszont őszintén ki kell mondani. Hogy a magyar cégek mennyit fizetnének ezért, arra nincs megbízható nyilvános adat. Tudjuk, hol fáj. Azt nem, mennyit ér nekik a gyógyszer.
+
+B: Térjünk vissza a könyvelőhöz. Neki este senki nem írt stratégiát. Volt egy feladata, kipróbált rá valamit, és látta, hogy segít. Talán a cégeknek is valami ilyesmi hiányzik. Nem a legújabb eszköz, hanem egy jól kiválasztott, bosszantó feladat.
+
+A: Gondoljuk végig a saját munkahelyünkön. Melyik az a munka, amit holnap szívesen odaadnánk egy gépnek? És ha megvan, jön a nehezebb kérdés: meg mernénk-e mutatni neki hozzá az irataink közül mindet?
+
+B: A Vakzóna elemzését hallották. A cikket, a forrásokat és a teljes tanulmányt a weboldalon találják.

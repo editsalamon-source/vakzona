@@ -1356,7 +1356,43 @@ function Tanusitvany() {
   );
 }
 
+// MI a magyar cégeknél: hat cégépület sorban, ötben sötétek az ablakok, a hatodikban (minden hatodik cég)
+// narancs fény ég, és jel fut ki belőle.
+function Hatodik() {
+  const houses = [
+    { x: 30, h: 92 }, { x: 88, h: 138 }, { x: 146, h: 74 }, { x: 204, h: 120 }, { x: 262, h: 98 }, { x: 320, h: 150 },
+  ];
+  const base = 250;
+  return (
+    <>
+      <line x1="16" y1={base} x2="384" y2={base} strokeWidth="1.6" />
+      {houses.map(({ x, h }, i) => {
+        const on = i === 5;
+        const top = base - h;
+        const rows = Math.floor((h - 34) / 22);
+        return (
+          <g key={x}>
+            <rect x={x} y={top} width="46" height={h} rx="4" fill="currentColor" fillOpacity={on ? 0.08 : 0.03} strokeWidth={on ? 2 : 1.5} />
+            {Array.from({ length: rows }, (_, r) => [0, 1].map((c) => (
+              <rect key={`${r}-${c}`} x={x + 9 + c * 17} y={top + 12 + r * 22} width="11" height="12" rx="2"
+                fill={on ? A : "currentColor"} fillOpacity={on ? 0.9 : 0.05} stroke={on ? A : "currentColor"}
+                strokeWidth="1" strokeOpacity={on ? 1 : 0.55} />
+            )))}
+            <path d={`M${x + 17} ${base} v-13 h12 v13`} strokeWidth="1.3" opacity="0.7" />
+          </g>
+        );
+      })}
+      <line x1="343" y1="100" x2="343" y2="74" strokeWidth="1.6" />
+      <circle cx="343" cy="70" r="6" fill={A} stroke="none" />
+      <path d="M327 62 A18 18 0 0 1 359 62" stroke={A} strokeWidth="1.8" />
+      <path d="M317 54 A30 30 0 0 1 369 54" stroke={A} strokeWidth="1.5" opacity="0.6" />
+      <path d="M307 46 A42 42 0 0 1 379 46" stroke={A} strokeWidth="1.2" opacity="0.35" />
+    </>
+  );
+}
+
 const MOTIFS = {
+  hatodik: Hatodik,
   tanusitvany: Tanusitvany,
   tulora: Tulora,
   ujjlenyomat: Ujjlenyomat,
