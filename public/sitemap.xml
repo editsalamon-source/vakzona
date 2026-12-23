@@ -285,6 +285,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vakzona.com/elemzesek/mi-a-magyar-cegeknel</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vakzona.com/elemzesek/mi-adatvedelmi-garanciak</loc>
     <lastmod>2026-10-31</lastmod>
     <changefreq>yearly</changefreq>
@@ -299,6 +305,12 @@
   <url>
     <loc>https://vakzona.com/elemzesek/mi-es-a-palyakezdok</loc>
     <lastmod>2026-10-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vakzona.com/elemzesek/mi-tarsak-es-fiatalok</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>

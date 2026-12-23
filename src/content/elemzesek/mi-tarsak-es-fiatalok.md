@@ -54,7 +54,7 @@ hang: mi-tarsak-es-fiatalok-hang.mp3 | 5:57
 
 ## Forrásanyagok
 
-A teljes elemzés 56 nyilvános forrásra hivatkozik, a teljes lista a letölthető PDF-ben szerepel. Az alábbi válogatás a legfontosabbakat sorolja fel, a forrásokat 2026. december 23-án értük el. A források feldolgozását és a szöveget mesterséges intelligencia készítette. A hivatkozott idézeteket géppel vetettük össze az eredeti szövegekkel, a megállapításokat ember még nem ellenőrizte tételesen.
+A teljes elemzés 56 nyilvános forrásra hivatkozik, a teljes lista a letölthető PDF-ben szerepel. Az alábbi válogatás a legfontosabbakat sorolja fel, a forrásokat 2026. december 23-án értük el. Az elemzés mesterséges intelligencia segítségével készült.
 
 ### Hazai források
 

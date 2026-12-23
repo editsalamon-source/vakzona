@@ -5,6 +5,73 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
+    <!-- Önjavítás élesítés közben: a Cloudflare Pages a még (vagy már) nem létező /assets/… fájlra 200-as HTML-t ad,
+         amelyet a böngésző órákra megjegyez, ettől a lap üres marad. Ha a fő programfájl vagy a stíluslap nem töltődik
+         be, a gyorsítótárat megkerülve újrakérjük, és ha már jó, újratöltjük az oldalt (két percen belül legfeljebb
+         háromszor). A később betöltött oldalakat a src/utils/lazyPage.js védi. -->
+    <script>
+      (function () {
+        var KEY = "vz_indulas", MAX = 3, WINDOW = 120000, busy = false;
+        function empty() {
+          var root = document.getElementById("root");
+          return !root || !root.childElementCount;
+        }
+        function giveUp() {
+          var root = document.getElementById("root");
+          if (!root || !empty()) return;
+          root.innerHTML =
+            '<p style="max-width:32rem;margin:20vh auto;padding:0 1.5rem;font:1.1rem/1.6 Inter,sans-serif">' +
+            'Az oldal éppen frissül. Kérjük, próbálja újra egy perc múlva. ' +
+            '<a href="" style="color:#c2410c">Újratöltés</a></p>';
+        }
+        function reload() {
+          try {
+            var now = Date.now();
+            var times = JSON.parse(sessionStorage.getItem(KEY) || "[]").filter(function (t) { return now - t < WINDOW; });
+            if (times.length >= MAX) return giveUp();
+            sessionStorage.setItem(KEY, JSON.stringify(times.concat(now)));
+          } catch (e) {
+            return giveUp();
+          }
+          location.reload();
+        }
+        function check(url) {
+          return fetch(url, { cache: "reload" }).then(function (r) {
+            return r.ok && !/text\/html/.test(r.headers.get("content-type") || "");
+          }, function () { return false; });
+        }
+        function recover(tries) {
+          var urls = Array.from(document.querySelectorAll('script[src*="/assets/"], link[href*="/assets/"]'), function (el) {
+            return el.src || el.href;
+          });
+          Promise.all(urls.map(check)).then(function (good) {
+            if (good.every(Boolean) || tries <= 1) return reload();
+            setTimeout(function () { recover(tries - 1); }, 2000);
+          });
+        }
+        function start() {
+          busy = true;
+          // a HTML végéig várunk, hogy minden fájl hivatkozása meglegyen
+          if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { recover(5); });
+          else recover(5);
+        }
+        window.addEventListener("error", function (e) {
+          var url = e.target && (e.target.src || e.target.href);
+          if (busy || typeof url !== "string" || url.indexOf(location.origin + "/assets/") !== 0) return;
+          // ha a lap már megjelent, csak a közös stíluslap hibája a miénk, a többit a lazyPage kezeli
+          if (!empty() && !/\/assets\/index-[^/]*\.css$/.test(url)) return;
+          start();
+        }, true);
+        // a HTML-ként érkező stíluslapot a böngésző hiba nélkül, üresen veszi át, ezért ezt a betöltés végén nézzük meg
+        window.addEventListener("load", function () {
+          var sheets = Array.from(document.querySelectorAll('link[rel="stylesheet"][href*="/assets/index-"]'));
+          var bad = sheets.some(function (el) {
+            try { return !el.sheet || !el.sheet.cssRules.length; } catch (e) { return false; }
+          });
+          if (bad && !busy) start();
+        });
+      })();
+    </script>
     <title>Vakzóna – elemzések és megvalósíthatósági tanulmányok</title>
     <meta
       name="description"
