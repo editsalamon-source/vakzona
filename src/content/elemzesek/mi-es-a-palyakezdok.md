@@ -12,7 +12,7 @@ szám: 19% | pályakezdői foglalkoztatási rés a legkitettebb szakmákban (USA
 szám: 34% | termelékenységnövekedés a kezdő dolgozóknál egy MI-asszisztenssel (lektorált tanulmány)
 szám: 10,37% | a magyar vállalatok MI-használati aránya 2025-ben (uniós átlag: 19,95%)
 szám: 17 | hivatalos forrás
-pdf: mi-es-a-palyakezdok-v1.0.pdf | 55 oldal
+pdf: mi-es-a-palyakezdok-v1.1.pdf | 54 oldal
 hang: mi-es-a-palyakezdok-hang.mp3 | 5:59
 ---
 

@@ -11,7 +11,7 @@ szám: 1849. júl. 31. | Petőfi eltűnése a segesvári ütközetben
 szám: 11 | feltételezett sírhely Fehéregyháza környékén
 szám: 4 | akadémiai szakbizottság vizsgálta a barguzini ügyet (1990–2001)
 szám: 17 | hivatalos és lektorált forrás
-pdf: petofi-sirja-v1.0.pdf | 72 oldal
+pdf: petofi-sirja-v1.1.pdf | 72 oldal
 hang: petofi-sirja-hang.mp3 | 6:02
 ---
 

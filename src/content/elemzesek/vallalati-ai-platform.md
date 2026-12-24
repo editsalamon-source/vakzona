@@ -12,7 +12,7 @@ szám: 10,37% | a magyar vállalatok MI-használati aránya 2025-ben (EU: 19,95%
 szám: 14,86% | a munkájukhoz generatív MI-t használó magyarok aránya 2025-ben (EU: 15,36%)
 szám: 4 | vizsgált vállalati előfizetés
 szám: 21 | hivatalos forrás
-pdf: vallalati-ai-platform-v1.0.pdf | 94 oldal
+pdf: vallalati-ai-platform-v1.1.pdf | 93 oldal
 hang: vallalati-ai-platform-hang.mp3 | 6:03
 ---
 
