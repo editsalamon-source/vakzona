@@ -12,7 +12,7 @@ szám: 10,37% | a magyar vállalatok MI-használati aránya 2025-ben (EU: 19,95%
 szám: 14,86% | a munkájukhoz generatív MI-t használó magyarok aránya 2025-ben (EU: 15,36%)
 szám: 4 | vizsgált vállalati előfizetés
 szám: 21 | hivatalos forrás
-pdf: vallalati-ai-platform-v1.1.pdf | 93 oldal
+pdf: vallalati-ai-platform-v1.2.pdf | 93 oldal
 hang: vallalati-ai-platform-hang.mp3 | 6:03
 ---
 
@@ -75,7 +75,7 @@ A háttérben más cég modellje is dolgozhat, eltérő garanciákkal. A Microso
 Az elemzés nem egy konkrét terméket ír le, hanem azokat az egységeket, amelyek egy ilyen rendszerben jellemzően előfordulnak.
 
 ![Egy vállalati MI-platform egységei négy rétegben: belépés, tudás és szabályok, munka és folyamatok, modellek elérése. Mindegyiken átnyúlik a naplózás, a költségkontroll, a minőségmérés és a telepítési mód.](/elemzesek/vallalati-ai-platform/platform-egysegei.webp)
-*A platform tipikus egységei. Egy részüket ma már az előfizetések is megadják, egy gyártó rendszerén belül. Az ábrán a zárójeles számok a teljes elemzés fejezeteit jelölik.*
+*A platform tipikus egységei. Egy részüket ma már az előfizetések is megadják, egy gyártó rendszerén belül.*
 
 - **Közös tudásréteg:** a modell a válasz előtt megkeresi a kapcsolódó részeket a cég dokumentumtárában. A módszer (RAG, visszakereséssel kiegészített generálás) 2020-as leírása szerint a tudás így a modell újratanítása nélkül frissíthető, a válasz pedig forráshoz köthető. A bent felejtett régi szabályzat viszont könnyen téves válaszhoz vezet.
 - **Modellkapu:** eldönti, melyik modell kapja a kérdést. A modell mögötte cserélhető, a felület és a folyamat marad.
@@ -150,7 +150,7 @@ Az alábbi az elemzés saját értékelése, nem termékajánlás.
 - **Nagyvállalat saját fejlesztőkkel:** több gyártó és részlegenként eltérő szabályok mellett adhat a platform a legtöbbet, ha van kapacitás az üzemeltetésére.
 
 ![Döntési fa öt kérdéssel: hány gyártó modelljére van szükség, mennyire érzékeny az adat, van-e üzemeltetői kapacitás, kellenek-e folyamatba épített ágensek, és fontos-e a finom költségkontroll és minőségmérés.](/elemzesek/vallalati-ai-platform/dontesi-fa.webp)
-*Öt kérdés az első tájékozódáshoz. A fa sorrendet javasol, nem döntést. A fejezetszámok a teljes elemzésre utalnak.*
+*Öt kérdés az első tájékozódáshoz. A fa sorrendet javasol, nem döntést.*
 
 Két ellenpont is van. Egy gépi tanulási rendszernek egy 2015-ös kutatás szerint csak kis része maga a modell, a körülötte lévő infrastruktúra nagy és összetett, tehát a platform tartós üzemeltetési feladat. Közben az előfizetések is egyre több platformszerű funkciót kapnak, ezért a döntést időről időre érdemes újragondolni.
 

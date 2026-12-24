@@ -12,7 +12,7 @@ szám: 10,37% | a legalább 10 fős magyar vállalkozások MI-használata 2025-b
 szám: 66,3% | a legjobb modell eredménye az OSWorld számítógép-kezelési tesztben (emberi alapvonal: kb. 72%, számítástechnikai hallgatók)
 szám: 5 | autonómiaszint
 szám: 16 | ellenőrzött forrás
-pdf: mi-agensek-v1.1.pdf | 61 oldal
+pdf: mi-agensek-v1.2.pdf | 60 oldal
 pdf védett: llm-agensek-tanulmany-v2.0.pdf.enc | 190 oldal | LLM-alapú ágensek – megvalósíthatósági tanulmány
 hang: mi-agensek-hang.mp3 | 5:59
 ---
