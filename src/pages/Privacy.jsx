@@ -147,7 +147,7 @@ function Privacy() {
         <p>
           A fiók adatait a fiók törléséig őrizzük. A fiókot bármikor törölheti a <Link to="/fiok">Fiók</Link> oldalon,
           ekkor az e-mail-cím, a jelszó lenyomata, a hozzáférések{FIZETES && !ONLINE_FIZETES ? ", az elküldött vásárlási szándékok" : ""} és a fiókhoz mentett haladás véglegesen törlődnek.{FIZETES && ONLINE_FIZETES ? " A vásárlások és a számlák adatait a fiók törlése után is megőrizzük a jogszabályban előírt ideig, de a fiókhoz már nem kötjük őket." : ""} A meg nem erősített
-          regisztrációkat [helykitöltő] nap után töröljük.
+          regisztrációkat 30 nap után töröljük.
         </p>
 
         <h2>Milyen jogai vannak?</h2>
@@ -161,7 +161,7 @@ function Privacy() {
           tehet, vagy bírósághoz fordulhat.
         </p>
 
-        <p className="meta">Hatályos: 2026. november 23-tól</p>
+        <p className="meta">Hatályos: 2026. december 24-től</p>
       </div>
     </div>
   );

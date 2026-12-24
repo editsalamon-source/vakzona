@@ -66,7 +66,7 @@ beállítva, a fiók ki van kapcsolva, és az oldal úgy működik, mint eddig.
    majd SQL Editor:
    ```sql
    select cron.schedule('megerositetlen-torlese', '0 3 * * *',
-     $$delete from auth.users where email_confirmed_at is null and created_at < now() - interval '7 days'$$);
+     $$delete from auth.users where email_confirmed_at is null and created_at < now() - interval '30 days'$$);
    ```
    Ha ez fut, a tájékoztatóban a „[helykitöltő] nap” helyére 7 kerül.
 10. **Értesítés új felhasználóról** (2026-11-04): ha valaki regisztrál és megerősíti a fiókját, minden admin
