@@ -55,6 +55,7 @@ A tanfolyam 12 leckéből áll, összesen nagyjából két óra videóval. A lec
 
 ## Letölthető anyagok
 
+- **A módszertan részletes leírása** (PDF, 94 oldal) az első leckénél: fázisok, döntési pontok, munkamódszerek, szerepek, változatok, sablontérkép és fogalomtár.
 - **19 sablon** (Word és Excel) a stratégia minden munkatermékéhez, a változásindoklástól az adatvagyon-leltáron és a roadmapen át a mérési keretrendszerig, mindegyik annál a leckénél, amelyik bemutatja.
 - **Mindegyik sablon kitöltött példája** a Kalória Hőtechnika esetével.
 - Az első leckénél mind a 19 sablon és mind a 19 kitöltött példa egy-egy ZIP-ben.
