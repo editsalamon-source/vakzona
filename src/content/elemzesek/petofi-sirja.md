@@ -15,45 +15,139 @@ pdf: petofi-sirja-v1.0.pdf | 72 oldal
 hang: petofi-sirja-hang.mp3 | 6:02
 ---
 
-> **Tizenegy feltételezett sír, egyik sem igazolt**
+> **A lényeg röviden**
 >
-> 1849\. július 31-én, egy nyári délután a segesvári csatamezőn felbomlott Bem József serege. A katonák Keresztúr felé menekültek, nyomukban az üldöző kozákokkal és lengyel dzsidásokkal. Valahol ebben a zűrzavarban eltűnt Petőfi Sándor, és azóta sem tudjuk biztosan, mi történt vele.
->
-> A neve nem szerepel sem az elesettek, sem a sebesültek, sem a fogságba esettek hivatalos listáján. **Ez a hiány 177 éve táplálja a találgatásokat.** Hol van eltemetve? És biztos-e egyáltalán, hogy a csatatéren halt meg? Ez az elemzés azt mutatja be, hol tart ma a kutatás, és mi kellene ahhoz, hogy a kérdés egyszer lezáruljon.
->
-> Az ütközet maga jól rekonstruálható. Bem mintegy 3100–3300 fővel, létszámban háromszoros, tüzérségben kétszeres túlerővel szemben kényszerült csatára. A magyar veszteség közel 1000 fő volt halottakban, sebesültekben és foglyokban együtt, a bevetett erők mintegy 30 százaléka. A ma elfogadott, de vitatott rekonstrukció szerint Petőfi a Fehéregyháza és Héjjasfalva közti útszakaszon tűnt el.
->
-> Petőfi utolsó óráiról viszont meglepően kevés megbízható adat van. A legtöbb szemtanú nem a csata napján, hanem egy-két évtizeddel később, emlékezetből írta le, amit látott. Egy osztrák őrnagy, August von Heydte azt állította, hogy látta Petőfi holttestét, de az állítólag mellette talált dokumentumok soha nem kerültek elő. Az is felmerült, hogy a szemtanúk Bem hadsegédével, Anton Kurzzal keverhették össze a költőt.
->
-> Hermann Róbert hadtörténész 2012-es tanulmánya hat máig megválaszolatlan kérdést sorol fel, a beszámolók hitelességétől a sebesült fogságba esés lehetőségéig. **Ezek nem apró részletek, hanem a halál helyét, idejét és módját érintik.** Hermann szerint hat évtizeddel az 1958-as, akkor véglegesnek hitt rekonstrukció után „a kérdőjelek száma nem csökkent, sőt, növekedett”.
->
-> A sír kérdése még ennél is homályosabb. Az elesetteket a csata után jellemzően közös sírokba temették, ezért a sír helye önmagában senkit sem azonosít. 1956-ban Dienes András emléktáblát állíttatott az országút mentén, de ez egy valószínűsített, nem egy bizonyított helyszínt jelöl.
->
-> > „Petőfi emléktáblája egy feltételezést jelöl, nem egy megtalált sírt.”
->
-> Kovács László régész 2011-ben összesen 11 feltételezett sír- vagy halálhelyet vett számba Fehéregyháza környékén, nagyon eltérő forrásértékkel. **A tizenegy jelölt közül egyiket sem sikerült régészetileg megerősíteni.** Az egyetlen dokumentált próbaásatás 1956-ban, a héjjasfalvi Csonta-kertben eredménytelen maradt.
->
-> És akkor ott van Szibéria. A legenda, hogy Petőfi orosz hadifogságba esett, és évtizedekig élt még, szinte egyidős az eltűnéssel: Erdélyi János már 1850-ben azt írta, hogy „még mindig beszélik, hogy Petőfi S. él”. 1989-ben Morvai Ferenc vállalkozó expedíciója bejelentette, hogy megtalálta a költő sírját a burjátföldi Barguzinban.
->
-> A fordulat gyorsan jött. Igazságügyi orvosszakértők és régészek már 1990 tavaszán megállapították, hogy a feltárt csontváz női. Ezt az amerikai AFIP intézet és a Pennsylvaniai Egyetem 1994-es, majd 1996-os DNS-vizsgálata is megerősítette, és 1990 és 2001 között négy akadémiai szakbizottság jutott ugyanerre. **A tudomány a barguzini elméletet több, egymást követő vizsgálatban elutasította.**
->
-> Az elmélet már az alapjainál is inog. Hermann Róbert 2015-ben a bécsi levéltárak releváns iratanyagát szisztematikusan átnézte, és nem talált nyomot kihurcolt hadifoglyokra. Az MTA ugyanebben az évben közölte, hogy nincs adat arról, hogy a cári csapatok akár egyetlen hadifoglyot is az orosz birodalom területére szállítottak volna.
->
-> 2015-ben mégis új bejelentés érkezett. Egy sanghaji intézet DNS-vizsgálata 99,2–99,9 százalékos „hasonlóságot” mutatott ki két, ma élő Petőfi-rokonnal. A szám lenyűgözőnek hangzik, csakhogy a vizsgálat a csak anyai ágon öröklődő, úgynevezett mitokondriális DNS-nek is mindössze két rövid szakaszát nézte. Az MTA szakértői szerint ugyanez a mintázat egy németországi adatbázisban ezres nagyságrendben fordul elő, annyira gyakori Európában.
->
-> > „Az ilyen DNS-vizsgálat legfeljebb kizárni tud, azonosítani nem. A magas százalék a háttéradatok nélkül félrevezető.”
->
-> **Egy mitokondriális DNS-egyezés önmagában nem bizonyít rokonságot.** A 2015. július 17-i budapesti temetés után a csontok sorsa is ködbe veszett: a csontjegyzék közöletlen maradt, és a maradványok pontos helye ma is tisztázatlan.
->
-> Hogyan néz ki egy sikeres azonosítás? III. Richárd angol király esetében a sírhelyet levéltári és topográfiai úton néhány méteres pontossággal behatárolták, a genetika csak a végén erősített meg. A kutatók régészeti, antropológiai, radiokarbon- és genetikai bizonyítékot összesítettek, és az eredmény minden kétséget kizáróan igazolta az azonosítást. A Romanov-gyerekeknél három független genetikai rendszert használtak, bizonyított élő rokonok mintáival.
->
-> A nemzetközi esetekből három feltétel rajzolódik ki: jól behatárolt sír, megbízható referenciaminta és több, egymástól független bizonyítéktípus nyilvános, ellenőrizhető értékelése. **A Petőfi-ügyben jelenleg mindhárom feltétel hiányzik vagy bizonytalan.** Még a legjobb körülmények sem garantálnak sikert: az első világháborús fromelles-i tömegsírban 250 katonából 144-et sikerült névvel azonosítani.
->
-> A 2018–19-es régészeti csatatérkutatás sem sírkeresés volt, hanem az ütközet rekonstrukciója. Előbb 19, majd további 344, a harcokhoz köthető tárgy került elő, és légi lézeres felmérés (LiDAR) is készült, de ennek eredménye nem ismert. Kovács László javasolta a legígéretesebb pontok földradaros, ásatás nélküli vizsgálatát, ám ez mindmáig nem valósult meg, egy korábbi tervet a finanszírozás hiánya akasztott meg.
->
-> Az elemzés végén a Vakzóna saját, óvatos javaslatot tesz. Először a már meglévő adatokat kellene összevetni a régi térképekkel és Kovács koordinátáival, aztán célzott, roncsolásmentes vizsgálat jöhetne a három kiemelt ponton, román partnerekkel. Ásatásra csak konkrét jelzés esetén, előre rögzített azonosítási szabályok mellett kerülne sor. A javaslat sikere nem garantált.
->
-> **A halál körülményei ma kevésbé tisztázottak, mint 1958-ban, amikor a rejtélyt megoldottnak hitték.** Hogy ez valaha megváltozik-e, az nem csak a tudományon múlik, hanem a pénzen és a tartós magyar–román együttműködésen is.
+> - Petőfi Sándor 1849. július 31-én, a segesvári ütközetben tűnt el. Neve nem szerepel sem az elesettek, sem a sebesültek, sem a fogságba esettek hivatalos listáján.
+> - Fehéregyháza környékén 11 feltételezett sír- vagy halálhelyet tart számon a szakirodalom. **Egyiket sem igazolta régészeti feltárás.** Az egyetlen dokumentált próbaásatás 1956-ban eredménytelen maradt.
+> - A halál körülményeiről Hermann Róbert hadtörténész 2012-ben hat megválaszolatlan kérdést sorolt fel. Az írott források köre szerinte 1958 óta érdemben nem bővült.
+> - A szibériai, barguzini elméletet a tudomány elutasította: a csontvázat 1990-ben, 1994-ben és 1996-ban is női csontváznak találták, a 2015-ös kínai DNS-vizsgálat pedig nem alkalmas azonosításra.
+> - Műszeres sírkeresésre kétszer is volt elképzelés. A 2001 és 2004 közötti tervet pénzhiány miatt nem engedélyezték, a 2011-es javaslat megvalósulásának nincs nyoma. Az elemzés saját javaslata a meglévő adatok összevetésével indulna.
+
+## Mi történt 1849. július 31-én?
+
+Bem József mintegy 3100–3300 fővel ütközött meg az orosz csapatokkal, amelyek létszámban háromszoros, tüzérségben kétszeres túlerőben voltak. Az ütközetet a segesvári és a fehéregyházi névvel is jelölik, mert a két település között zajlott. Délután a magyar sereg felbomlott, és Keresztúr felé menekült, nyomában kozákokkal és lengyel dzsidásokkal. A veszteség halottakban, sebesültekben és foglyokban együtt közel 1000 fő volt, a bevetett erők mintegy 30 százaléka.
+
+A ma elfogadott, de vitatott rekonstrukció szerint Petőfi a Fehéregyháza és Héjjasfalva közti útszakaszon tűnt el. Az elesetteket jellemzően közös sírokba temették, ezért egy sír helye önmagában nem árulja el, ki fekszik benne.
+
+![Térkép Segesvár, Fehéregyháza és Héjjasfalva környékéről a mai emlékhelyekkel](/elemzesek/petofi-sirja/csatater-terkep.webp)
+*A csatatér környéke a mai emlékhelyekkel. A számok emlékhelyeket jelölnek, nem sírokat: a feltételezett sírhelyek mai koordinátái nincsenek közölve.*
+
+## Mennyire megbízhatók a szemtanúk?
+
+A legtöbb visszaemlékezés nem a csata idején, hanem egy-két évtizeddel később született. A ma is használt rekonstrukció alapja Dienes András 1958-as monográfiája, amely elsősorban August von Heydte osztrák őrnagy, Gyalókay Lajos és Lengyel József orvos közléseire épül.
+
+Az egyik legrészletesebb beszámoló Heinrich Mülleré, aki 19 éves segesvári diákként, a polgárőrség tagjaként látta az eseményeket. A szövegét azonban csak 1911-ben, több mint hatvan évvel később tette közzé, és a magyar közlője is jelezte, hogy a Petőfi haláláról szóló állítása ellentmond a közismert tényeknek. Egy Petőfit személyesen ismerő résztvevő, Bisztray Károly hadnagy pedig nem is említi, hogy aznap látta volna vagy hallott volna róla.
+
+Hermann Róbert 2012-es, lektorált tanulmánya hat nyitott kérdést nevez meg:
+
+1. Hiteles-e Heydte állítása, hogy látta Petőfi holttestét? Az állítólag mellette talált iratok soha nem kerültek elő.
+2. Valóban Bem szárnysegédje volt-e Petőfi 1849 július végén?
+3. Hol esett el Bem titkára, Anton Kurz? Lehet, hogy Heydte az ő holttestét látta.
+4. Mennyire megbízhatók Kurka Mihály huszár visszaemlékezései?
+5. Összekeverték-e a szemtanúk Petőfit a hasonló nevű Petőfy Ignác hadnaggyal?
+6. Jelen volt-e Teleki Sándor ezredes, és lehetséges-e, hogy Petőfi sebesülten fogságba esett, és augusztus elején Nagyszebenben halt meg?
+
+Hermann szerint a kérdőjelek száma Dienes könyvének megjelenése óta „nem csökkent, sőt, növekedett”. Előrelépést egy ma ismeretlen, egykorú forrás hozhatna. Ő egyetlen konkrét lehetőséget említ, a Haller József-hagyatékot, amelyről nem tudni, megvan-e még.
+
+## Hol keresték a sírt?
+
+![Idővonal Petőfi sírjának kereséséről 1849-től 2019-ig](/elemzesek/petofi-sirja/idovonal.webp)
+*A keresés fő állomásai: az ütközet, a legendák, a tudományos kutatás és a barguzini ügy.*
+
+A 19. században főleg szemtanúkat kerestek, célzott ásatásról nincs adat. A térségben többször kerültek elő véletlenül emberi csontok, például 1867 és 1873 között, a segesvár–brassói vasút építésekor, de egyiket sem kötötték azonosítással Petőfihez.
+
+1956 augusztusában Dienes András vezetésével magyar–román akadémiai munkaközösség dolgozott a helyszínen. A szemtanúk szövegeit és a terepet vetette össze, majd emléktáblát állított a Fehéregyháza és Héjjasfalva közti országút mellett. Ez a tábla valószínűsített helyszínt jelöl, nem megtalált sírt. Ugyanabban az évben Mircea Rusu régész és Nemeskéri János antropológus a héjjasfalvi Csonta-kertben egy tömegsírt keresett, rövid próbaásatásuk nem járt eredménnyel.
+
+Kovács László régész 2011-ben 11 feltételezett sír- vagy halálhelyet rendszerezett, nagyrészt Papp Kálmán nyugalmazott mérnök nem lektorált kézirata nyomán:
+
+| Csoport | Helyszínek | Kovács értékelése |
+|---|---|---|
+| Véletlen csontleletek | A fehéregyházi román temető, az Ördög-pataka fölötti erdő, a vasút nyomvonala | Nem azonosított maradványok |
+| Emlékművel jelölt tömegsírok | A „nagy hármas” és a héjjasfalvi „kis tömegsír” | Nem kifejezetten Petőfihez kötődnek |
+| Elveszett helyek | Az „énekes őrnagy” sírja, Somogyi úr kertje | A terepen már nem azonosíthatók |
+| Vizsgálatra érdemes pontok | Csonta-kert, a Heydte által említett szökőkút két lehetséges helye (az egyik az Ispánkút), magányos sír a Bukur-pataknál | Műszeres vizsgálatot javasolt |
+| Elvetett hagyomány | Lengyel József 135 fős közös sírja | Nem felelhet meg a tényeknek |
+
+### Miért nem jutottak tovább?
+
+Kovács földradaros vagy magnetométeres, vagyis ásatás nélküli vizsgálatot javasolt, hadtörténész, régész, antropológus és román szakemberek bevonásával. Az elemzés forrásaiban nincs nyoma, hogy ez megvalósult volna. Egy korábbi, 2001 és 2004 közötti magyar–román kutatási tervet a Honvédelmi Minisztérium finanszírozás hiányában nem engedélyezett. A műszeres vizsgálat költségét akkor 20–25 millió, más becslés szerint 14 millió forintra tették.
+
+## Mit talált a 2018–19-es csatatérkutatás?
+
+A Petőfi Irodalmi Múzeum kezdeményezésére négy magyar és román intézmény vizsgálta a csatateret. A meghirdetett cél a táj és az ütközet lefolyásának rekonstruálása volt, nem a sírkeresés.
+
+2018-ban 19, 2019-ben mintegy 137 500 négyzetméteren további 344 tárgy került elő, köztük lövedékek, pénzérme és ruházati lelet. A 2019-es leleteket az intézményi beszámoló csak feltételesen köti az ütközethez. Készült légi lézeres felmérés (LiDAR) is, amely a növényzet alatti terepformákat mutatja meg, de a kiértékelés eredménye az elemzés forrásaiból nem ismert.
+
+A lektorált szakmai közlés nem volt szabadon elérhető, ezért nem tudni, hogy a leletek módosítják-e az írott forrásokra épülő képet. Arra sincs adat, hogy összevetették volna őket Kovács helyszíneivel.
+
+## Miért utasította el a tudomány a szibériai elméletet?
+
+A túlélés legendája szinte egyidős az eltűnéssel. Erdélyi János már 1850-ben ezt írta: „Még mindig beszélik, hogy Petőfi S. él”. A mai, Barguzinhoz kötődő változat forrása Kovács László szerint Svigel Ferenc nyomdász 1940-es anyaga, amelyet ő hamisításnak tart, és amelyet a Petőfi Társaság már akkor megcáfolt.
+
+![Térkép: Fehéregyháza és a Bajkál-tó melletti Barguzin távolsága](/elemzesek/petofi-sirja/feheregyhaza-barguzin.webp)
+*Fehéregyháza és Barguzin. Az elmélet szerint Petőfi orosz hadifogolyként jutott el idáig, erre azonban nincs adat.*
+
+### Vittek-e magyar foglyokat Oroszországba?
+
+A gondolat osztrák kormányzati szinten valóban felmerült 1849 májusában. A júniusi osztrák–orosz megállapodás azonban már a foglyok kölcsönös átadásáról szólt, és egy 2065 fős csoportot augusztus 31-én Brassóban valóban átadtak az osztrákoknak. Hermann Róbert 2015-ben átnézte a bécsi levéltárak idevágó iratait, és nem talált kihurcolt hadifoglyot. Orosz levéltári anyagot a tanulmány nem említ, tehát az orosz oldal nincs teljesen feltárva.
+
+### Mit mutattak a csontok?
+
+1989-ben a Morvai Ferenc vállalkozó által szervezett expedíció a barguzini temető 7. számú sírjában talált csontvázat Petőfiével azonosította. Igazságügyi orvosszakértők és régészek 1990 tavaszán megállapították, hogy a csontváz női. Ugyanerre jutott két amerikai intézmény 1994-ben és 1996-ban DNS-vizsgálattal.
+
+Az ügyben 1990 és 2001 között négy akadémiai szakbizottság járt el. A második és a harmadik azért szűnt meg, mert Morvaiék bizottsága nem adott át igazoló iratokat, a negyedik 2001-ben megerősítette az 1990-es megállapításokat. Az expedíció köre ma is vitatja ezt, és a leletet Petőfi maradványainak tartja.
+
+### Mit ér a 99 százalék fölötti egyezés?
+
+2015-ben egy sanghaji intézet 99,2–99,9 százalékos „hasonlóságot” közölt a csont és két ma élő, anyai ági Petőfi-rokon között. A vizsgálat a mitokondriális DNS-re épült, amelyet csak az anyától öröklünk, és annak is csupán két szakaszára terjedt ki. A Magyar Tudományos Akadémia szakértőinek fő kifogásai:
+
+- az ilyen vizsgálat legfeljebb kizárni tudja a rokonságot, igazolni nem,
+- ugyanez a mintázat egy néhány tízezres német adatbázisban ezres nagyságrendben fordul elő,
+- a kinyert szakasz több ponton bizonytalan, vélhetően szennyeződés miatt,
+- hiányzott a minták független, megismételt vizsgálata és a résztvevők genetikai adatainak közlése.
+
+A csontok útja sem követhető. A csontvázat dokumentáltan utoljára 2008-ban látták, a 2015. július 17-i budapesti temetés csontjegyzéke pedig közöletlen maradt.
+
+![Ábra arról, mit bizonyít egy mitokondriális DNS-egyezés, III. Richárd és a barguzini lelet összevetésével](/elemzesek/petofi-sirja/mtdns-egyezes.webp)
+*Egy mitokondriális DNS-egyezés annyit mond, hogy a rokonság nem zárható ki. Azonosításhoz több, egymástól független bizonyíték kell.*
+
+## Hogyan sikerült máshol az azonosítás?
+
+| Eset | Mivel vetették össze? | Eredmény |
+|---|---|---|
+| III. Richárd angol király | Két élő anyai ági rokon | Minden kétséget kizáró |
+| Két Romanov-gyermek | Élő rokonok, a cár testvérének maradványai, a cár vérfoltos inge | Rendkívül erős |
+| Kopernikusz | Hajszálak a saját könyvéből | Alátámasztott, de a mintázat nem egyedi |
+| Fromelles, első világháborús tömegsír | Toborzott családi DNS-minták | 250 katonából 144 kapott nevet |
+| Lützen, 1632-es tömegsír | Nem volt cél az egyéni azonosítás | 47 halott kora és sérülései |
+
+Három feltétel rajzolódik ki: jól behatárolt sír, megbízható összehasonlító minta, és több, egymástól független bizonyíték nyilvános értékelése. III. Richárdnál a genetika csak az utolsó lépés volt, a levéltári és terepi behatárolás, a kormeghatározás és a csontok vizsgálata után. **A Petőfi-ügyben jelenleg mindhárom feltétel hiányzik vagy bizonytalan.**
+
+## Mit lehetne tenni? Az elemzés saját javaslata
+
+A következő lépéssor a Vakzóna javaslata, nem a szakirodalomé. A bemutatott tényekből következik, a sikere nem garantált.
+
+1. **A meglévő adatok összevetése.** A 2018–19-es leletek és a légi felmérés adatait érdemes volna egymásra illeszteni a 19. századi katonai térképpel és Kovács leírásaival. Ehhez az adatoknak hozzáférhetővé kell válniuk.
+2. **Célzott műszeres vizsgálat.** Ha ez kijelöl egy területet, ásatás nélküli mérés következhet a Csonta-kertnél, az Ispánkúthoz köthető helyen és a Bukur-pataknál, román partnerekkel.
+3. **Feltárás csak konkrét jelzés esetén.** Előre rögzített szabályokkal: élő anyai ági rokonok mintája, két független laboratórium, teljes mitokondriális genom, nyilvános összehasonlító adatbázis és lektorált közlés.
+4. **Levéltári kutatás.** A Haller-hagyaték felkutatása és az 1990 után hozzáférhető orosz hadtörténeti anyagok átnézése.
+5. **Amit kerülni kell.** Egyetlen genetikai eredmény bejelentését független megerősítés és összehasonlító adatok nélkül.
+
+A terület Romániában fekszik, ahol régészeti kutatás és fémkeresés csak engedéllyel végezhető, a külföldi részvételt külön is szabályozzák. A hadisírokról szóló román törvény szövege nem volt elérhető, ezért a lehetséges sírok jogi helyzetét előbb tisztázni kellene.
+
+## Mennyire biztos mindez?
+
+| Állítás | Mennyire biztos? |
+|---|---|
+| Petőfi 1849. július 31-én, a segesvári ütközet napján tűnt el | Biztos |
+| A Fehéregyháza és Héjjasfalva közti úton halt meg | Valószínűsített, nem bizonyított |
+| A 11 ismert helyszín valamelyikén nyugszik | Egyik sem igazolt |
+| Magyar hadifoglyokat vittek Oroszországba | A bécsi iratokban nincs nyoma |
+| A barguzini csontváz Petőfié | A tudomány elutasította |
+
+A kutatás elakadásában az elemzés szerint a szűk forrásbázis, a pénzhiány és a célzott műszeres vizsgálat elmaradása játszott szerepet. Saját, nem bizonyított felvetése, hogy a barguzini vita a figyelmet is elvonhatta a fehéregyházi helyszínektől.
+
+A teljes elemzés ennél is tovább megy: részletesen tárgyalja az erdélyi hadjáratot, mind a 11 helyszínt, a barguzini ügy lépéseit és a nemzetközi eseteket, és teljes kronológiát ad 1849-től napjainkig.
 
 ## Forrásanyagok
 

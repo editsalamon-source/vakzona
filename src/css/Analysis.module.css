@@ -145,6 +145,8 @@
 .summary:has(+ .pdfs) blockquote { margin-bottom: 20px; }
 .pdfs { display: grid; gap: 16px; margin: 0 0 56px; }
 .pdfs .pdfBox { margin: 0; }
+.body + .pdfs { margin-top: 56px; }
+.summary + .pdfs { margin-top: 0; }
 .headPdfs { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
 /* ---------- Teljes tanulmány (PDF) ---------- */

@@ -214,8 +214,8 @@ szöveget. Lezárás előtt kötelező egy teljes kör („lezáró” mód), be
 Az elemzésből rövidített webes változat készül a honlapra:
 `src/content/elemzesek/<url-azonosító>.md`, a projekt CLAUDE.md-jében leírt
 fejléc- és formai szabályok szerint (előbb `piszkozat: igen`). Szabályok:
-- az Összefoglaló doboz utáni első szakasz: „## Alapok: miről van szó?”, az
-  `00a_alapok.md` rövidített változata (`reference/kozertheto_stilus.md`),
+- felépítés, hangnem, terjedelem: `reference/publikacio_stilus.md` (három mélység:
+  hang, publikáció, teljes elemzés), utána `python scripts/publikacio-ellenor.py <slug>`,
 - számot, tényt csak az elemzésből vegyél át,
 - belső forrásból származó tartalom csak a felhasználó engedélyével,
 - a végén `## Forrásanyagok` szakasz, kizárólag külső forrásokkal, az eredeti

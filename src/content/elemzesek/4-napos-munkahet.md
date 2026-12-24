@@ -14,41 +14,161 @@ szám: 25 | hivatalos forrás
 hang: 4-napos-munkahet-hang.mp3 | 6:03
 ---
 
-> **Nem a törvény áll az útjában, hanem a bizonyítékhiány**
+> **A lényeg röviden**
 >
-> Ugyanannyi fizetés, egy nappal kevesebb munka. Néhány éve ez még elméleti vitának számított. Mára több európai kormány és száznál is több munkáltató kipróbálta, Belgium törvénybe foglalta, hogy a munkavállaló kérheti munkaidejének négy napra sűrítését, Portugália és Lengyelország pedig állami támogatású kísérleti programot indított. Magyarországon a kormány 2022-ben „nem időszerűnek” nevezte a kérdést.
->
-> A hazai kiinduló helyzet első ránézésre ellentmondásos. A magyar foglalkoztatottak szokásos heti munkaideje 39,5 óra, az uniós átlag 37,3. Közben az óránkénti termelékenység, vagyis az, hogy mennyi gazdasági érték jut egy ledolgozott munkaórára, az uniós átlag 70,4%-a (előzetes adat). **Többet dolgozunk az uniós átlagnál, és óránként kevesebbet termelünk.** A heti óraszám mögött az is ott van, hogy nálunk ritka a részmunkaidő: a dolgozók 4,7%-a dolgozik így, ez az uniós arány alig több mint negyede. A termelékenységünk pedig 2022 óta érdemben nem javult, és elmarad Csehország, Szlovákia és Szlovénia szintjétől is.
->
-> Közben egyre kevesebben vagyunk. A népesség 2022 és 2026 eleje között több mint 120 ezer fővel csökkent, 2025-ben 72 017 gyermek született, egy évvel korábban 77 511. A munkaképes korúak nagy része már dolgozik, a foglalkoztatási ráta 81,1%, magasabb az uniós 76,1%-nál. Kevés tehát az olyan ember, akit még munkába lehetne állítani.
->
-> Érdemes tisztázni, miről beszélünk, mert a „4 napos munkahét” több dolgot takar. A legismertebb a 100-80-100 modell: teljes bér, teljes elvárt teljesítmény, de a munkaidőnek csak a 80%-a, ami a 40 órás hétnél kb. 32 óra. A sűrített munkahét viszont nem csökkent semmit, csak ugyanannyi órát oszt el négy hosszabb napra. Az elemzés a bércsökkentés nélküli munkaidő-csökkentést érti alatta.
->
-> Az első meglepetés a jogban van. Az uniós jog a 4 napos munkahetet nem írja elő, de nem is akadályozza, a heti munkanapok számáról nem rendelkezik. Itthon pedig **a versenyszférában a Munka törvénykönyve már ma is lehetővé teszi a bércsökkentés nélküli rövidebb munkaidőt.** A felek megállapodhatnak rövidebb teljes napi munkaidőben, így egy heti 32 órás, bércsökkentés nélküli megállapodás teljes munkaidőnek minősülhet.
->
-> A közszféra nagy részében más a helyzet. A köztisztviselőknél és a kormánytisztviselőknél a rövidebb munkaidő csak arányosan kisebb fizetéssel lehetséges, ott tehát ma jogi akadály is van. A versenyszférát pedig nem a törvény fékezi, hanem többek között a bizonytalanság. Hogyan kell például kiadni a szabadságot, ha valaki csak négy napot dolgozik egy héten?
->
-> > „A 4 napos munkahét Magyarországon nem jogi tilalomba ütközik. Hanem bizonytalanságba, ösztönzőhiányba és bizonyítékhiányba.”
->
-> Mit mutatnak a külföldi kísérletek? Az eredmények nagyrészt kedvezők. A legerősebb bizonyíték egy lektorált tudományos cikkből származik: hat ország 141 szervezetének 2 896 munkavállalóját vizsgálta, a kiégés, a munkával való elégedettség, a mentális és a fizikai egészség javult, miközben 12 kontrollcégnél ez a javulás nem jelent meg. A portugál kísérletben a munkát és a családot nehezen összeegyeztetők aránya 46%-ról 17%-ra csökkent. A brit pilotban a bevétel nőtt, a kilépők száma 57%-kal csökkent.
->
-> Csakhogy itt jön a fontos megszorítás. **A kedvező kísérleti eredmények nem jelentik azt, hogy a modell biztosan működik.** Az Európai Bizottság Közös Kutatóközpontja szerint a magánszektorbeli pilotok egy kivétellel kontrollcsoport nélküliek, vagyis nincs olyan, programon kívüli kör, amelyhez az eredményt össze lehetne vetni. A résztvevők önként jelentkeznek, és az informatikai, telekommunikációs, szakmai szolgáltató cégek dominálnak. A kutatóközpont a Hawthorne-hatásra is figyelmeztet: az emberek már attól is másképp viselkedhetnek, hogy tudják, kísérletben vesznek részt.
->
-> A kísérletekről szóló jelentések többségét ráadásul a négynapos hét mellett érvelő szervezők adják ki, ezért az elemzés közepes megbízhatóságúként kezeli őket. Az országos, törvényi csökkentések tapasztalata még vegyesebb. Franciaországban a 35 órás hét hatásáról máig vitatkoznak a kutatók: az egyik becslés szerint 1998 és 2002 között 300–350 ezer munkahely jött létre, a másik szerint a reform összességében nem teremtett többet.
->
-> A francia magánszektorban a tényleges munkaidő-csökkenés a várt 11% helyett valószínűleg csak 5–6% volt. **Az óraplafon önmagában nem garantálja, hogy az emberek valóban kevesebbet dolgoznak.** A belga törvény hatásáról pedig nem készült átfogó értékelés.
->
-> Volt hazai próbálkozás is. A Magyar Telekom 2022 nyarán indította bércsökkentés nélküli négynapos pilotját, és a végül 300 munkatársat érintő programot 2024 februárjában lezárta. A cég közlése szerint nem minden terület tudott ugyanolyan hatékonyan dolgozni, és a vegyes munkarendű csapatok összehangolása nehéz volt.
->
-> A tanulság munkaszervezési, és ezt a portugál számok is alátámasztják: **a legalább két szervezeti változtatást bevezető cégeknek csak 8%-a tért vissza az ötnapos hétre, a legfeljebb egyet bevezetőknek viszont 38%-a.** A rövidebb hét sikere tehát a munkafolyamatok átalakításán múlik.
->
-> > „A rövidebb hét nem a naptárban dől el. Azon múlik, hogy átalakítják-e hozzá a munkát.”
->
-> Mi következik ebből? Az elemzés öt utat vet össze, attól, hogy az állam mindent a piacra bíz, egészen addig, hogy törvény rövidíti le mindenkinek a munkahetet. Az utóbbinak a legnagyobb a kockázata: az óránkénti termelékenység alacsony, egyre kevesebb a munkáskéz, és a francia tapasztalat szerint a tényleges csökkenés elmaradhat a törvényitől.
->
-> Az elemzés javaslata ezért egy fokozatos, visszafordítható út. **Előbb közérthető jogi útmutató és önkéntes, állami támogatású kísérlet, a széles hatású törvényi döntések csak a hazai bizonyítékok után.** A kísérletben volna olyan csoport is, amely a régi rend szerint dolgozik, hogy legyen mihez mérni az eredményt. Ez teremthetné meg azt a hazai tudást, amely ma hiányzik.
->
-> Aki a gyors, széles hatást tartja a legfontosabbnak, juthat más következtetésre is. A 4 napos hét a hazai gondok egyikére sem teljes válasz, és a termelékenységi felzárkózás önmagában nem várható tőle. A kérdés tehát már nem az, hogy szabad-e, hanem az, hogy működne-e nálunk. És talán az is, amit bárki feltehet a saját munkahelyén: ha holnaptól egy nappal kevesebb volna a hét, mi az, amit senki nem hiányolna?
+> - A versenyszférában a Munka törvénykönyve ma is megengedi a bércsökkentés nélküli rövidebb munkaidőt. A köztisztviselőknél és a kormánytisztviselőknél viszont a rövidebb munkaidő arányosan kisebb fizetéssel jár.
+> - A magyar foglalkoztatottak szokásos munkahete 39,5 óra, az uniós átlag 37,3. Egy ledolgozott óra termelékenysége az uniós átlag 70,4 százaléka (2025, előzetes adat).
+> - A külföldi kísérletekben javult a dolgozók jólléte, a cégek mutatói pedig többnyire stabilak maradtak. A résztvevők azonban önként jelentkeztek, és a legtöbb kísérletben nem volt összehasonlító csoport.
+> - Az országos, törvényi csökkentés tapasztalata vegyes. Franciaországban a 35 órás hét foglalkoztatási hatása máig vitatott.
+> - **Az elemzés javaslata fokozatos út: előbb jogi útmutató és állami támogatású kísérlet, széles hatású törvényi döntés csak a hazai bizonyítékok után.**
+
+## Mit jelent a négynapos munkahét?
+
+A kifejezés több, egymástól lényegesen eltérő megoldást takar. A különbség az, hogy csökken-e a munkaidő, és változik-e a bér.
+
+| Modell | Mi változik? | Példa |
+|---|---|---|
+| 100-80-100 | Teljes bér, 80% munkaidő (40 helyett kb. 32 óra), változatlan elvárt teljesítmény | Brit kísérlet, 2022 |
+| Mérsékelt csökkentés | Kevesebb óra azonos bérért, nem feltétlenül négy napon | Portugália: 39,3 helyett átlagosan 34 óra |
+| Sűrített hét | Ugyanannyi óra, négy hosszabb napon | Belgium: napi legfeljebb 9,5 óra |
+| Arányos csökkentés | Kevesebb óra, arányosan kisebb bér | Részmunkaidő |
+
+Ez az írás elsősorban az első két modellről szól, vagyis a bércsökkentés nélküli munkaidő-csökkentésről. A sűrített hét rugalmasabb beosztást ad, de a munkaidőt nem csökkenti.
+
+## Hol tart most Magyarország?
+
+Az Eurostat 2025-ös adatai szerint a magyar foglalkoztatottak hosszabb munkahéten dolgoznak az uniós átlagnál, és egy óra alatt kevesebb értéket állítanak elő.
+
+| Mutató (2025) | Magyarország | EU |
+|---|--:|--:|
+| Szokásos heti munkaidő | 39,5 óra | 37,3 óra |
+| Ledolgozott órák évente, egy foglalkoztatottra | 1671 (előzetes) | 1604 |
+| Óránkénti termelékenység (EU = 100) | 70,4 (előzetes) | 100 |
+| Részmunkaidősök aránya | 4,7% | 17,7% |
+| Részmunkaidősök aránya a nőknél | 6,8% | 28,2% |
+| Foglalkoztatási ráta, 20–64 évesek | 81,1% | 76,1% |
+
+![Oszlopdiagram a szokásos heti munkaidőről országonként: Magyarország 39,5 óra, az EU átlaga 37,3 óra, az ábrázolt országok közül a legtöbb Görögországban 41,0, a legkevesebb Hollandiában 33,0 óra](/elemzesek/4-napos-munkahet/heti-munkaora.webp)
+*Szokásos heti munkaidő a fő munkahelyen, 20–64 évesek, 2025. Forrás: Eurostat.*
+
+A heti átlagban a részmunkaidősök is benne vannak, és nálunk ritka a részmunkaidő. A [túlóráról szóló elemzésünk](/elemzesek/tuldolgoztatas) szerint a teljes munkaidősöket nézve alig van különbség a magyar és az uniós munkahét között. A termelékenységi adatok ott kissé eltérnek, mert az Eurostat adatait később, 2026 decemberében kérdeztük le, itt a szeptember végi állapot szerepel.
+
+A termelékenység 2022-ben az uniós átlag 69,4 százaléka volt, 2024-ben 71,0, vagyis érdemben nem javult. Elmarad Csehország (79,6), Szlovákia (81,1) és Szlovénia (86,2) szintjétől. **A több munkaóra önmagában nem jár együtt nagyobb termelékenységgel.** Németországban és Hollandiában jóval kevesebb órát dolgoznak évente, az óránkénti termelékenység mégis az uniós átlag fölött van.
+
+![Pontdiagram az éves ledolgozott órákról és az óránkénti termelékenységről: Németország és Hollandia kevés órával magas, Görögország és Lengyelország sok órával alacsony termelékenységet ér el, Magyarország 1671 óránál és 70,4-nél áll](/elemzesek/4-napos-munkahet/ora-vs-termelekenyseg.webp)
+*Egy foglalkoztatottra jutó éves ledolgozott órák és óránkénti termelékenység (EU = 100), 2025. Forrás: Eurostat.*
+
+Közben szűkül a munkaerő-kínálat. A népesség 2022 és 2026 eleje között 9 610 403 főről 9 488 428 főre csökkent. 2025-ben 72 017 gyermek született, egy évvel korábban 77 511. Mivel a foglalkoztatás már most magas, kevés a munkába még bevonható ember.
+
+Az egészségi mutatók is kedvezőtlenek: a születéskor várható élettartam 2024-ben 76,8 év volt, az uniós átlag 81,5 év (becsült adat). Az Egészségügyi Világszervezet és a Nemzetközi Munkaügyi Szervezet szerint heti 55 óra vagy több munka 35 százalékkal nagyobb stroke-kockázattal jár, mint heti 35–40 óra. A magyar átlag ettől messze van, ezért ez a hosszú munkaidőben dolgozókra vonatkozik, nem az átlagos munkavállalóra.
+
+## Engedi-e a jog?
+
+### Az uniós szabályok
+
+Az uniós jog nem írja elő és nem is akadályozza a négynapos hetet. A munkaidő-irányelv heti átlagban legfeljebb 48 órát enged túlórával együtt, és napi 11 óra összefüggő pihenőidőt ír elő. A heti munkanapok számáról nem rendelkezik. Egy másik irányelv a gyermeket nevelőknek, legalább a gyermek nyolcéves koráig, és a gondozóknak jogot ad arra, hogy rugalmas munkafeltételeket kérjenek, köztük kevesebb munkaórát.
+
+### A versenyszféra
+
+A Munka törvénykönyve szerint a teljes napi munkaidő 8 óra, de a felek ennél rövidebb teljes munkaidőben is megállapodhatnak. Egy heti 32 órás, bércsökkentés nélküli megállapodás így teljes munkaidőnek minősülhet. A kormány 2022-es álláspontja szerint ilyenkor a bér nem csökkenthető arányosan.
+
+A sűrített hét is lehetséges. Egy munkanap legfeljebb 12 órára osztható be, a hét legfeljebb 48 órára, a négyszer tíz óra tehát belefér.
+
+### A közszféra
+
+A köztisztviselők és a kormánytisztviselők rövidebb munkaideje csak részmunkaidő lehet, arányosan csökkentett illetménnyel. **Itt tehát valódi jogi akadály van.** A közalkalmazottakra a Munka törvénykönyvét is alkalmazni kell, ezért náluk a rövidebb teljes munkaidő elvben lehetséges. Az ágazati eltérések és a finanszírozás kérdése azonban nyitott.
+
+### A bizonytalan pontok
+
+Több gyakorlati kérdésre nincs kialakult válasz: hogyan kell kiadni a szabadságot négynapos beosztásnál, hogyan kell számolni a pótlékokat, és bevezethető-e a rövidebb hét csak a cég egyik részlegén.
+
+Az Eurofound, az EU munkaügyi kutatóintézete egy 2022-es szakértői véleményre hivatkozva azt írja, hogy a tömeges bevezetéshez módosítani kellene a Munka törvénykönyvét. Az elemzés szerint ez ellentmond a törvény szövegének, de jelzi, hogy az értelmezés nem egységes.
+
+## Mit mutatnak a külföldi kísérletek?
+
+### Jóllét
+
+A legerősebb bizonyíték egy 2025-ben megjelent, lektorált tanulmány, amelynek csak a nyilvános kivonatát használtuk. Hat ország 141 szervezetének 2896 dolgozóját vizsgálta a bércsökkentés nélküli négynapos hét előtt és után. Javult a kiégés, a munkával való elégedettség, a mentális és a fizikai egészség. A 12 összehasonlító cégnél ez a minta nem jelent meg. Minél többel csökkent valakinek a munkaideje, annál nagyobb volt a javulás.
+
+A portugál állami kísérletben 41 magáncég és több mint ezer dolgozó vett részt 2023-ban, szintén összehasonlító csoporttal. A munkát és a családot nehezen összeegyeztetők aránya 46 százalékról 17 százalékra csökkent. Akik nagyon jónak vagy kiválónak ítélték a mentális egészségüket, azok aránya 15 százalékról 30 százalékra nőtt.
+
+### A cégek eredményei
+
+A 2022-es brit kísérlet 61 cégénél és mintegy 2900 dolgozójánál a bevétel 1,4 százalékkal nőtt, a kilépők száma 57 százalékkal csökkent. A cégek 92 százaléka a kísérlet után is folytatta a rövidebb hetet. Portugáliában a vezetők közel 80 százaléka pénzügyileg semlegesnek értékelte a programot.
+
+A folytatás a munkaszervezéssel függött össze. A portugál cégek közül négy tért vissza az ötnapos hétre: a legalább két szervezeti változtatást bevezetők 8 százaléka, a legfeljebb egyet bevezetőknek 38 százaléka.
+
+### Miért kell óvatosan olvasni ezeket?
+
+- **Önkéntes részvétel:** a cégek maguk jelentkeztek, így eleve a sikerre esélyesebbek kerülhettek a mintába.
+- **Kevés összehasonlítás:** az Európai Bizottság kutatóközpontja szerint a vizsgált magáncéges kísérletek egy kivétellel csak a bevezetés előtti és utáni állapotot vetették össze.
+- **Szűk kör:** az informatikai, telekommunikációs és szakmai szolgáltató cégek vannak túlsúlyban, a dolgozók 71 százaléka diplomás. A feldolgozóipar, a kiskereskedelem és a szállítás alulreprezentált.
+- **A részvétel hatása:** az emberek azért is viselkedhetnek másképp, mert tudják, hogy kísérletben vesznek részt. A portugál mutatók többsége a harmadik és a hatodik hónap között kissé visszaesett.
+- **Érdekelt kiadók:** a kísérleti jelentések többségét a négynapos hét mellett érvelő szervezetek adták ki. A brit és a portugál jelentést ezért közepes megbízhatóságúnak tekintjük.
+
+## Mi történik, ha törvény írja elő?
+
+**Franciaország** a 35 órás hetet 2000-ben vezette be a nagyvállalatoknál. Az egyik becslés szerint 1998 és 2002 között 300–350 ezer munkahely jött létre, a másik szerint összességében nem lett több állás. A magánszektorban a tényleges munkaidő a várt 11 százalék helyett valószínűleg csak 5–6 százalékkal csökkent.
+
+**Spanyolországban** a kormány 2025-ben 40-ről 37,5 órára csökkentette volna a heti munkaidőt. A képviselőház szeptemberben visszaküldte a javaslatot, így nem lett belőle törvény.
+
+**Belgiumban** 2022 óta a dolgozó kérheti, hogy teljes heti munkaidejét négy napon teljesítse, és a munkáltatónak indokolnia kell az elutasítást. Ez sűrítés, nem csökkentés, a hatásáról pedig nem találtunk értékelést.
+
+**Lengyelország** nem törvénnyel, hanem állami kísérlettel indult el. 2026-ban 78 munkáltató, köztük 40 közszférabeli, közel ötezer dolgozóval próbálja ki a rövidebb munkaidőt változatlan bérért. Az első félévben 10, a másodikban 20 százalékos a csökkentés. Eredmény a források 2026. szeptemberi lezárásakor még nem volt.
+
+## Miért nem terjed itthon magától?
+
+A legismertebb hazai kísérletet a Magyar Telekom indította 2022 nyarán, változatlan alapbérrel. 2023 februárjától heti 36 órás munkahéttel, kétszer annyi résztvevővel folytatta. A végül 300 munkatársat érintő programot 2024. február 29-én lezárta. A cég közlése szerint nem minden terület tudott ugyanolyan hatékonyan dolgozni, nehéz volt összehangolni a vegyes munkarendű csapatokat, és a két munkarend együttes működtetése hosszú távon üzleti kockázatot jelentett volna.
+
+Érdeklődés van. A Telekom és a PwC 2022-es, több mint 12 ezer fős felmérésében a válaszadók 84 százaléka dolgozna szívesebben heti négy napot. A felmérés nem reprezentatív, és a hosszabb napokkal járó sűrített hét támogatását is magában foglalja.
+
+Az elemzés értékelése szerint három dolog fékezi a terjedést:
+
+1. **Jogbizonytalanság.** A törvény megengedő, de a nyitott gyakorlati kérdések kockázatot jelentenek a munkáltatónak.
+2. **Hiányzó ösztönzők és tudás.** Nincs állami program, módszertani útmutató és független hazai értékelés.
+3. **Munkaszervezési kultúra.** A rövidebb héthez a vezetés és a teljesítménymérés gyakorlatát is át kell alakítani.
+
+A kormány 2022-ben azt közölte, hogy a kérdés „nem időszerű”, mert a törvény már lehetővé teszi a négynapos beosztást. Ennél frissebb kifejezett kormányzati nyilatkozatot nem találtunk. A kormánypárt 2026-os választási programja a négynapos hetet nem említi, a Munka törvénykönyvének felülvizsgálatát viszont ígéri.
+
+A Magyar Szakszervezeti Szövetség 2026-os követelései között sincs általános négynapos hét, a szövetség a munkaidőkeret legfeljebb két hónapra rövidítését és legalább két nap összefüggő heti pihenőidőt kér. Munkaadói szervezet hivatalos álláspontját nem találtuk.
+
+## Milyen utak közül lehet választani?
+
+Az elemzés öt lehetőséget vetett össze. Az értékelés szakértői mérlegelés, nem mérés.
+
+| Út | Ami mellette szól | Ami ellene szól |
+|---|---|---|
+| A piacra bízni | Nincs költsége, nem kell hozzá törvény | A hazai problémákra alig hat |
+| Jogi útmutató | Olcsó, gyors, csökkenti a bizonytalanságot | Nem kötelező, ösztönzőt nem ad |
+| Kérelmezési jog | Kis költség, a dolgozó kezdeményezheti | A belga minta csak sűrítés, hatása nem ismert |
+| Állami kísérlet | Hazai bizonyítékot ad, önkéntes és időben korlátozott | Pénzbe kerül, csak a résztvevőkre hat |
+| Törvényi csökkentés | Minden munkavállalót érint | A legnagyobb kockázat, hazai bizonyíték nélkül |
+
+### Az elemzés saját javaslata
+
+Az elemzés az útmutató és a kísérlet együttesét tartja a legmegalapozottabbnak. Az ajánlások szereplőnként:
+
+- **Kormány, szakszervezetek és munkaadói szervezetek:** közös jogi és módszertani útmutató a hatályos szabályok alkalmazásáról.
+- **Kormány:** önkéntes, államilag támogatott kísérlet független értékelővel, összehasonlító csoporttal és előre rögzített döntési ponttal.
+- **Jogalkotó:** kísérleti felhatalmazás, hogy a közszféra is részt vehessen. A kérelmezési jogot a tapasztalatok alapján érdemes mérlegelni.
+- **Szakszervezetek és munkaadói szervezetek:** a munkaidő csökkentését a túlóra és a munkaidőkeret szabályaival együtt kezeljék. Ma évi 250, megállapodással 400 óra túlóra lehetséges, és ez gyengítheti a csökkentés hatását.
+- **Munkáltatók:** előbb a munkafolyamatokat alakítsák át, utána induljon tesztidőszak, és az eredményeket tegyék közzé.
+- **Kutatók és statisztikai szervek:** gyűjtsenek adatot a hazai munkaszervezésről, és hosszabb távon is kövessék az eredményeket.
+
+Általános törvényi csökkentést az elemzés hazai bizonyíték nélkül nem ajánl. Ez a következtetés a szempontok súlyától függ: aki a gyors és széles hatást tartja a legfontosabbnak, juthat más eredményre.
+
+## Mennyire biztos mindez?
+
+| Állítás | Mire épül, és mi korlátozza? |
+|---|---|
+| A versenyszférában ma is bevezethető | A törvény szövegére és a 2022-es kormányzati értelmezésre, egységes gyakorlat nincs |
+| Javítja a dolgozók jóllétét | Összehasonlító csoportot is használó vizsgálatokra, önként jelentkező cégekkel |
+| A cégek teljesítménye nem romlik | Főleg a kísérletek szervezőinek jelentéseire |
+| Törvényi csökkentésnél is működne | Nem következik a kísérletekből, a francia tapasztalat vegyes |
+| Megoldja a termelékenységi lemaradást | Önmagában nem várható tőle, a munkaidő csak egy tényező a sok közül |
+| Növeli a születések számát | A források nem mutatnak ilyen hatást |
+
+A legfontosabb hiányzó tudás a hazai. Nincs független értékelésű magyar kísérlet, és a források nem vizsgálják, mennyire vihetők át a tudásalapú ágazatok eredményei a magyar gazdaságra. A hosszú távú hatásokról külföldön is kevés a bizonyíték. Egy magyar kísérlet méretét, költségét és időtartamát ez az elemzés nem számolta ki, ahhoz külön tervezés kell.
 
 ## Forrásanyagok
 

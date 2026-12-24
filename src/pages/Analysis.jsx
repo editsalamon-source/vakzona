@@ -53,6 +53,10 @@ function Analysis() {
   // (a beágyazott idézetblokk – kiemelt idézet – miatt a nyitó és záró címkéket párosítjuk)
   const summaryHtml = leadingBlockquote(analysis.html);
   const bodyHtml = analysis.html.slice(summaryHtml.length);
+  // a PDF-doboz a publikáció végére, a Forrásanyagok elé kerül: ez a következő mélység
+  const sourcesAt = bodyHtml.indexOf('<h2 id="forrasanyagok"');
+  const articleHtml = sourcesAt < 0 ? bodyHtml : bodyHtml.slice(0, sourcesAt);
+  const sourcesHtml = sourcesAt < 0 ? "" : bodyHtml.slice(sourcesAt);
   const hasToc = analysis.toc.length > 2;
   const pdfButtons = (analysis.pdf || analysis.pdfProtected) && (
     <>
@@ -127,6 +131,10 @@ function Analysis() {
               dangerouslySetInnerHTML={{ __html: summaryHtml }}
             />
           )}
+          {/* a tartalom a saját, repóban lévő Markdown fájlokból jön */}
+          {articleHtml.trim() && (
+            <div className={ArticleCSS.body} dangerouslySetInnerHTML={{ __html: articleHtml }} />
+          )}
           {(analysis.pdf || analysis.pdfProtected) && (
           <div className={ArticleCSS.pdfs}>
           {analysis.pdf && (
@@ -149,8 +157,7 @@ function Analysis() {
           {analysis.pdfProtected && <ProtectedPdf pdf={analysis.pdfProtected} />}
           </div>
           )}
-          {/* a tartalom a saját, repóban lévő Markdown fájlokból jön */}
-          <div className={ArticleCSS.body} dangerouslySetInnerHTML={{ __html: bodyHtml }} />
+          {sourcesHtml && <div className={ArticleCSS.body} dangerouslySetInnerHTML={{ __html: sourcesHtml }} />}
         </div>
       </div>
 
