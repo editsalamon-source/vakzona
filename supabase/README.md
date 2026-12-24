@@ -68,7 +68,7 @@ beállítva, a fiók ki van kapcsolva, és az oldal úgy működik, mint eddig.
    select cron.schedule('megerositetlen-torlese', '0 3 * * *',
      $$delete from auth.users where email_confirmed_at is null and created_at < now() - interval '30 days'$$);
    ```
-   Ha ez fut, a tájékoztatóban a „[helykitöltő] nap” helyére 7 kerül.
+   A tájékoztató 30 napot vállal (2026-12-24), a kettőnek egyeznie kell. Azonos névvel újrafuttatva a régi feladatot felülírja.
 10. **Értesítés új felhasználóról** (2026-11-04): ha valaki regisztrál és megerősíti a fiókját, minden admin
     kap egy általános levelet az adminoldal linkjével (`vakzona.com/admin`), a felhasználó neve, e-mail-címe és
     más adata nélkül. A `schema.sql` „Értesítés új felhasználóról” szakasza (pg_net + trigger) végzi.
